@@ -1,0 +1,387 @@
+{
+ "instruction": [
+  {
+   "title_en": "Online application is compulsory for obtaining admission.",
+   "title_mr": "प्रवेशासाठी ऑनलाइन अर्ज करणे अनिवार्य आहे.",
+   "title_hi": "प्रवेश के लिए ऑनलाइन आवेदन अनिवार्य है।"
+  },
+  {
+   "title_en": "Use your own mobile number and a working email ID — all college communication is sent there.",
+   "title_mr": "स्वतःचा मोबाईल नंबर व चालू ई-मेल वापरा — महाविद्यालयाचे सर्व संदेश यावरच येतील.",
+   "title_hi": "अपना मोबाइल नंबर और चालू ई-मेल उपयोग करें — कॉलेज की सभी सूचनाएँ इन्हीं पर भेजी जाएँगी।"
+  },
+  {
+   "title_en": "Your mobile number is your login and an important academic credential. Keep it safe and do not change it.",
+   "title_mr": "तुमचा मोबाईल नंबर हाच तुमचा लॉगिन व महत्त्वाचा शैक्षणिक तपशील आहे. तो सुरक्षित ठेवा व बदलू नका.",
+   "title_hi": "आपका मोबाइल नंबर ही आपका लॉगिन और महत्वपूर्ण शैक्षणिक पहचान है। इसे सुरक्षित रखें और न बदलें।"
+  },
+  {
+   "title_en": "Students admitted on the basis of a qualifying exam must get approval from the college authority before paying fees.",
+   "title_mr": "पात्रता परीक्षेच्या आधारे प्रवेश घेणाऱ्या विद्यार्थ्यांनी शुल्क भरण्यापूर्वी महाविद्यालय प्रशासनाची मंजुरी घ्यावी.",
+   "title_hi": "योग्यता परीक्षा के आधार पर प्रवेश लेने वाले छात्र शुल्क भरने से पहले कॉलेज प्रशासन की स्वीकृति लें।"
+  },
+  {
+   "title_en": "Keep printouts of the admission form, fee receipt and ID card for future reference.",
+   "title_mr": "प्रवेश अर्ज, शुल्क पावती व ओळखपत्र यांच्या प्रिंट जपून ठेवा.",
+   "title_hi": "प्रवेश फॉर्म, शुल्क रसीद और पहचान पत्र के प्रिंट संभाल कर रखें।"
+  }
+ ],
+ "document": [
+  {
+   "title_en": "Passport-size colour photo — scanned, 45 mm × 35 mm, 72–150 dpi, white background",
+   "title_mr": "पासपोर्ट आकाराचा रंगीत फोटो — स्कॅन, 45 मिमी × 35 मिमी, 72–150 dpi, पांढरी पार्श्वभूमी",
+   "title_hi": "पासपोर्ट साइज़ रंगीन फोटो — स्कैन, 45 मिमी × 35 मिमी, 72–150 dpi, सफ़ेद पृष्ठभूमि"
+  },
+  {
+   "title_en": "Signature — scanned, on white background",
+   "title_mr": "सही — स्कॅन, पांढऱ्या पार्श्वभूमीवर",
+   "title_hi": "हस्ताक्षर — स्कैन, सफ़ेद पृष्ठभूमि पर"
+  },
+  {
+   "title_en": "Residential / communication address",
+   "title_mr": "निवासी / पत्रव्यवहाराचा पत्ता",
+   "title_hi": "निवास / पत्राचार का पता"
+  },
+  {
+   "title_en": "Mark sheets & certificates of the last qualifying exam",
+   "title_mr": "मागील पात्रता परीक्षेच्या गुणपत्रिका व प्रमाणपत्रे",
+   "title_hi": "पिछली योग्यता परीक्षा के अंकपत्र और प्रमाणपत्र"
+  },
+  {
+   "title_en": "Caste certificate (if applicable)",
+   "title_mr": "जात प्रमाणपत्र (लागू असल्यास)",
+   "title_hi": "जाति प्रमाणपत्र (यदि लागू हो)"
+  }
+ ],
+ "faq": [
+  {
+   "title_en": "Can I pay the fees by challan or at the bank?",
+   "body_en": "Fees are to be paid online on this portal. For challan / offline bank payment, please contact the college office staff.",
+   "title_mr": "शुल्क चलनाने किंवा बँकेत भरता येईल का?",
+   "body_mr": "शुल्क या पोर्टलवर ऑनलाइन भरावे. चलन / ऑफलाइन बँक भरण्यासाठी कृपया महाविद्यालय कार्यालयातील कर्मचाऱ्यांशी संपर्क साधा.",
+   "title_hi": "क्या शुल्क चालान से या बैंक में भर सकते हैं?",
+   "body_hi": "शुल्क इस पोर्टल पर ऑनलाइन भरें। चालान / ऑफलाइन बैंक भुगतान के लिए कृपया कॉलेज कार्यालय के कर्मचारियों से संपर्क करें।"
+  },
+  {
+   "title_en": "Which mobile number should I use?",
+   "body_en": "Use your own mobile number that you will keep for the whole course. It becomes your login and all college messages are sent to it.",
+   "title_mr": "कोणता मोबाईल नंबर वापरावा?",
+   "body_mr": "संपूर्ण अभ्यासक्रमात तुमच्याकडे राहील असा स्वतःचा मोबाईल नंबर वापरा. तोच तुमचा लॉगिन असेल व महाविद्यालयाचे सर्व संदेश त्यावर येतील.",
+   "title_hi": "कौन सा मोबाइल नंबर उपयोग करें?",
+   "body_hi": "अपना स्वयं का मोबाइल नंबर उपयोग करें जो पूरे पाठ्यक्रम में आपके पास रहेगा। यही आपका लॉगिन होगा और कॉलेज की सभी सूचनाएँ इसी पर आएँगी।"
+  },
+  {
+   "title_en": "I cannot log in. What should I do?",
+   "body_en": "Use “Student Login” with the mobile number you registered with. If you still cannot log in, contact the Admission Help Desk.",
+   "title_mr": "मला लॉगिन करता येत नाही. काय करावे?",
+   "body_mr": "नोंदणी केलेल्या मोबाईल नंबरने “विद्यार्थी लॉगिन” वापरा. तरीही लॉगिन होत नसल्यास प्रवेश मदत कक्षाशी संपर्क साधा.",
+   "title_hi": "मैं लॉगिन नहीं कर पा रहा/रही हूँ। क्या करूँ?",
+   "body_hi": "पंजीकृत मोबाइल नंबर से “छात्र लॉगिन” का उपयोग करें। फिर भी लॉगिन न हो तो प्रवेश सहायता केंद्र से संपर्क करें।"
+  },
+  {
+   "title_en": "What photo size is required?",
+   "body_en": "A scanned colour passport-size photo, 45 mm × 35 mm, 72–150 dpi, with a white background. Signature should be scanned on a white background.",
+   "title_mr": "फोटोचा आकार काय असावा?",
+   "body_mr": "स्कॅन केलेला रंगीत पासपोर्ट आकाराचा फोटो, 45 मिमी × 35 मिमी, 72–150 dpi, पांढरी पार्श्वभूमी. सही पांढऱ्या पार्श्वभूमीवर स्कॅन करावी.",
+   "title_hi": "फोटो का आकार क्या होना चाहिए?",
+   "body_hi": "स्कैन किया हुआ रंगीन पासपोर्ट साइज़ फोटो, 45 मिमी × 35 मिमी, 72–150 dpi, सफ़ेद पृष्ठभूमि। हस्ताक्षर सफ़ेद पृष्ठभूमि पर स्कैन करें।"
+  },
+  {
+   "title_en": "I was admitted on the basis of a qualifying exam. When do I pay?",
+   "body_en": "Pay only after you get approval from the college authority.",
+   "title_mr": "पात्रता परीक्षेच्या आधारे प्रवेश मिळाला आहे. शुल्क कधी भरावे?",
+   "body_mr": "महाविद्यालय प्रशासनाची मंजुरी मिळाल्यानंतरच शुल्क भरा.",
+   "title_hi": "योग्यता परीक्षा के आधार पर प्रवेश मिला है। शुल्क कब भरें?",
+   "body_hi": "कॉलेज प्रशासन की स्वीकृति मिलने के बाद ही शुल्क भरें।"
+  },
+  {
+   "title_en": "Where can I get other information about the college?",
+   "body_en": "Visit the official college website mdcollege.in.",
+   "title_mr": "महाविद्यालयाची इतर माहिती कुठे मिळेल?",
+   "body_mr": "महाविद्यालयाचे अधिकृत संकेतस्थळ mdcollege.in पहा.",
+   "title_hi": "कॉलेज की अन्य जानकारी कहाँ मिलेगी?",
+   "body_hi": "कॉलेज की आधिकारिक वेबसाइट mdcollege.in देखें।"
+  }
+ ],
+ "process": [
+  {
+   "process_group": "fyjc",
+   "title_en": "Check eligibility",
+   "body_en": "10th (SSC) passed. Keep your SSC result and marks ready.",
+   "title_mr": "पात्रता तपासा",
+   "body_mr": "10वी (SSC) उत्तीर्ण. तुमचा SSC निकाल व गुण तयार ठेवा.",
+   "title_hi": "पात्रता जाँचें",
+   "body_hi": "10वीं (SSC) पास। अपना SSC परिणाम और अंक तैयार रखें।"
+  },
+  {
+   "process_group": "fyjc",
+   "title_en": "Register",
+   "body_en": "When admission opens, register with your own mobile number and email ID.",
+   "title_mr": "नोंदणी करा",
+   "body_mr": "प्रवेश सुरू झाल्यावर स्वतःचा मोबाईल नंबर व ई-मेल वापरून नोंदणी करा.",
+   "title_hi": "पंजीकरण करें",
+   "body_hi": "प्रवेश शुरू होने पर अपने मोबाइल नंबर और ई-मेल से पंजीकरण करें।"
+  },
+  {
+   "process_group": "fyjc",
+   "title_en": "Pay form fee",
+   "body_en": "Pay the application (form) fee online. The form opens only after this payment.",
+   "title_mr": "अर्ज शुल्क भरा",
+   "body_mr": "अर्ज (फॉर्म) शुल्क ऑनलाइन भरा. हे भरल्यानंतरच अर्ज भरता येतो.",
+   "title_hi": "फॉर्म शुल्क भरें",
+   "body_hi": "आवेदन (फॉर्म) शुल्क ऑनलाइन भरें। इसके बाद ही फॉर्म भरा जा सकता है।"
+  },
+  {
+   "process_group": "fyjc",
+   "title_en": "Fill the form",
+   "body_en": "Enter personal details, address and SSC marks carefully.",
+   "title_mr": "अर्ज भरा",
+   "body_mr": "वैयक्तिक तपशील, पत्ता व SSC गुण काळजीपूर्वक भरा.",
+   "title_hi": "फॉर्म भरें",
+   "body_hi": "व्यक्तिगत विवरण, पता और SSC अंक ध्यान से भरें।"
+  },
+  {
+   "process_group": "fyjc",
+   "title_en": "Upload documents",
+   "body_en": "Photo, signature, SSC mark sheet & certificates, caste certificate (if applicable).",
+   "title_mr": "कागदपत्रे अपलोड करा",
+   "body_mr": "फोटो, सही, SSC गुणपत्रिका व प्रमाणपत्रे, जात प्रमाणपत्र (लागू असल्यास).",
+   "title_hi": "दस्तावेज़ अपलोड करें",
+   "body_hi": "फोटो, हस्ताक्षर, SSC अंकपत्र व प्रमाणपत्र, जाति प्रमाणपत्र (यदि लागू हो)।"
+  },
+  {
+   "process_group": "fyjc",
+   "title_en": "Scrutiny & approval",
+   "body_en": "College staff check your form and documents. You are informed once approved.",
+   "title_mr": "छाननी व मंजुरी",
+   "body_mr": "महाविद्यालय कर्मचारी तुमचा अर्ज व कागदपत्रे तपासतात. मंजुरी मिळाल्यावर कळवले जाते.",
+   "title_hi": "जाँच व स्वीकृति",
+   "body_hi": "कॉलेज स्टाफ आपका फॉर्म और दस्तावेज़ जाँचता है। स्वीकृति मिलने पर सूचित किया जाता है।"
+  },
+  {
+   "process_group": "fyjc",
+   "title_en": "Pay admission fees online",
+   "body_en": "After approval, pay the admission fees online only.",
+   "title_mr": "प्रवेश शुल्क ऑनलाइन भरा",
+   "body_mr": "मंजुरीनंतर प्रवेश शुल्क फक्त ऑनलाइन भरा.",
+   "title_hi": "प्रवेश शुल्क ऑनलाइन भरें",
+   "body_hi": "स्वीकृति के बाद प्रवेश शुल्क केवल ऑनलाइन भरें।"
+  },
+  {
+   "process_group": "fyjc",
+   "title_en": "Print & confirm",
+   "body_en": "Print the form and fee receipt. Your User ID is issued after admission is confirmed.",
+   "title_mr": "प्रिंट व निश्चिती",
+   "body_mr": "अर्ज व शुल्क पावतीची प्रिंट घ्या. प्रवेश निश्चित झाल्यानंतर यूजर आयडी दिला जातो.",
+   "title_hi": "प्रिंट व पुष्टि",
+   "body_hi": "फॉर्म और शुल्क रसीद का प्रिंट लें। प्रवेश निश्चित होने के बाद यूजर आईडी दी जाती है।"
+  },
+  {
+   "process_group": "fy",
+   "title_en": "Check eligibility",
+   "body_en": "12th (HSC) passed. Keep your HSC result and marks ready.",
+   "title_mr": "पात्रता तपासा",
+   "body_mr": "12वी (HSC) उत्तीर्ण. तुमचा HSC निकाल व गुण तयार ठेवा.",
+   "title_hi": "पात्रता जाँचें",
+   "body_hi": "12वीं (HSC) पास। अपना HSC परिणाम और अंक तैयार रखें।"
+  },
+  {
+   "process_group": "fy",
+   "title_en": "Register",
+   "body_en": "When admission opens, register with your own mobile number and email ID.",
+   "title_mr": "नोंदणी करा",
+   "body_mr": "प्रवेश सुरू झाल्यावर स्वतःचा मोबाईल नंबर व ई-मेल वापरून नोंदणी करा.",
+   "title_hi": "पंजीकरण करें",
+   "body_hi": "प्रवेश शुरू होने पर अपने मोबाइल नंबर और ई-मेल से पंजीकरण करें।"
+  },
+  {
+   "process_group": "fy",
+   "title_en": "Pay form fee",
+   "body_en": "Pay the application (form) fee online. The form opens only after this payment.",
+   "title_mr": "अर्ज शुल्क भरा",
+   "body_mr": "अर्ज (फॉर्म) शुल्क ऑनलाइन भरा. हे भरल्यानंतरच अर्ज भरता येतो.",
+   "title_hi": "फॉर्म शुल्क भरें",
+   "body_hi": "आवेदन (फॉर्म) शुल्क ऑनलाइन भरें। इसके बाद ही फॉर्म भरा जा सकता है।"
+  },
+  {
+   "process_group": "fy",
+   "title_en": "Fill the form",
+   "body_en": "Enter personal details, address and HSC marks carefully.",
+   "title_mr": "अर्ज भरा",
+   "body_mr": "वैयक्तिक तपशील, पत्ता व HSC गुण काळजीपूर्वक भरा.",
+   "title_hi": "फॉर्म भरें",
+   "body_hi": "व्यक्तिगत विवरण, पता और HSC अंक ध्यान से भरें।"
+  },
+  {
+   "process_group": "fy",
+   "title_en": "Upload documents",
+   "body_en": "Photo, signature, HSC mark sheet & certificates, caste certificate (if applicable).",
+   "title_mr": "कागदपत्रे अपलोड करा",
+   "body_mr": "फोटो, सही, HSC गुणपत्रिका व प्रमाणपत्रे, जात प्रमाणपत्र (लागू असल्यास).",
+   "title_hi": "दस्तावेज़ अपलोड करें",
+   "body_hi": "फोटो, हस्ताक्षर, HSC अंकपत्र व प्रमाणपत्र, जाति प्रमाणपत्र (यदि लागू हो)।"
+  },
+  {
+   "process_group": "fy",
+   "title_en": "Scrutiny & approval",
+   "body_en": "College staff check your form and documents. You are informed once approved.",
+   "title_mr": "छाननी व मंजुरी",
+   "body_mr": "महाविद्यालय कर्मचारी तुमचा अर्ज व कागदपत्रे तपासतात. मंजुरी मिळाल्यावर कळवले जाते.",
+   "title_hi": "जाँच व स्वीकृति",
+   "body_hi": "कॉलेज स्टाफ आपका फॉर्म और दस्तावेज़ जाँचता है। स्वीकृति मिलने पर सूचित किया जाता है।"
+  },
+  {
+   "process_group": "fy",
+   "title_en": "Pay admission fees online",
+   "body_en": "After approval, pay the admission fees online only.",
+   "title_mr": "प्रवेश शुल्क ऑनलाइन भरा",
+   "body_mr": "मंजुरीनंतर प्रवेश शुल्क फक्त ऑनलाइन भरा.",
+   "title_hi": "प्रवेश शुल्क ऑनलाइन भरें",
+   "body_hi": "स्वीकृति के बाद प्रवेश शुल्क केवल ऑनलाइन भरें।"
+  },
+  {
+   "process_group": "fy",
+   "title_en": "Print & confirm",
+   "body_en": "Print the form and fee receipt. Your User ID is issued after admission is confirmed.",
+   "title_mr": "प्रिंट व निश्चिती",
+   "body_mr": "अर्ज व शुल्क पावतीची प्रिंट घ्या. प्रवेश निश्चित झाल्यानंतर यूजर आयडी दिला जातो.",
+   "title_hi": "प्रिंट व पुष्टि",
+   "body_hi": "फॉर्म और शुल्क रसीद का प्रिंट लें। प्रवेश निश्चित होने के बाद यूजर आईडी दी जाती है।"
+  },
+  {
+   "process_group": "pg",
+   "title_en": "Check eligibility",
+   "body_en": "Graduate (degree passed). Keep your degree results and marks ready.",
+   "title_mr": "पात्रता तपासा",
+   "body_mr": "पदवी उत्तीर्ण. तुमचे पदवीचे निकाल व गुण तयार ठेवा.",
+   "title_hi": "पात्रता जाँचें",
+   "body_hi": "स्नातक (डिग्री पास)। अपनी डिग्री के परिणाम और अंक तैयार रखें।"
+  },
+  {
+   "process_group": "pg",
+   "title_en": "Register",
+   "body_en": "When admission opens, register with your own mobile number and email ID.",
+   "title_mr": "नोंदणी करा",
+   "body_mr": "प्रवेश सुरू झाल्यावर स्वतःचा मोबाईल नंबर व ई-मेल वापरून नोंदणी करा.",
+   "title_hi": "पंजीकरण करें",
+   "body_hi": "प्रवेश शुरू होने पर अपने मोबाइल नंबर और ई-मेल से पंजीकरण करें।"
+  },
+  {
+   "process_group": "pg",
+   "title_en": "Pay form fee",
+   "body_en": "Pay the application (form) fee online. The form opens only after this payment.",
+   "title_mr": "अर्ज शुल्क भरा",
+   "body_mr": "अर्ज (फॉर्म) शुल्क ऑनलाइन भरा. हे भरल्यानंतरच अर्ज भरता येतो.",
+   "title_hi": "फॉर्म शुल्क भरें",
+   "body_hi": "आवेदन (फॉर्म) शुल्क ऑनलाइन भरें। इसके बाद ही फॉर्म भरा जा सकता है।"
+  },
+  {
+   "process_group": "pg",
+   "title_en": "Fill the form",
+   "body_en": "Enter personal details, address and degree marks carefully.",
+   "title_mr": "अर्ज भरा",
+   "body_mr": "वैयक्तिक तपशील, पत्ता व पदवीचे गुण काळजीपूर्वक भरा.",
+   "title_hi": "फॉर्म भरें",
+   "body_hi": "व्यक्तिगत विवरण, पता और डिग्री के अंक ध्यान से भरें।"
+  },
+  {
+   "process_group": "pg",
+   "title_en": "Upload documents",
+   "body_en": "Photo, signature, degree mark sheets & certificates, caste certificate (if applicable).",
+   "title_mr": "कागदपत्रे अपलोड करा",
+   "body_mr": "फोटो, सही, पदवी गुणपत्रिका व प्रमाणपत्रे, जात प्रमाणपत्र (लागू असल्यास).",
+   "title_hi": "दस्तावेज़ अपलोड करें",
+   "body_hi": "फोटो, हस्ताक्षर, डिग्री अंकपत्र व प्रमाणपत्र, जाति प्रमाणपत्र (यदि लागू हो)।"
+  },
+  {
+   "process_group": "pg",
+   "title_en": "Scrutiny & approval",
+   "body_en": "College staff check your form and documents. You are informed once approved.",
+   "title_mr": "छाननी व मंजुरी",
+   "body_mr": "महाविद्यालय कर्मचारी तुमचा अर्ज व कागदपत्रे तपासतात. मंजुरी मिळाल्यावर कळवले जाते.",
+   "title_hi": "जाँच व स्वीकृति",
+   "body_hi": "कॉलेज स्टाफ आपका फॉर्म और दस्तावेज़ जाँचता है। स्वीकृति मिलने पर सूचित किया जाता है।"
+  },
+  {
+   "process_group": "pg",
+   "title_en": "Pay admission fees online",
+   "body_en": "After approval, pay the admission fees online only.",
+   "title_mr": "प्रवेश शुल्क ऑनलाइन भरा",
+   "body_mr": "मंजुरीनंतर प्रवेश शुल्क फक्त ऑनलाइन भरा.",
+   "title_hi": "प्रवेश शुल्क ऑनलाइन भरें",
+   "body_hi": "स्वीकृति के बाद प्रवेश शुल्क केवल ऑनलाइन भरें।"
+  },
+  {
+   "process_group": "pg",
+   "title_en": "Print & confirm",
+   "body_en": "Print the form and fee receipt. Your User ID is issued after admission is confirmed.",
+   "title_mr": "प्रिंट व निश्चिती",
+   "body_mr": "अर्ज व शुल्क पावतीची प्रिंट घ्या. प्रवेश निश्चित झाल्यानंतर यूजर आयडी दिला जातो.",
+   "title_hi": "प्रिंट व पुष्टि",
+   "body_hi": "फॉर्म और शुल्क रसीद का प्रिंट लें। प्रवेश निश्चित होने के बाद यूजर आईडी दी जाती है।"
+  },
+  {
+   "process_group": "existing",
+   "title_en": "Pass your current year",
+   "body_en": "After your result is declared and you have passed, you can apply for the next year.",
+   "title_mr": "चालू वर्ष उत्तीर्ण व्हा",
+   "body_mr": "निकाल जाहीर होऊन तुम्ही उत्तीर्ण झाल्यानंतर पुढील वर्षासाठी अर्ज करू शकता.",
+   "title_hi": "चालू वर्ष उत्तीर्ण करें",
+   "body_hi": "परिणाम घोषित होने और उत्तीर्ण होने के बाद आप अगले वर्ष के लिए आवेदन कर सकते हैं।"
+  },
+  {
+   "process_group": "existing",
+   "title_en": "Login",
+   "body_en": "Log in with your existing User ID and password.",
+   "title_mr": "लॉगिन करा",
+   "body_mr": "तुमच्या सध्याच्या यूजर आयडी व पासवर्डने लॉगिन करा.",
+   "title_hi": "लॉगिन करें",
+   "body_hi": "अपनी मौजूदा यूजर आईडी और पासवर्ड से लॉगिन करें।"
+  },
+  {
+   "process_group": "existing",
+   "title_en": "Pay form fee",
+   "body_en": "Pay the form fee online. The form opens only after this payment.",
+   "title_mr": "अर्ज शुल्क भरा",
+   "body_mr": "अर्ज शुल्क ऑनलाइन भरा. हे भरल्यानंतरच अर्ज भरता येतो.",
+   "title_hi": "फॉर्म शुल्क भरें",
+   "body_hi": "फॉर्म शुल्क ऑनलाइन भरें। इसके बाद ही फॉर्म भरा जा सकता है।"
+  },
+  {
+   "process_group": "existing",
+   "title_en": "Fill form & select subjects",
+   "body_en": "Check your details and select your subjects for the next year.",
+   "title_mr": "अर्ज भरा व विषय निवडा",
+   "body_mr": "तुमचे तपशील तपासा आणि पुढील वर्षाचे विषय निवडा.",
+   "title_hi": "फॉर्म भरें व विषय चुनें",
+   "body_hi": "अपना विवरण जाँचें और अगले वर्ष के विषय चुनें।"
+  },
+  {
+   "process_group": "existing",
+   "title_en": "Staff & admin approval",
+   "body_en": "College staff and admin verify your form and subjects.",
+   "title_mr": "कर्मचारी व प्रशासन मंजुरी",
+   "body_mr": "महाविद्यालय कर्मचारी व प्रशासन तुमचा अर्ज व विषय तपासतात.",
+   "title_hi": "स्टाफ व प्रशासन स्वीकृति",
+   "body_hi": "कॉलेज स्टाफ और प्रशासन आपका फॉर्म और विषय जाँचते हैं।"
+  },
+  {
+   "process_group": "existing",
+   "title_en": "Pay admission fees online",
+   "body_en": "After approval, pay the admission fees online only.",
+   "title_mr": "प्रवेश शुल्क ऑनलाइन भरा",
+   "body_mr": "मंजुरीनंतर प्रवेश शुल्क फक्त ऑनलाइन भरा.",
+   "title_hi": "प्रवेश शुल्क ऑनलाइन भरें",
+   "body_hi": "स्वीकृति के बाद प्रवेश शुल्क केवल ऑनलाइन भरें।"
+  },
+  {
+   "process_group": "existing",
+   "title_en": "Download",
+   "body_en": "Download your fee receipt and ID card.",
+   "title_mr": "डाउनलोड करा",
+   "body_mr": "शुल्क पावती व ओळखपत्र डाउनलोड करा.",
+   "title_hi": "डाउनलोड करें",
+   "body_hi": "शुल्क रसीद और पहचान पत्र डाउनलोड करें।"
+  }
+ ]
+}

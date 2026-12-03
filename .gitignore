@@ -1,0 +1,10 @@
+# Real settings with passwords - never upload. Copy env.mdproject.example -> env.mdproject and fill in.
+env.mdproject
+.env
+.env.*
+!.env.example
+# Laravel dependencies / build output (rebuilt by composer install / npm install)
+vendor/
+node_modules/
+storage/*.key
+*.zip

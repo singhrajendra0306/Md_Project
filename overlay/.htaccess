@@ -1,0 +1,14 @@
+# ===== mdproject (Laravel) - guard =====
+# This folder sits inside public_html, so the main domain could reach it as
+# aadritifk.co.in/mdproject/... and expose .env, storage, vendor etc.
+# Allow ONLY requests that come in on the mdproject subdomain.
+<If "%{HTTP_HOST} !~ /^(www\.)?mdproject\.aadritifk\.co\.in$/i">
+    Require all denied
+</If>
+
+# Never serve secrets, even on the subdomain
+<FilesMatch "^\.env|composer\.(json|lock)$|artisan$|\.sh$">
+    Require all denied
+</FilesMatch>
+
+Options -Indexes
