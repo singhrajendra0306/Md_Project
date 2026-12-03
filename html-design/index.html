@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!--
+  ==========================================================================
+  MD College - Online Admission Portal  (HTML design version)
+
+  WHERE TO CHANGE WHAT   (full guide: README.md in this folder)
+    Dates, notices, fees, contacts, links      js/settings.js
+    Words in English / Marathi / Hindi          js/texts.js
+    Colours, fonts, spacing                     css/portal.css  (:root at the top)
+    Page layout (which box goes where)          this file
+    Page behaviour (developers only)            js/portal.js
+
+  Most boxes below are EMPTY on purpose: js/portal.js fills them with text
+  from settings.js and texts.js. An element with data-t="key" shows the
+  text of that key from texts.js in the chosen language.
+  ==========================================================================
+-->
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Online Admission Portal 2026-27 | Maharshi Dayanand College, Parel</title>
+<meta name="description" content="Online Admission Portal of Maharshi Dayanand College of Arts, Science & Commerce, Parel, Mumbai.">
+<meta name="theme-color" content="#0b2e59">
+<link rel="icon" href="https://www.mdcollegeonline.in/resources/img/College_Logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700;900&family=Source+Sans+3:wght@400;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Serif+Devanagari:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/portal.css">
+</head>
+<body>
+<!-- ===== TOP BAR - phone/email, Student Login link, language buttons =====
+     Laravel: resources/views/portal/partials/top-bar.blade.php -->
+<div class="util"><div class="w">
+  <span class="hide" id="uPhone"></span><span class="hide" id="uMail"></span>
+  <div class="r">
+    <a href="#login" id="uLogin"></a>
+    <div class="lang" id="lang"><button data-l="en">English</button><button data-l="mr">मराठी</button><button data-l="hi">हिंदी</button></div>
+  </div>
+</div></div>
+
+<!-- ===== MASTHEAD - logo, college name, affiliation, NAAC grade, portal year =====
+     Laravel: resources/views/portal/partials/masthead.blade.php -->
+<div class="mast"><div class="w">
+  <a href="/" id="homeLink"><img id="logo" alt="College crest"></a>
+  <div>
+    <div class="nm">Maharshi Dayanand College</div>
+    <div class="sb">of Arts, Science &amp; Commerce, Parel, Mumbai &nbsp;·&nbsp; <span id="mAff"></span> &nbsp;·&nbsp; <b id="mNaac"></b></div>
+  </div>
+  <div class="port"><b data-t="portal"></b><span id="mYear"></span></div>
+</div></div>
+
+<!-- ===== MAIN MENU - Faculty dropdown and Staff Login are filled from settings.js =====
+     Laravel: resources/views/portal/partials/navigation.blade.php -->
+<nav class="main"><div class="w">
+  <button class="burger" id="burger" aria-label="Menu">☰</button>
+  <ul id="menu">
+    <li><a href="#top" data-t="navHome"></a></li>
+    <li><a href="#admission" class="admnav"><span data-t="navAdm"></span><sup id="admSup"></sup></a></li>
+    <li><a href="#process" data-t="procTitle"></a></li>
+    <li><a href="#fees" data-t="navFees"></a></li>
+    <li><a href="#notices" data-t="navNotices"></a></li>
+        <li><a href="#" class="ddt"><span data-t="navFac"></span> ▾</a>
+      <div class="dd" id="ddFac"></div></li>
+    <li><a href="#" id="navAlumni" data-t="navAlumni"></a></li>
+    <li><a href="#faq" data-t="navFaq"></a></li>
+    <li><a href="#contact" data-t="navContact"></a></li>
+  </ul>
+  <div class="nlog"><a href="#" id="navStaff"><span id="icStaff"></span><span data-t="mStaff"></span></a></div>
+</div></nav>
+
+<!-- ===== LATEST TICKER - scrolling line of latest notices =====
+     Laravel: resources/views/portal/partials/ticker.blade.php -->
+<div class="tick"><div class="w">
+  <div class="lbl" data-t="latest"></div>
+  <div class="tr"><div id="ticker"></div></div>
+</div></div>
+
+<!-- ===== MAIN CONTENT starts here ===== -->
+<main class="w" id="top">
+  <div class="cols">
+      <!-- ===== ONLINE ADMISSION - open/closed announcements (settings.js) =====
+           Laravel: resources/views/portal/partials/admission-box.blade.php -->
+      <div class="box" id="admission">
+        <div class="bh"><span data-t="admPanel"></span><span class="ex" id="admYear"></span></div>
+        <div class="adm" id="admList"></div>
+      </div>
+      <!-- ===== HELP DESK - desk names, phones, emails (settings.js) =====
+           Laravel: resources/views/portal/partials/help-desk.blade.php -->
+      <div class="box hd" id="help">
+        <div class="bh red" data-t="helpDesk"></div>
+        <div class="bb" id="hdBody"></div>
+      </div>
+      <!-- ===== NOTICE BOARD - today's notices + archive date picker =====
+           Laravel: resources/views/portal/partials/notice-board.blade.php -->
+      <div class="box" id="notices">
+        <div class="bh red"><span data-t="board"></span><label class="nbcal"><span id="icCal"></span><span data-t="nbPick"></span><input type="date" id="nbDate"></label></div>
+        <div class="nbs" id="nbStatus"></div><div class="nbv" id="nbv"><ul class="nb" id="nb"></ul></div><div class="nbf"><button type="button" id="nbAll"></button></div>
+      </div>
+      <!-- ===== IMPORTANT DATES - table with class filter + date picker =====
+           Laravel: resources/views/portal/partials/important-dates.blade.php -->
+      <div class="box" id="dates">
+        <div class="bh"><span data-t="datesTitle"></span><label class="nbcal"><span id="icCal2"></span><span data-t="dtPick"></span><input type="date" id="dtDate"></label></div>
+        <div class="dtf" id="dtFilter"></div>
+        <div class="nbs arch" id="dtStatus" hidden></div>
+        <div class="dtw" id="dtw"><table><thead><tr><th data-t="cClass"></th><th data-t="cEvent"></th><th data-t="cDate"></th><th data-t="cStatus"></th></tr></thead><tbody id="dt"></tbody></table></div>
+        <div class="nbf" id="dtMoreWrap"><button type="button" id="dtMore"></button></div>
+      </div>
+      <!-- ===== STUDENT LOGIN - User ID / password (confirmed students only) =====
+           Laravel: resources/views/portal/partials/student-login.blade.php -->
+      <div class="box" id="login">
+        <div class="bh"><span data-t="lTitle"></span></div>
+        <div class="bb">
+          <div class="note" data-t="lNote"></div>
+          <form class="lf" id="lf" method="post" novalidate>
+            <input type="hidden" id="csrf">
+            <label for="u" data-t="lUser"></label>
+            <div class="fld"><span id="iu"></span><input id="u" autocomplete="username"></div>
+            <div class="lrow2"><label for="pw" data-t="lPass"></label><a id="forgot" href="#" data-t="lForgot"></a></div>
+            <div class="fld"><span id="ip"></span><input id="pw" type="password" autocomplete="current-password"><button type="button" class="eye" id="eye"></button></div>
+            <div class="lerr" id="lerr" hidden></div>
+            <button class="btn btn-n full" type="submit" data-t="lBtn"></button>
+          </form>
+          <div class="secure"><span id="isec"></span><span data-t="secure"></span><span id="pay"></span></div>
+        </div>
+      </div>
+  </div>
+
+  <!-- ===== ADMISSION PROCESS - step-by-step guide cards (texts.js -> PROC) =====
+       Laravel: resources/views/portal/partials/admission-process.blade.php -->
+  <div class="box sec" id="process">
+    <div class="bh" data-t="procTitle"></div>
+    <div class="bb"><p class="psub" data-t="procSub"></p><div class="pcards" id="pcards"></div></div>
+  </div>
+
+  <!-- ===== FEE STRUCTURE - tabs, search, fee table (settings.js -> fees) =====
+       Laravel: resources/views/portal/partials/fee-structure.blade.php -->
+  <div class="box sec" id="fees">
+    <div class="bh"><span data-t="feesTitle"></span><span class="ex" id="feeYear"></span></div>
+    <div class="ftools"><div class="ftabs" id="ftabs"></div><div class="fs"><span id="isr"></span><input id="q" type="search"></div></div>
+    <div class="fhint" id="fhint"></div><div class="ftbl" id="fwrap"><table><thead><tr><th data-t="colClass"></th><th class="n" data-t="colOpen"></th><th class="n" data-t="colRes"></th><th class="n" data-t="colFree"></th></tr></thead><tbody id="fb"></tbody></table></div>
+    <div class="fnote" id="fnote"></div>
+  </div>
+
+  <!-- ===== INSTRUCTIONS + DOCUMENTS REQUIRED =====
+       Laravel: resources/views/portal/partials/instructions.blade.php -->
+  <div class="two sec" id="instructions">
+    <div class="box"><div class="bh" data-t="instrTitle"></div><ol class="li" id="instr"></ol><div class="warn" data-t="alert"></div></div>
+    <div class="box"><div class="bh" data-t="docsReq"></div><ul class="li" id="docs"></ul></div>
+  </div>
+
+  <!-- ===== FAQ - questions and answers (texts.js) =====
+       Laravel: resources/views/portal/partials/faq.blade.php -->
+  <div class="box sec faq" id="faq">
+    <div class="bh" data-t="faqTitle"></div>
+    <div id="faqList"></div>
+  </div>
+</main>
+
+<!-- ===== FOOTER - address, quick links, staff login =====
+     Laravel: resources/views/portal/partials/footer.blade.php -->
+<footer id="contact">
+  <div class="w fc">
+    <div><h5 data-t="navContact"></h5><div id="fAddr"></div></div>
+    <div><h5 data-t="quick"></h5><ul id="fLinks"></ul></div>
+    <div><h5 data-t="staffTitle"></h5><p data-t="staffSub"></p><p><a class="btn btn-o" id="staff" href="#" data-t="staffBtn" style="background:transparent;color:#fff;border-color:#fff"></a></p></div>
+  </div>
+  <div class="bt"><div class="w"><span id="fL"></span><span id="fR"></span></div></div>
+</footer>
+
+<!-- ===== POPUPS - admissions-open, process guide, announcement, image viewer =====
+     Laravel: resources/views/portal/partials/dialogs.blade.php -->
+<div class="modal" id="modal" hidden role="dialog" aria-modal="true">
+  <div class="mb">
+    <div class="bh"><span id="mTitle"></span><button class="x" id="mx" aria-label="Close">×</button></div>
+    <div class="bb"><p id="mSub" style="margin-bottom:10px"></p><table><tbody id="mList"></tbody></table></div>
+  </div>
+</div>
+<div class="modal" id="pmodal" hidden role="dialog" aria-modal="true">
+  <div class="mb pmb">
+    <div class="bh"><span id="pTitle"></span><button class="x" id="px" aria-label="Close">×</button></div>
+    <div class="bb"><ol class="ptl" id="pSteps"></ol><div class="pact" id="pAct"></div></div>
+  </div>
+</div>
+<div class="modal" id="anModal" hidden role="dialog" aria-modal="true">
+  <div class="mb anmb">
+    <div class="bh red"><span id="anTitle"></span><button class="x" id="anx" aria-label="Close">×</button></div>
+    <div class="anl" id="anList"></div>
+  </div>
+</div>
+<div class="lb" id="lb" onclick="this.classList.remove('on')"><img id="lbi" alt=""></div>
+
+<!-- ===== COOKIE NOTICE - bottom of the page until the visitor clicks OK (js/cookie-notice.js) =====
+     Laravel: resources/views/portal/partials/cookie-notice.blade.php -->
+<div class="cookie-notice" id="cookieNotice" role="region" aria-label="Cookie notice" hidden
+     data-en="This website uses only essential cookies – to keep staff logged in securely and to remember your language. No tracking or advertising cookies are used."
+     data-mr="ही वेबसाइट फक्त आवश्यक कुकीज वापरते – कर्मचाऱ्यांचे लॉगिन सुरक्षित ठेवण्यासाठी आणि तुमची भाषा लक्षात ठेवण्यासाठी. ट्रॅकिंग किंवा जाहिरात कुकीज वापरल्या जात नाहीत."
+     data-hi="यह वेबसाइट केवल आवश्यक कुकीज़ का उपयोग करती है – कर्मचारियों का लॉगिन सुरक्षित रखने और आपकी भाषा याद रखने के लिए। ट्रैकिंग या विज्ञापन कुकीज़ का उपयोग नहीं होता।"
+     data-ok-en="OK, got it" data-ok-mr="ठीक आहे" data-ok-hi="ठीक है">
+    <p id="cookieNoticeText"></p>
+    <button type="button" class="btn btn-n" id="cookieNoticeOk"></button>
+</div>
+
+<!-- Scripts - order matters: settings, then texts, then the logic that uses them -->
+<script src="js/settings.js"></script>
+<script src="js/texts.js"></script>
+<script src="js/portal.js"></script>
+<script src="js/cookie-notice.js"></script>
+</body>
+</html>

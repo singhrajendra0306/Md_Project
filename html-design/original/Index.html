@@ -1,0 +1,1292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Online Admission Portal 2026-27 | Maharshi Dayanand College, Parel</title>
+<meta name="description" content="Online Admission Portal of Maharshi Dayanand College of Arts, Science & Commerce, Parel, Mumbai.">
+<meta name="theme-color" content="#0b2e59">
+<link rel="icon" href="https://www.mdcollegeonline.in/resources/img/College_Logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700;900&family=Source+Sans+3:wght@400;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Serif+Devanagari:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0b2e59; --navy-d:#071f3d; --navy-l:#e8eef6; --red:#b8122b; --amber:#f2b01e;
+  --bg:#ffffff; --white:#fff; --ink:#1f2933; --muted:#5b6672; --line:#d5dbe3; --line-l:#e7ebf0;
+  --ok:#15803d; --ok-bg:#e8f5ec;
+  --serif:"Merriweather","Noto Serif Devanagari",Georgia,serif;
+  --sans:"Source Sans 3","Noto Sans Devanagari",Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:60px}
+body{font-family:var(--sans);font-size:14.5px;line-height:1.55;color:var(--ink);background:var(--bg)}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+button,input{font-family:inherit}
+.w{max-width:1240px;margin:0 auto;padding:0 16px}
+svg.i{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+
+/* Utility strip */
+.util{background:var(--navy-d);color:#c9d4e3;font-size:12.5px}
+.util .w{display:flex;align-items:center;gap:18px;height:32px}
+.util span,.util a{display:inline-flex;align-items:center;gap:5px}
+.util a:hover{color:#fff}
+.util .r{margin-left:auto;display:flex;gap:14px;align-items:center}
+.lang{display:flex;border:1px solid #3b5578}
+.lang button{background:none;border:0;color:#c9d4e3;font-size:12px;font-weight:600;padding:3px 9px;cursor:pointer}
+.lang button.on{background:var(--amber);color:#1f1300}
+
+/* Masthead */
+.mast{background:var(--white);border-bottom:3px solid var(--amber)}
+.mast .w{display:flex;align-items:center;gap:16px;padding:14px 16px}
+.mast img{height:78px;width:auto}
+.mast .nm{font-family:var(--serif);font-weight:900;color:var(--navy);font-size:24px;line-height:1.2}
+.mast .sb{font-size:13px;color:var(--muted);margin-top:4px}
+.mast .sb b{color:var(--red);font-weight:700}
+.mast .port{margin-left:auto;text-align:right;border-left:1px solid var(--line);padding-left:18px}
+.mast .port b{display:block;font-family:var(--serif);color:var(--red);font-size:17px}
+.mast .port span{font-size:12.5px;color:var(--muted)}
+
+/* Nav */
+nav.main{background:var(--navy);position:sticky;top:0;z-index:50;box-shadow:0 2px 6px rgba(0,0,0,.18)}
+nav.main .w{display:flex;align-items:stretch}
+nav.main ul{list-style:none;display:flex}
+nav.main li{position:relative}
+nav.main li>a{display:flex;align-items:center;gap:6px;color:#fff;font-weight:600;font-size:14px;padding:13px 13px;white-space:nowrap;border-right:1px solid rgba(255,255,255,.1)}
+nav.main li:first-child>a{border-left:1px solid rgba(255,255,255,.1)}
+nav.main li>a:hover,nav.main li:focus-within>a{background:var(--red)}
+nav.main .dd{display:none;position:absolute;left:0;top:calc(100% + 6px);min-width:280px;background:var(--white);border-radius:12px;padding:6px;box-shadow:0 14px 36px rgba(11,46,89,.22);border:1px solid var(--line-l);z-index:60}
+nav.main .dd::before{content:"";position:absolute;left:0;right:0;top:-8px;height:8px}
+nav.main li:hover .dd,nav.main li:focus-within .dd{display:block}
+.dd a{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:11px 14px;border-radius:8px;font-size:14.5px;color:var(--ink);transition:background .15s,color .15s}
+.dd a::after{content:"→";color:var(--navy);opacity:0;transform:translateX(-6px);transition:opacity .15s,transform .15s}
+.dd a:hover{background:#e9f5fd;color:#0a6ab8}
+.dd a:hover::after{opacity:1;transform:none;color:#0a6ab8}
+.dd a small{margin-left:auto}
+.dd a small{font-size:11px;font-weight:700;padding:1px 6px}
+.admnav{position:relative}
+#admSup{position:relative;top:-9px;margin-left:4px;font-size:9.5px;font-weight:800;letter-spacing:.5px;line-height:1;padding:2px 5px 2px;border-radius:3px;text-transform:uppercase}
+#admSup.open{background:#22c55e;color:#04210f;box-shadow:0 0 0 0 rgba(34,197,94,.7);animation:supPulse 1.6s infinite}
+#admSup.closed{background:#e5484d;color:#fff}
+@keyframes supPulse{70%{box-shadow:0 0 0 7px rgba(34,197,94,0)}100%{box-shadow:0 0 0 0 rgba(34,197,94,0)}}
+@media (prefers-reduced-motion:reduce){#admSup.open{animation:none}}
+nav.main .nlog{margin-left:auto;display:flex;align-items:center}
+nav.main .nlog a{display:inline-flex;align-items:center;gap:6px;background:var(--amber);color:#1f1300;font-weight:700;padding:8px 16px;font-size:13.5px;white-space:nowrap}
+nav.main .nlog a:hover{background:#ffc94a}
+.burger{display:none;background:none;border:0;color:#fff;padding:10px 12px;font-size:20px;cursor:pointer}
+
+/* Ticker */
+.tick{background:var(--white);border-bottom:1px solid var(--line)}
+.tick .w{display:flex;align-items:stretch;height:38px}
+.tick .lbl{flex:none;background:var(--red);color:#fff;font-weight:700;font-size:12.5px;letter-spacing:.6px;text-transform:uppercase;display:flex;align-items:center;padding:0 14px;position:relative}
+.tick .lbl::after{content:"";position:absolute;right:-10px;top:0;border-left:10px solid var(--red);border-top:19px solid transparent;border-bottom:19px solid transparent}
+.tick .tr{flex:1;overflow:hidden;white-space:nowrap;display:flex;align-items:center;padding-left:18px}
+.tick .tr div{display:inline-block;padding-left:100%;animation:tk 38s linear infinite}
+.tick .tr:hover div{animation-play-state:paused}
+.tick .tr span{margin-right:56px}
+.tick .tr span::before{content:"■";color:var(--red);font-size:9px;margin-right:8px;vertical-align:2px}
+@keyframes tk{to{transform:translateX(-100%)}}
+
+/* Boxes */
+.box{background:var(--white);border:1px solid var(--line);margin-bottom:16px}
+.bh{background:var(--navy);color:#fff;font-weight:700;font-size:14.5px;padding:9px 14px;display:flex;align-items:center;gap:8px;text-transform:uppercase;letter-spacing:.4px}
+.bh.red{background:var(--red)}
+.bh .ex{margin-left:auto;text-transform:none;letter-spacing:0;font-size:12px;font-weight:600;opacity:.85}
+.bb{padding:14px}
+
+/* 3 columns */
+.cols{display:grid;grid-template-columns:290px minmax(0,1fr) 330px;grid-template-areas:"adm notice login" "help dates dates";gap:16px;padding-top:16px;margin-bottom:16px;align-items:stretch}
+.cols>.box{margin-bottom:0;display:flex;flex-direction:column;min-width:0}
+#admission{grid-area:adm}#notices{grid-area:notice}#login{grid-area:login}#help{grid-area:help}#dates{grid-area:dates}
+.cols>.box>.nbf{margin-top:auto}
+#login .bb{flex:1;display:flex;flex-direction:column;padding:10px 14px}
+#login .note{font-size:12px;padding:6px 9px;margin-bottom:8px;line-height:1.4}
+#login .lf label{margin-bottom:3px}
+#login .lf .fld{margin-bottom:9px}
+#login .lf input{padding:7px 10px 7px 34px}
+.lrow2{display:flex;justify-content:space-between;align-items:baseline}
+.lrow2 a{font-size:12.5px;font-weight:600;color:var(--red)}
+.lrow2 a:hover{text-decoration:underline}
+#login .btn.full{padding:9px 18px;margin-top:2px}
+#login .secure{margin-top:auto;padding-top:8px;font-size:11.5px;flex-wrap:nowrap}
+#login #pay{display:none}
+#admission .adm{flex:1;display:flex;flex-direction:column;overflow:auto;min-height:0}
+#admission .adm-closed{flex:1;align-items:center}
+#help .bb{flex:1}
+
+/* Left: admission + quick links */
+.adm a,.adm div.it{display:flex;align-items:center;gap:10px;padding:11px 14px;border-bottom:1px solid var(--line-l)}
+.adm .it:last-child{border-bottom:0}
+.adm .lv{flex:none;width:34px;height:34px;background:var(--navy);color:#fff;font-weight:700;font-size:13px;display:grid;place-items:center}
+.adm b{display:block;font-size:14px;color:var(--navy)}
+.adm small{display:block;font-size:12px;color:var(--muted);line-height:1.3}
+.adm a:hover{background:var(--navy-l)}
+.adm .off{opacity:.85}
+.adm .off .lv{background:#8a96a5}
+.tag{display:inline-block;font-size:11px;font-weight:700;padding:1px 6px;margin-top:3px;border:1px solid currentColor}
+.tag.on{color:var(--ok);background:var(--ok-bg)}
+.tag.soon{color:#8a5a00;background:#fff6dc}
+.tag.cl{color:#6b7280;background:#f3f4f6}
+.ql{list-style:none}
+.ql a{display:flex;align-items:center;gap:8px;padding:9px 14px;border-bottom:1px dotted var(--line);font-size:14px}
+.ql li:last-child a{border-bottom:0}
+.ql a::before{content:"›";color:var(--red);font-weight:700;font-size:17px;line-height:1}
+.ql a:hover{color:var(--red);background:#fafbfc}
+
+.adm .lv.lv-sr{background:#5b2a86}.adm .lv.lv-pg{background:#8a5a00}.adm .lv.lv-all{background:#6b7280}
+.adm .lv{font-size:11px}
+.adm .adm-closed{align-items:flex-start;font-size:13.5px;color:#7a4b00;background:#fff8e6}
+.adm .adm-closed svg{color:#b7791f;margin-top:3px}
+.ql-off{display:flex;align-items:center;gap:8px;padding:9px 14px;border-bottom:1px dotted var(--line);font-size:14px;color:#9aa4b1}
+.ql-off::before{content:"›";color:#c9ced6;font-weight:700;font-size:17px;line-height:1}
+.ql-off small{margin-left:auto;font-size:10.5px;font-weight:700;text-transform:uppercase;border:1px solid #d5dbe3;padding:0 5px;color:#9aa4b1}
+.ql li:last-child .ql-off{border-bottom:0}
+/* Schedule */
+.dtf{display:flex;gap:0;flex-wrap:wrap;padding:10px 14px;border-bottom:1px solid var(--line-l)}
+.dtf button{background:#fff;border:1px solid var(--navy);margin-right:-1px;color:var(--navy);font-weight:600;font-size:13px;padding:5px 12px;cursor:pointer;font-family:inherit}
+.dtf button.on{background:var(--navy);color:#fff}
+.dtw{overflow:auto}
+.dtw.exp{max-height:520px}
+#dtStatus[hidden]{display:none}
+.clb{display:inline-block;font-size:11.5px;font-weight:700;padding:1px 7px;white-space:nowrap;color:#fff;background:#6b7280}
+.clb.cl-fyjc,.clb.cl-jr{background:var(--navy)}.clb.cl-fy,.clb.cl-sr{background:#5b2a86}.clb.cl-pg{background:#8a5a00}.clb.cl-all{background:#6b7280}
+tr.ev-on td{background:#effaf3 !important}
+tr.ev-adm td:nth-child(2){font-weight:700;color:var(--ok)}
+tr.ev-done td{color:#9aa4b1}
+.adm-up{border-top:1px solid var(--line-l)}
+.adm-uph{display:flex;align-items:center;gap:6px;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.4px;color:var(--navy);padding:9px 14px 4px}
+.adm a.adm-upi,.adm a.adm-upl{display:block;gap:0;align-items:initial}
+.adm-upi{display:block;padding:7px 14px;border-bottom:1px dotted var(--line)}
+.adm-upi b{display:block;color:var(--navy);font-size:13.5px}
+.adm-upi span{font-size:13px;color:var(--ok);font-weight:600}
+.adm-upi:hover{background:var(--navy-l)}
+.adm-upl{display:block;padding:8px 14px;font-size:13px;font-weight:700;color:var(--red)}
+/* Center: notices + dates */
+.nbcal{margin-left:auto;display:flex;align-items:center;gap:6px;text-transform:none;letter-spacing:0;font-size:12.5px;font-weight:600}
+.nbcal input{border:1px solid rgba(255,255,255,.5);background:#fff;color:var(--ink);font-family:inherit;font-size:13px;padding:3px 6px;border-radius:3px;cursor:pointer}
+.nbs.arch{background:var(--navy-l);color:var(--navy)}
+.nbs a{margin-left:auto;color:var(--red);font-weight:700;cursor:pointer;white-space:nowrap}
+.nbs{display:flex;align-items:center;gap:8px;padding:8px 14px;font-size:13px;font-weight:600;border-bottom:1px solid var(--line-l)}
+.nbs.none{background:#fff8e6;color:#7a4b00}
+.nbs.yes{background:var(--ok-bg);color:var(--ok)}
+.nbs svg{flex:none}
+.nbv{overflow:hidden;transition:height .45s ease}
+.nbv.all{overflow:auto;max-height:520px}
+.nb{list-style:none}
+.nbv{cursor:pointer}
+.nb.scroll{animation:nbScroll linear infinite}
+.nbv:hover .nb.scroll{animation-play-state:paused}
+@keyframes nbScroll{from{transform:translateY(0)}to{transform:translateY(-50%)}}
+.anmb{max-width:680px}
+.anl{max-height:70vh;overflow:auto}
+.anh{position:sticky;top:0;background:var(--navy-l);color:var(--navy);font-weight:700;font-size:13px;padding:6px 14px;border-bottom:1px solid var(--line);z-index:1}
+.nb li.today{background:#f2f8ff !important}
+.tday{display:inline-block;background:var(--ok);color:#fff;font-size:10px;font-weight:700;padding:0 5px;margin-right:6px}
+.nbf{border-top:1px solid var(--line-l);text-align:right;padding:6px 14px}
+.nbf button{background:none;border:0;color:var(--red);font-weight:700;font-size:13px;cursor:pointer;font-family:inherit}
+.nbf button:hover{text-decoration:underline}
+.nb li{display:flex;gap:12px;padding:11px 14px;border-bottom:1px solid var(--line-l);background:#fff}
+.nb .dt{flex:none;width:58px;text-align:center;border:1px solid var(--line);background:var(--white);line-height:1.1;align-self:flex-start}
+.nb .dt b{display:block;background:var(--navy);color:#fff;font-size:11px;padding:2px 0;text-transform:uppercase}
+.nb .dt span{display:block;font-size:19px;font-weight:700;color:var(--navy);padding:3px 0}
+.nb p{font-size:14px}
+.new{display:inline-block;background:var(--red);color:#fff;font-size:10px;font-weight:700;padding:0 5px;margin-right:6px;animation:bl 1.2s steps(2) infinite}
+@keyframes bl{50%{opacity:.4}}
+table{width:100%;border-collapse:collapse}
+th,td{padding:9px 12px;text-align:left;border:1px solid var(--line-l);font-size:14px}
+th{background:var(--navy-l);color:var(--navy);font-weight:700;font-size:13px}
+tbody tr:nth-child(even) td{background:#fafbfc}
+td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+
+/* Right: login */
+.lf label{display:block;font-weight:600;font-size:13px;margin:0 0 4px}
+.lf .fld{position:relative;margin-bottom:12px}
+.lf input{width:100%;padding:9px 10px 9px 34px;border:1px solid #b9c3cf;font-size:14px;background:#fff;color:var(--ink)}
+.lf input:focus{outline:2px solid var(--amber);outline-offset:0;border-color:var(--navy)}
+.lf input.bad{border-color:var(--red)}
+.lf .fld>span{position:absolute;left:10px;top:50%;transform:translateY(-50%);color:#7b8794;display:flex}
+.lf .eye{position:absolute;right:4px;top:50%;transform:translateY(-50%);background:none;border:0;color:var(--navy);font-size:12px;font-weight:700;cursor:pointer;padding:4px 6px}
+.lf .row{display:flex;justify-content:space-between;align-items:center;margin-top:-4px;margin-bottom:12px;font-size:13px}
+.lf .row a{color:var(--red);font-weight:600}
+.lf .row a:hover{text-decoration:underline}
+.lerr{background:#fdecee;color:var(--red);border-left:3px solid var(--red);font-size:13px;padding:6px 10px;margin-bottom:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;cursor:pointer;font-weight:700;font-size:14.5px;padding:10px 18px;transition:background .15s}
+.btn-n{background:var(--navy);color:#fff}.btn-n:hover{background:var(--red)}
+.btn-r{background:var(--red);color:#fff}.btn-r:hover{background:var(--navy)}
+.btn-o{background:#fff;color:var(--navy);border:1px solid var(--navy)}.btn-o:hover{background:var(--navy-l)}
+.btn.full{width:100%}
+.note{font-size:12.5px;color:var(--muted);background:#f6f8fb;border:1px solid var(--line-l);padding:8px 10px;margin-bottom:12px}
+.hd p{display:flex;gap:8px;align-items:flex-start;font-size:14px;margin-bottom:8px}
+.hd p svg{color:var(--red);margin-top:3px}
+.hd a{color:var(--navy);font-weight:700}
+.hd img{border:1px solid var(--line);margin-top:8px;cursor:zoom-in}
+.secure{font-size:12px;color:var(--muted);margin-top:10px;display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.secure svg{color:var(--ok)}
+.secure em{font-style:normal;border:1px solid var(--line);padding:0 5px;font-size:11px;color:var(--ink)}
+
+/* Full-width sections */
+.sec{margin-top:4px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr)}
+.step{padding:16px;border-right:1px solid var(--line-l);position:relative}
+.step:last-child{border-right:0}
+.step .no{display:inline-grid;place-items:center;width:30px;height:30px;background:var(--red);color:#fff;font-weight:700;margin-bottom:8px}
+.step h4{color:var(--navy);font-size:15px;margin-bottom:4px}
+.step p{font-size:13.5px;color:var(--muted)}
+.step:not(:last-child)::after{content:"";position:absolute;right:-7px;top:22px;width:12px;height:12px;background:#fff;border-top:1px solid var(--line);border-right:1px solid var(--line);transform:rotate(45deg);z-index:1}
+.ftools{display:flex;gap:10px;flex-wrap:wrap;padding:12px 14px;border-bottom:1px solid var(--line-l);align-items:center}
+.ftabs{display:flex;flex-wrap:wrap;gap:0;border:1px solid var(--navy)}
+.ftabs button{background:#fff;border:0;border-right:1px solid var(--navy);color:var(--navy);font-weight:600;font-size:13px;padding:7px 12px;cursor:pointer}
+.ftabs button:last-child{border-right:0}
+.ftabs button.on{background:var(--navy);color:#fff}
+.fs{position:relative;flex:1;min-width:220px}
+.fs input{width:100%;padding:8px 10px 8px 32px;border:1px solid #b9c3cf;font-size:14px}
+.fs span{position:absolute;left:10px;top:50%;transform:translateY(-50%);color:#7b8794;display:flex}
+.ftbl{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.ftbl.open{max-height:620px;overflow:auto}
+.fhint{padding:14px;color:var(--muted);font-size:14px;display:flex;align-items:center;gap:8px}
+.fhint[hidden]{display:none}
+tr.g .gh{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}
+tr.g .rg small{font-weight:600;color:#8a6a1f;font-size:12px}
+.fhint::before{content:"ⓘ";color:var(--navy);font-weight:700}
+tr.g{cursor:pointer}
+tr.g:hover td{background:#fff0c4 !important}
+tr.g:focus{outline:2px solid var(--amber);outline-offset:-2px}
+tr.g .chev{display:inline-block;width:16px;color:var(--navy);transition:transform .2s}
+tr.g.op .chev{transform:rotate(90deg)}
+tr.g .cnt{font-weight:600;font-size:12px;color:#8a6a1f;margin-left:6px}
+tr.g .rg{font-weight:700;color:var(--navy)}
+tr.fr td:first-child{padding-left:30px}
+.ftbl th{position:sticky;top:0}
+tr.g td{background:#fff6dc !important;color:#6b4a00;font-weight:700}
+.fnote{font-size:12.5px;color:var(--muted);padding:10px 14px;border-top:1px solid var(--line-l)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+ol.li,ul.li{padding:4px 14px 4px 34px}
+ol.li li,ul.li li{padding:6px 0;border-bottom:1px dotted var(--line);font-size:14px}
+ol.li li:last-child,ul.li li:last-child{border-bottom:0}
+.warn{margin:8px 14px 14px;background:#fdecee;border:1px solid #f3c1c8;color:var(--red);font-weight:700;padding:9px 12px;font-size:13.5px}
+.faq details{border-bottom:1px solid var(--line-l)}
+.faq summary{cursor:pointer;list-style:none;padding:11px 14px 11px 36px;font-weight:700;color:var(--navy);position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::before{content:"+";position:absolute;left:12px;top:9px;width:16px;height:16px;border:1px solid var(--navy);display:grid;place-items:center;font-size:13px;line-height:1}
+.faq details[open] summary::before{content:"–";background:var(--navy);color:#fff}
+.faq details p{padding:0 14px 12px 36px;color:var(--muted)}
+
+/* Footer */
+footer{background:var(--navy-d);color:#c2cddb;margin-top:20px;border-top:4px solid var(--amber)}
+footer .fc{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:28px;padding:26px 16px}
+footer h5{color:#fff;font-size:14px;text-transform:uppercase;letter-spacing:.6px;margin-bottom:10px;padding-bottom:6px;border-bottom:1px solid rgba(255,255,255,.15)}
+footer p,footer li{font-size:13.5px;margin-bottom:6px}
+footer ul{list-style:none}
+footer a:hover{color:#fff;text-decoration:underline}
+footer .bt{background:#04152b;font-size:12.5px}
+footer .bt .w{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:10px 16px}
+
+/* Popup */
+.modal{position:fixed;inset:0;z-index:100;background:rgba(4,21,43,.65);display:flex;align-items:center;justify-content:center;padding:16px}
+.modal[hidden]{display:none}
+.mb{width:100%;max-width:520px;background:#fff;border-top:4px solid var(--amber);box-shadow:0 20px 50px rgba(0,0,0,.35)}
+.mb .bh{font-size:15px}
+.mb .x{margin-left:auto;background:none;border:0;color:#fff;font-size:22px;line-height:1;cursor:pointer}
+.mb table td{vertical-align:middle}
+.lb{position:fixed;inset:0;background:rgba(0,0,0,.85);display:none;align-items:center;justify-content:center;z-index:110;padding:16px}
+.lb.on{display:flex}
+.lb img{max-height:92vh}
+
+
+/* Help desk finder */
+.hdi{font-size:13.5px;color:var(--muted);margin-bottom:10px}
+.hl{display:block;font-weight:700;font-size:12.5px;text-transform:uppercase;letter-spacing:.4px;color:var(--navy);margin:8px 0 5px}
+.seg3{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--navy)}
+.seg3 button{background:#fff;border:0;border-right:1px solid var(--navy);color:var(--navy);font-weight:600;font-size:12.5px;padding:7px 2px;cursor:pointer;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.seg3{grid-template-columns:1fr 1fr 1.3fr !important}
+.seg3 button:last-child{border-right:0}
+.seg3 button.on{background:var(--navy);color:#fff}
+#hc{width:100%;padding:8px;border:1px solid #b9c3cf;font-size:14px;background:#fff;color:var(--ink)}
+#hc:disabled{background:#f3f5f8;color:#9aa4b1}
+#hc:focus{outline:2px solid var(--amber)}
+.hcard{margin-top:12px;border:1px solid var(--line);border-left:4px solid var(--red);background:#fbfcfd}
+.hct{background:var(--navy-l);color:var(--navy);font-weight:700;font-size:13.5px;padding:7px 10px}
+.hrow{display:flex;gap:9px;align-items:flex-start;padding:7px 10px;border-top:1px solid var(--line-l);font-size:14px}
+.hrow svg{color:var(--red);margin-top:3px}
+.hrow small{display:block;font-size:11.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.3px}
+.hrow a{color:var(--navy);font-weight:700}
+.hfb{padding:8px 10px;border-top:1px solid var(--line-l);font-size:13px;color:#7a4b00;background:#fff8e6}
+.hfb a{color:var(--navy);font-weight:700}
+.hchart{display:inline-flex;align-items:center;gap:6px;margin-top:12px;font-size:13px;font-weight:600;color:var(--red)}
+.hchart:hover{text-decoration:underline}
+/* Admission process selector */
+.psub{color:var(--muted);margin-bottom:12px}
+.pcards{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.pc{display:flex;flex-direction:column;align-items:flex-start;gap:10px;text-align:left;background:#fff;border:1px solid var(--line);border-top:3px solid var(--navy);padding:14px;cursor:pointer;font-family:inherit;color:var(--ink);transition:box-shadow .15s,border-color .15s,transform .15s}
+.pc:hover{box-shadow:0 8px 20px rgba(11,46,89,.12);border-top-color:var(--red);transform:translateY(-2px)}
+.pc .lv{width:40px;height:40px;background:var(--navy);color:#fff;font-weight:700;display:grid;place-items:center}
+.pc.ex{border-top-color:var(--red)}
+.pc.ex .lv{background:var(--red)}
+.pc .pt small{display:block;font-size:11px;font-weight:700;letter-spacing:.6px;text-transform:uppercase;color:var(--red)}
+.pc .pt b{display:block;font-size:15.5px;color:var(--navy);line-height:1.25}
+.pc .pt em{display:block;font-style:normal;font-size:13px;color:var(--muted)}
+.pc .pv{margin-top:auto;font-size:13px;font-weight:700;color:var(--red)}
+.pmb{max-width:600px}
+.ptl{list-style:none;counter-reset:ps;max-height:60vh;overflow:auto;margin-bottom:14px}
+.ptl li{counter-increment:ps;position:relative;padding:0 0 14px 44px}
+.ptl li::before{content:counter(ps);position:absolute;left:0;top:0;width:28px;height:28px;background:var(--navy);color:#fff;font-weight:700;display:grid;place-items:center;font-size:13px}
+.ptl li:not(:last-child)::after{content:"";position:absolute;left:13px;top:30px;bottom:2px;width:2px;background:var(--line)}
+.ptl b{display:block;color:var(--navy);font-size:15px}
+.ptl span{font-size:14px;color:var(--muted)}
+.pact{display:flex;gap:10px;align-items:center;flex-wrap:wrap;border-top:1px solid var(--line-l);padding-top:12px}
+@media (max-width:820px){.pcards{grid-template-columns:1fr 1fr}}
+@media (max-width:480px){.pcards{grid-template-columns:1fr}.pc{flex-direction:row;align-items:center}.pc .pv{margin:0 0 0 auto}}
+
+/* Side wallpaper (own hand-drawn chemistry, physics, botany, zoology + geology symbols, SVG) — left & right margins only */
+body::before,body::after{content:"";position:fixed;top:0;bottom:0;width:calc((100vw - 1240px) / 2);z-index:-1;pointer-events:none;
+  background-image:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI5MDAiIGhlaWdodD0iMjUwMCIgdmlld0JveD0iMCAwIDkwMCAyNTAwIj48ZyBmb250LWZhbWlseT0iJ1NlZ29lIFByaW50JywnQnJhZGxleSBIYW5kJywnQ29taWMgU2FucyBNUycsJ0NoYWxrYm9hcmQgU0UnLGN1cnNpdmUiIGZpbGw9IiM2ZjgxOTkiIHN0cm9rZT0iIzZmODE5OSIgc3Ryb2tlLXdpZHRoPSIyLjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PGcgdHJhbnNmb3JtPSJyb3RhdGUoOCAxMzYgMTIxKSI+PHBvbHlnb24gZmlsbD0ibm9uZSIgcG9pbnRzPSIxMzYsNzkgMTAwLDEwMCAxMDAsMTQyIDEzNiwxNjMgMTcyLDE0MiAxNzIsMTAwIi8+PGNpcmNsZSBmaWxsPSJub25lIiBjeD0iMTM2IiBjeT0iMTIxIiByPSIyMyIvPjxsaW5lIHgxPSIxMzYiIHkxPSI3OSIgeDI9IjEzNiIgeTI9IjU5Ii8+PHRleHQgc3Ryb2tlPSJub25lIiB4PSIxMzYiIHk9IjUzIiBmb250LXNpemU9IjIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5IPC90ZXh0PjxsaW5lIHgxPSIxMDAiIHkxPSIxMDAiIHgyPSI4MiIgeTI9IjkwIi8+PHRleHQgc3Ryb2tlPSJub25lIiB4PSI3MSIgeT0iOTAiIGZvbnQtc2l6ZT0iMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkg8L3RleHQ+PGxpbmUgeDE9IjEwMCIgeTE9IjE0MiIgeDI9IjgyIiB5Mj0iMTUyIi8+PHRleHQgc3Ryb2tlPSJub25lIiB4PSI3MSIgeT0iMTY2IiBmb250LXNpemU9IjIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5IPC90ZXh0PjxsaW5lIHgxPSIxMzYiIHkxPSIxNjMiIHgyPSIxMzYiIHkyPSIxODMiLz48dGV4dCBzdHJva2U9Im5vbmUiIHg9IjEzNiIgeT0iMjAzIiBmb250LXNpemU9IjIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5IPC90ZXh0PjxsaW5lIHgxPSIxNzIiIHkxPSIxNDIiIHgyPSIxOTAiIHkyPSIxNTIiLz48dGV4dCBzdHJva2U9Im5vbmUiIHg9IjIwMSIgeT0iMTY2IiBmb250LXNpemU9IjIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5IPC90ZXh0PjxsaW5lIHgxPSIxNzIiIHkxPSIxMDAiIHgyPSIxOTAiIHkyPSI5MCIvPjx0ZXh0IHN0cm9rZT0ibm9uZSIgeD0iMjAxIiB5PSI5MCIgZm9udC1zaXplPSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+SDwvdGV4dD48L2c+PHRleHQgc3Ryb2tlPSJub25lIiB4PSI0NjgiIHk9IjE0NyIgZm9udC1zaXplPSIzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgdHJhbnNmb3JtPSJyb3RhdGUoLTQgNDY4IDE0NykiPkJlQ2w8dHNwYW4gZHk9IjkiIGZvbnQtc2l6ZT0iMjEiPjI8L3RzcGFuPjwvdGV4dD48ZyB0cmFuc2Zvcm09InJvdGF0ZSg0IDc0MiAxNDUpIj48Y2lyY2xlIGN4PSI3NDIiIGN5PSIxNDUiIHI9IjciIHN0cm9rZT0ibm9uZSIvPjxlbGxpcHNlIGZpbGw9Im5vbmUiIGN4PSI3NDIiIGN5PSIxNDUiIHJ4PSI2MiIgcnk9IjIwIiB0cmFuc2Zvcm09InJvdGF0ZSgwIDc0MiAxNDUpIi8+PGNpcmNsZSBjeD0iODA0IiBjeT0iMTQ1IiByPSI1IiBmaWxsPSJ3aGl0ZSIvPjxlbGxpcHNlIGZpbGw9Im5vbmUiIGN4PSI3NDIiIGN5PSIxNDUiIHJ4PSI2MiIgcnk9IjIwIiB0cmFuc2Zvcm09InJvdGF0ZSg2MCA3NDIgMTQ1KSIvPjxjaXJjbGUgY3g9Ijc3MyIgY3k9IjE5OSIgcj0iNSIgZmlsbD0id2hpdGUiLz48ZWxsaXBzZSBmaWxsPSJub25lIiBjeD0iNzQyIiBjeT0iMTQ1IiByeD0iNjIiIHJ5PSIyMCIgdHJhbnNmb3JtPSJyb3RhdGUoMTIwIDc0MiAxNDUpIi8+PGNpcmNsZSBjeD0iNzExIiBjeT0iMTk5IiByPSI1IiBmaWxsPSJ3aGl0ZSIvPjwvZz48dGV4dCBzdHJva2U9Im5vbmUiIHg9IjE4MCIgeT0iMzY4IiBmb250LXNpemU9IjM0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiB0cmFuc2Zvcm09InJvdGF0ZSg2IDE4MCAzNjgpIj5IPHRzcGFuIGR5PSIxMCIgZm9udC1zaXplPSIyMiI+MjwvdHNwYW4+PHRzcGFuIGR5PSItMTAiPlM8L3RzcGFuPjwvdGV4dD48ZyB0cmFuc2Zvcm09InJvdGF0ZSgtOCA0NDUgMzk1KSI+PHBhdGggZmlsbD0ibm9uZSIgZD0iTSA0MTUgMzY1IEMgNDM1IDM0MCA0NjUgMzU1IDQ3MyAzNzMgQyA1MDAgMzY1IDUxNSAzOTAgNDkwIDQwMyBDIDUwNSA0MjUgNDc1IDQ0MCA0NTcgNDI1IEMgNDQ1IDQ1MCA0MTAgNDQ1IDQxNSA0MjAgQyAzODMgNDI1IDM3NSAzOTcgNDAwIDM5MCBDIDM4NSAzNzMgNDAwIDM1NyA0MTUgMzY1IFoiLz48Y2lyY2xlIGZpbGw9Im5vbmUiIGN4PSI0NDAiIGN5PSIzOTUiIHI9IjEzIi8+PGNpcmNsZSBjeD0iNDQyIiBjeT0iMzkzIiByPSIzLjUiIHN0cm9rZT0ibm9uZSIvPjxjaXJjbGUgZmlsbD0ibm9uZSIgY3g9IjQ2NyIgY3k9IjM4MyIgcj0iNiIvPjxjaXJjbGUgZmlsbD0ibm9uZSIgY3g9IjQxNSIgY3k9IjQxMyIgcj0iNSIvPjxjaXJjbGUgZmlsbD0ibm9uZSIgY3g9IjQ2MyIgY3k9IjQxNyIgcj0iNCIvPjxjaXJjbGUgZmlsbD0ibm9uZSIgY3g9IjQyMyIgY3k9IjM3NyIgcj0iMyIvPjwvZz48dGV4dCBzdHJva2U9Im5vbmUiIHg9IjcxNiIgeT0iMzgwIiBmb250LXNpemU9IjMyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiB0cmFuc2Zvcm09InJvdGF0ZSg2IDcxNiAzODApIj5IQ2w8L3RleHQ+PGcgdHJhbnNmb3JtPSJyb3RhdGUoLTYgMTIzIDYwNCkiPjxjaXJjbGUgZmlsbD0ibm9uZSIgY3g9IjczIiBjeT0iNTY2IiByPSIxNiIvPjxsaW5lIHgxPSI5NSIgeTE9IjU2NiIgeDI9IjEwNCIgeTI9IjU2NiIvPjxsaW5lIHgxPSI4OSIgeTE9IjU4MiIgeDI9Ijk1IiB5Mj0iNTg4Ii8+PGxpbmUgeDE9IjczIiB5MT0iNTg4IiB4Mj0iNzMiIHkyPSI1OTciLz48bGluZSB4MT0iNTciIHkxPSI1ODIiIHgyPSI1MSIgeTI9IjU4OCIvPjxsaW5lIHgxPSI1MSIgeTE9IjU2NiIgeDI9IjQyIiB5Mj0iNTY2Ii8+PGxpbmUgeDE9IjU3IiB5MT0iNTUwIiB4Mj0iNTEiIHkyPSI1NDQiLz48bGluZSB4MT0iNzMiIHkxPSI1NDQiIHgyPSI3MyIgeTI9IjUzNSIvPjxsaW5lIHgxPSI4OSIgeTE9IjU1MCIgeDI9Ijk1IiB5Mj0iNTQ0Ii8+PHBhdGggZmlsbD0ibm9uZSIgZD0iTSAxMTMgNjQyIEMgMTIxIDU5NCAxNzEgNTg2IDE5MSA2MDAgQyAxODUgNjM4IDE0NSA2NTIgMTEzIDY0MiBaIi8+PHBhdGggZmlsbD0ibm9uZSIgZD0iTSAxMDMgNjUwIEwgMTEzIDY0MiBRIDE1MSA2MjAgMTg3IDYwMiIvPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZS1kYXNoYXJyYXk9IjUgNSIgZD0iTSA5OSA1ODQgTCAxMzkgNjE0Ii8+PHBhdGggZmlsbD0ibm9uZSIgZD0iTSAxMzEgNjA4IGwgOCA2IGwgLTEwIDIiLz48dGV4dCBzdHJva2U9Im5vbmUiIHg9IjIwMyIgeT0iNTk2IiBmb250LXNpemU9IjE3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiB0cmFuc2Zvcm09InJvdGF0ZSgwIDIwMyA1OTYpIj5PPHRzcGFuIGR5PSI1IiBmb250LXNpemU9IjExIj4yPC90c3Bhbj48L3RleHQ+PHBhdGggZmlsbD0ibm9uZSIgZD0iTSAxODUgNTkyIGwgMTAgLTYiLz48dGV4dCBzdHJva2U9Im5vbmUiIHg9Ijg5IiB5PSI2NjYiIGZvbnQtc2l6ZT0iMTciIHRleHQtYW5jaG9yPSJtaWRkbGUiIHRyYW5zZm9ybT0icm90YXRlKDAgODkgNjY2KSI+Q088dHNwYW4gZHk9IjUiIGZvbnQtc2l6ZT0iMTEiPjI8L3RzcGFuPjwvdGV4dD48dGV4dCBzdHJva2U9Im5vbmUiIHg9IjE3MSIgeT0iNjcyIiBmb250LXNpemU9IjE3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiB0cmFuc2Zvcm09InJvdGF0ZSgwIDE3MSA2NzIpIj5IPHRzcGFuIGR5PSI1IiBmb250LXNpemU9IjExIj4yPC90c3Bhbj48dHNwYW4gZHk9Ii01Ij5PPC90c3Bhbj48L3RleHQ+PC9nPjx0ZXh0IHN0cm9rZT0ibm9uZSIgeD0iNDQ0IiB5PSI2NTEiIGZvbnQtc2l6ZT0iMzIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIHRyYW5zZm9ybT0icm90YXRlKC04IDQ0NCA2NTEpIj5OYU5PPHRzcGFuIGR5PSI5IiBmb250LXNpemU9IjIxIj4zPC90c3Bhbj48L3RleHQ+PGcgdHJhbnNmb3JtPSJyb3RhdGUoNCA3NjcgNjM0KSI+PHRleHQgc3Ryb2tlPSJub25lIiB4PSI3NjciIHk9IjY0NCIgZm9udC1zaXplPSIzMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+UzwvdGV4dD48bGluZSB4MT0iNzY3IiB5MT0iNjE3IiB4Mj0iNzY3IiB5Mj0iNTk0Ii8+PHRleHQgc3Ryb2tlPSJub25lIiB4PSI3NjciIHk9IjU4NyIgZm9udC1zaXplPSIyMiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+RjwvdGV4dD48Y2lyY2xlIGN4PSI3ODgiIGN5PSI1NjUiIHI9IjIiIHN0cm9rZT0ibm9uZSIvPjxjaXJjbGUgY3g9Ijc0NiIgY3k9IjU2NSIgcj0iMiIgc3Ryb2tlPSJub25lIi8+PGxpbmUgeDE9Ijc1MiIgeTE9IjYyNiIgeDI9IjczMiIgeTI9IjYxNCIvPjx0ZXh0IHN0cm9rZT0ibm9uZSIgeD0iNzE5IiB5PSI2MTQiIGZvbnQtc2l6ZT0iMjIiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkY8L3RleHQ+PGNpcmNsZSBjeD0iNzE4IiBjeT0iNTgxIiByPSIyIiBzdHJva2U9Im5vbmUiLz48Y2lyY2xlIGN4PSI2OTciIGN5PSI2MTgiIHI9IjIiIHN0cm9rZT0ibm9uZSIvPjxsaW5lIHgxPSI3NTIiIHkxPSI2NDIiIHgyPSI3MzIiIHkyPSI2NTQiLz48dGV4dCBzdHJva2U9Im5vbmUiIHg9IjcxOSIgeT0iNjY5IiBmb250LXNpemU9IjIyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5GPC90ZXh0PjxjaXJjbGUgY3g9IjY5NyIgY3k9IjY1MCIgcj0iMiIgc3Ryb2tlPSJub25lIi8+PGNpcmNsZSBjeD0iNzE4IiBjeT0iNjg3IiByPSIyIiBzdHJva2U9Im5vbmUiLz48bGluZSB4MT0iNzY3IiB5MT0iNjUxIiB4Mj0iNzY3IiB5Mj0iNjc0Ii8+PHRleHQgc3Ryb2tlPSJub25lIiB4PSI3NjciIHk9IjY5NyIgZm9udC1zaXplPSIyMiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+RjwvdGV4dD48Y2lyY2xlIGN4PSI3NDYiIGN5PSI3MDMiIHI9IjIiIHN0cm9rZT0ibm9uZSIvPjxjaXJjbGUgY3g9Ijc4OCIgY3k9IjcwMyIgcj0iMiIgc3Ryb2tlPSJub25lIi8+PGxpbmUgeDE9Ijc4MiIgeTE9IjY0MiIgeDI9IjgwMiIgeTI9IjY1NCIvPjx0ZXh0IHN0cm9rZT0ibm9uZSIgeD0iODE1IiB5PSI2NjkiIGZvbnQtc2l6ZT0iMjIiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkY8L3RleHQ+PGNpcmNsZSBjeD0iODE2IiBjeT0iNjg3IiByPSIyIiBzdHJva2U9Im5vbmUiLz48Y2lyY2xlIGN4PSI4MzciIGN5PSI2NTAiIHI9IjIiIHN0cm9rZT0ibm9uZSIvPjxsaW5lIHgxPSI3ODIiIHkxPSI2MjYiIHgyPSI4MDIiIHkyPSI2MTQiLz48dGV4dCBzdHJva2U9Im5vbmUiIHg9IjgxNSIgeT0iNjE0IiBmb250LXNpemU9IjIyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5GPC90ZXh0PjxjaXJjbGUgY3g9IjgzNyIgY3k9IjYxOCIgcj0iMiIgc3Ryb2tlPSJub25lIi8+PGNpcmNsZSBjeD0iODE2IiBjeT0iNTgxIiByPSIyIiBzdHJva2U9Im5vbmUiLz48L2c+PHRleHQgc3Ryb2tlPSJub25lIiB4PSIxMTkiIHk9Ijg3OCIgZm9udC1zaXplPSIzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgdHJhbnNmb3JtPSJyb3RhdGUoNiAxMTkgODc4KSI+S0NsPC90ZXh0PjxnIHRyYW5zZm9ybT0icm90YXRlKC00IDQyOSA4ODYpIj48cGF0aCBmaWxsPSJub25lIiBkPSJNIDM0OSA5MjYgTCAzODkgODYxIEwgNDE0IDg4OCBMIDQ0OSA4MzggTCA1MDkgOTI2IFoiLz48cGF0aCBmaWxsPSJub25lIiBkPSJNIDQ0OSA4MzggTCA0MzkgODU2IEwgNDUzIDg2MiBMIDQ2MyA4NTgiLz48cGF0aCBmaWxsPSJub25lIiBzdHJva2UtZGFzaGFycmF5PSIwIDAiIGQ9Ik0gMzY1IDkxNCBRIDM5Ni4wIDkwOCA0MjkgOTE0IFQgNDkxIDkxNCIvPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZS1kYXNoYXJyYXk9IjYgNSIgZD0iTSAzNzkgOTAwIFEgNDAzLjAgODk0IDQyOSA5MDAgVCA0NzcgOTAwIi8+PHBhdGggZmlsbD0ibm9uZSIgc3Ryb2tlLWRhc2hhcnJheT0iMCAwIiBkPSJNIDM5MyA4ODYgUSA0MTAuMCA4ODAgNDI5IDg4NiBUIDQ2MyA4ODYiLz48L2c+PGcgdHJhbnNmb3JtPSJyb3RhdGUoOCA3MTcgODU0KSI+PGVsbGlwc2UgZmlsbD0ibm9uZSIgY3g9IjcxNyIgY3k9Ijg1NCIgcng9IjY0IiByeT0iNDgiLz48Y2lyY2xlIGZpbGw9Im5vbmUiIGN4PSI3MDkiIGN5PSI4NTAiIHI9IjE3Ii8+PGNpcmNsZSBjeD0iNzEyIiBjeT0iODQ4IiByPSI1IiBzdHJva2U9Im5vbmUiLz48ZWxsaXBzZSBmaWxsPSJub25lIiBjeD0iNzQ5IiBjeT0iODc0IiByeD0iMTMiIHJ5PSI2IiB0cmFuc2Zvcm09InJvdGF0ZSgtMjAgNzQ5IDg3NCkiLz48cGF0aCBmaWxsPSJub25lIiBkPSJNIDczOSA4NzYgcSA0IC02IDggMCB0IDggMCB0IDggMCIvPjxwYXRoIGZpbGw9Im5vbmUiIGQ9Ik0gNzM1IDgyNCBxIDggNiAxNiAwIHQgMTYgMCIvPjxwYXRoIGZpbGw9Im5vbmUiIGQ9Ik0gNzMzIDgzMiBxIDggNiAxNiAwIHQgMTYgMCIvPjxlbGxpcHNlIGZpbGw9Im5vbmUiIGN4PSI2ODEiIGN5PSI4NzYiIHJ4PSI5IiByeT0iNiIvPjxjaXJjbGUgY3g9IjY3NyIgY3k9IjgzNiIgcj0iMiIgc3Ryb2tlPSJub25lIi8+PGNpcmNsZSBjeD0iNjkxIiBjeT0iODg0IiByPSIyIiBzdHJva2U9Im5vbmUiLz48Y2lyY2xlIGN4PSI3MjciIGN5PSI4ODYiIHI9IjIiIHN0cm9rZT0ibm9uZSIvPjxjaXJjbGUgY3g9Ijc1NyIgY3k9Ijg1MCIgcj0iMiIgc3Ryb2tlPSJub25lIi8+PGNpcmNsZSBjeD0iNjY5IiBjeT0iODU4IiByPSIyIiBzdHJva2U9Im5vbmUiLz48Y2lyY2xlIGN4PSI3NDMiIGN5PSI4NDgiIHI9IjIiIHN0cm9rZT0ibm9uZSIvPjwvZz48ZyB0cmFuc2Zvcm09InJvdGF0ZSgtOCAxMjYgMTEwMikiPjxsaW5lIHgxPSI4NiIgeTE9IjEwNDIiIHgyPSIxNjYiIHkyPSIxMDQyIi8+PGxpbmUgeDE9IjkwIiB5MT0iMTA0MiIgeDI9Ijk4IiB5Mj0iMTAzMyIvPjxsaW5lIHgxPSIxMDAiIHkxPSIxMDQyIiB4Mj0iMTA4IiB5Mj0iMTAzMyIvPjxsaW5lIHgxPSIxMTAiIHkxPSIxMDQyIiB4Mj0iMTE4IiB5Mj0iMTAzMyIvPjxsaW5lIHgxPSIxMjAiIHkxPSIxMDQyIiB4Mj0iMTI4IiB5Mj0iMTAzMyIvPjxsaW5lIHgxPSIxMzAiIHkxPSIxMDQyIiB4Mj0iMTM4IiB5Mj0iMTAzMyIvPjxsaW5lIHgxPSIxNDAiIHkxPSIxMDQyIiB4Mj0iMTQ4IiB5Mj0iMTAzMyIvPjxsaW5lIHgxPSIxNTAiIHkxPSIxMDQyIiB4Mj0iMTU4IiB5Mj0iMTAzMyIvPjxsaW5lIHgxPSIxNjAiIHkxPSIxMDQyIiB4Mj0iMTY4IiB5Mj0iMTAzMyIvPjxsaW5lIHgxPSIxMjYiIHkxPSIxMDQyIiB4Mj0iMTY0IiB5Mj0iMTE1MCIvPjxjaXJjbGUgZmlsbD0ibm9uZSIgY3g9IjE2NCIgY3k9IjExNTkiIHI9IjExIi8+PGxpbmUgeDE9IjEyNiIgeTE9IjEwNDIiIHgyPSIxMjYiIHkyPSIxMTYyIiBzdHJva2UtZGFzaGFycmF5PSI0IDYiLz48cGF0aCBmaWxsPSJub25lIiBzdHJva2UtZGFzaGFycmF5PSI0IDYiIGQ9Ik0gNzYgMTE0NiBRIDEyNiAxMTg0IDE3NiAxMTQ2Ii8+PGNpcmNsZSBmaWxsPSJub25lIiBjeD0iODAiIGN5PSIxMTU3IiByPSIxMCIgc3Ryb2tlLWRhc2hhcnJheT0iMyA0Ii8+PC9nPjx0ZXh0IHN0cm9rZT0ibm9uZSIgeD0iNDczIiB5PSIxMTE3IiBmb250LXNpemU9IjM0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiB0cmFuc2Zvcm09InJvdGF0ZSg2IDQ3MyAxMTE3KSI+Wm5TTzx0c3BhbiBkeT0iMTAiIGZvbnQtc2l6ZT0iMjIiPjQ8L3RzcGFuPjwvdGV4dD48ZyB0cmFuc2Zvcm09InJvdGF0ZSg0IDc1OCAxMTIwKSI+PHBhdGggZmlsbD0ibm9uZSIgZD0iTSA3MDMgMTE1MCBDIDcxOCAxMDgwIDc4OCAxMDY1IDgxMyAxMDg1IEMgODAzIDExNDAgNzQ4IDExNjUgNzAzIDExNTAgWiIvPjxwYXRoIGZpbGw9Im5vbmUiIGQ9Ik0gNjg4IDExNjIgTCA3MDMgMTE1MCBRIDc1OCAxMTE1IDgwOCAxMDg3Ii8+PGxpbmUgeDE9IjcyOSIgeTE9IjExMzQiIHgyPSI3MjMiIHkyPSIxMTEwIi8+PGxpbmUgeDE9IjcyOSIgeTE9IjExMzQiIHgyPSI3NDciIHkyPSIxMTQ2Ii8+PGxpbmUgeDE9Ijc1MCIgeTE9IjExMjIiIHgyPSI3NDQiIHkyPSIxMDk4Ii8+PGxpbmUgeDE9Ijc1MCIgeTE9IjExMjIiIHgyPSI3NjgiIHkyPSIxMTM0Ii8+PGxpbmUgeDE9Ijc3MSIgeTE9IjExMDkiIHgyPSI3NjUiIHkyPSIxMDg1Ii8+PGxpbmUgeDE9Ijc3MSIgeTE9IjExMDkiIHgyPSI3ODkiIHkyPSIxMTIxIi8+PGxpbmUgeDE9Ijc4OSIgeTE9IjEwOTgiIHgyPSI3ODMiIHkyPSIxMDc0Ii8+PGxpbmUgeDE9Ijc4OSIgeTE9IjEwOTgiIHgyPSI4MDciIHkyPSIxMTEwIi8+PC9nPjxnIHRyYW5zZm9ybT0icm90YXRlKDggMTM0IDEzNTYpIj48cGF0aCBmaWxsPSJub25lIiBkPSJNIDcyIDEzNTYgQyA3NCAxMzI2IDE0NCAxMzIyIDE5MiAxMzQ0IEMgMjA2IDEzNTQgMjAwIDEzNzQgMTg0IDEzNzYgQyAxNTQgMTM3OCAxMzkgMTM2NCAxMTkgMTM3NCBDIDk0IDEzODYgNzAgMTM3OCA3MiAxMzU2IFoiLz48cGF0aCBmaWxsPSJub25lIiBkPSJNIDExOSAxMzc0IFEgMTI5IDEzNTggMTQ2IDEzNjIiLz48ZWxsaXBzZSBmaWxsPSJub25lIiBjeD0iMTU2IiBjeT0iMTM1MCIgcng9IjEzIiByeT0iNyIvPjxsaW5lIHgxPSIxOTkiIHkxPSIxMzUyIiB4Mj0iMjA2IiB5Mj0iMTM1MiIvPjxsaW5lIHgxPSIxOTIiIHkxPSIxMzY0IiB4Mj0iMTk5IiB5Mj0iMTM2NyIvPjxsaW5lIHgxPSIxNzQiIHkxPSIxMzc0IiB4Mj0iMTc5IiB5Mj0iMTM3OSIvPjxsaW5lIHgxPSIxNDgiIHkxPSIxMzc5IiB4Mj0iMTUwIiB5Mj0iMTM4NiIvPjxsaW5lIHgxPSIxMjAiIHkxPSIxMzc5IiB4Mj0iMTE4IiB5Mj0iMTM4NiIvPjxsaW5lIHgxPSI5NCIgeTE9IjEzNzQiIHgyPSI4OSIgeTI9IjEzNzkiLz48bGluZSB4MT0iNzYiIHkxPSIxMzY0IiB4Mj0iNjkiIHkyPSIxMzY3Ii8+PGxpbmUgeDE9IjY5IiB5MT0iMTM1MiIgeDI9IjYyIiB5Mj0iMTM1MiIvPjxsaW5lIHgxPSI3NiIgeTE9IjEzNDAiIHgyPSI2OSIgeTI9IjEzMzciLz48bGluZSB4MT0iOTQiIHkxPSIxMzMwIiB4Mj0iODkiIHkyPSIxMzI1Ii8+PGxpbmUgeDE9IjEyMCIgeTE9IjEzMjUiIHgyPSIxMTgiIHkyPSIxMzE4Ii8+PGxpbmUgeDE9IjE0OCIgeTE9IjEzMjUiIHgyPSIxNTAiIHkyPSIxMzE4Ii8+PGxpbmUgeDE9IjE3NCIgeTE9IjEzMzAiIHgyPSIxNzkiIHkyPSIxMzI1Ii8+PGxpbmUgeDE9IjE5MiIgeTE9IjEzNDAiIHgyPSIxOTkiIHkyPSIxMzM3Ii8+PGNpcmNsZSBmaWxsPSJub25lIiBjeD0iOTYiIGN5PSIxMzUyIiByPSI1Ii8+PGNpcmNsZSBmaWxsPSJub25lIiBjeD0iMTc5IiBjeT0iMTM2MCIgcj0iNSIvPjwvZz48ZyB0cmFuc2Zvcm09InJvdGF0ZSgtNiA0MTkgMTM3NSkiPjxwYXRoIGZpbGw9Im5vbmUiIGQ9Ik0gNDA1IDEzOTEgQyA0MDUgMTM3OSAzODkgMTM3MSAzODkgMTM1MyBBIDMwIDMwIDAgMSAxIDQ0OSAxMzUzIEMgNDQ5IDEzNzEgNDMzIDEzNzkgNDMzIDEzOTEgWiIvPjxsaW5lIHgxPSI0MDUiIHkxPSIxMzk3IiB4Mj0iNDMzIiB5Mj0iMTM5NyIvPjxsaW5lIHgxPSI0MDUiIHkxPSIxNDA0IiB4Mj0iNDMzIiB5Mj0iMTQwNCIvPjxsaW5lIHgxPSI0MDUiIHkxPSIxNDExIiB4Mj0iNDMzIiB5Mj0iMTQxMSIvPjxwYXRoIGZpbGw9Im5vbmUiIGQ9Ik0gNDEyIDEzODkgTCA0MTIgMTM2MSBMIDQxNiAxMzUzIEwgNDIwIDEzNjEgTCA0MjQgMTM1MyBMIDQyNiAxMzYxIEwgNDI2IDEzODkiLz48bGluZSB4MT0iMzg0IiB5MT0iMTMzMyIgeDI9IjM3NCIgeTI9IjEzMjciLz48bGluZSB4MT0iMzk5IiB5MT0iMTMxOCIgeDI9IjM5MyIgeTI9IjEzMDgiLz48bGluZSB4MT0iNDE5IiB5MT0iMTMxMyIgeDI9IjQxOSIgeTI9IjEzMDEiLz48bGluZSB4MT0iNDM5IiB5MT0iMTMxOCIgeDI9IjQ0NSIgeTI9IjEzMDgiLz48bGluZSB4MT0iNDU0IiB5MT0iMTMzMyIgeDI9IjQ2NCIgeTI9IjEzMjciLz48L2c+PHRleHQgc3Ryb2tlPSJub25lIiB4PSI3MjQiIHk9IjE0MDYiIGZvbnQtc2l6ZT0iMzAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIHRyYW5zZm9ybT0icm90YXRlKC02IDcyNCAxNDA2KSI+Q088dHNwYW4gZHk9IjgiIGZvbnQtc2l6ZT0iMjAiPjI8L3RzcGFuPjwvdGV4dD48dGV4dCBzdHJva2U9Im5vbmUiIHg9IjEyNCIgeT0iMTYxNCIgZm9udC1zaXplPSIzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgdHJhbnNmb3JtPSJyb3RhdGUoNiAxMjQgMTYxNCkiPkNhTzwvdGV4dD48ZyB0cmFuc2Zvcm09InJvdGF0ZSgtNCA0NjQgMTYwNykiPjxlbGxpcHNlIGZpbGw9Im5vbmUiIGN4PSI0NjQiIGN5PSIxNTYyIiByeD0iMTAiIHJ5PSIyMCIgdHJhbnNmb3JtPSJyb3RhdGUoMCA0NjQgMTU4MikiLz48ZWxsaXBzZSBmaWxsPSJub25lIiBjeD0iNDY0IiBjeT0iMTU2MiIgcng9IjEwIiByeT0iMjAiIHRyYW5zZm9ybT0icm90YXRlKDYwIDQ2NCAxNTgyKSIvPjxlbGxpcHNlIGZpbGw9Im5vbmUiIGN4PSI0NjQiIGN5PSIxNTYyIiByeD0iMTAiIHJ5PSIyMCIgdHJhbnNmb3JtPSJyb3RhdGUoMTIwIDQ2NCAxNTgyKSIvPjxlbGxpcHNlIGZpbGw9Im5vbmUiIGN4PSI0NjQiIGN5PSIxNTYyIiByeD0iMTAiIHJ5PSIyMCIgdHJhbnNmb3JtPSJyb3RhdGUoMTgwIDQ2NCAxNTgyKSIvPjxlbGxpcHNlIGZpbGw9Im5vbmUiIGN4PSI0NjQiIGN5PSIxNTYyIiByeD0iMTAiIHJ5PSIyMCIgdHJhbnNmb3JtPSJyb3RhdGUoMjQwIDQ2NCAxNTgyKSIvPjxlbGxpcHNlIGZpbGw9Im5vbmUiIGN4PSI0NjQiIGN5PSIxNTYyIiByeD0iMTAiIHJ5PSIyMCIgdHJhbnNmb3JtPSJyb3RhdGUoMzAwIDQ2NCAxNTgyKSIvPjxjaXJjbGUgY3g9IjQ2NCIgY3k9IjE1ODIiIHI9IjkiIGZpbGw9IndoaXRlIi8+PGNpcmNsZSBjeD0iNDY0IiBjeT0iMTU4MiIgcj0iMyIgc3Ryb2tlPSJub25lIi8+PHBhdGggZmlsbD0ibm9uZSIgZD0iTSA0NjQgMTU5MSBRIDQ1OCAxNjM3IDQ2NiAxNjcyIi8+PHBhdGggZmlsbD0ibm9uZSIgZD0iTSA0NjIgMTY0NSBDIDQzNCAxNjI5IDQyMiAxNjQzIDQyMCAxNjQ5IEMgNDM0IDE2NTcgNDUyIDE2NTMgNDYyIDE2NDUgWiIvPjwvZz48ZyB0cmFuc2Zvcm09InJvdGF0ZSg2IDczMyAxNjUxKSI+PGxpbmUgeDE9IjcyNyIgeTE9IjE2MTYiIHgyPSI3MDYiIHkyPSIxNjI5Ii8+PGxpbmUgeDE9IjcwMCIgeTE9IjE2MzkiIHgyPSI3MDAiIHkyPSIxNjYzIi8+PGxpbmUgeDE9IjcwNiIgeTE9IjE2NzMiIHgyPSI3MjciIHkyPSIxNjg2Ii8+PGxpbmUgeDE9IjczOSIgeTE9IjE2ODYiIHgyPSI3NjAiIHkyPSIxNjczIi8+PGxpbmUgeDE9Ijc2NiIgeTE9IjE2NjMiIHgyPSI3NjYiIHkyPSIxNjM5Ii8+PGxpbmUgeDE9Ijc2MCIgeTE9IjE2MjkiIHgyPSI3MzkiIHkyPSIxNjE2Ii8+PGxpbmUgeDE9IjczMyIgeTE9IjE2MTMiIHgyPSI3MzMiIHkyPSIxNTkxIi8+PHRleHQgc3Ryb2tlPSJub25lIiB4PSI3MzMiIHk9IjE1ODAiIGZvbnQtc2l6ZT0iMTgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIHRyYW5zZm9ybT0icm90YXRlKDAgNzMzIDE1ODApIj5OSDx0c3BhbiBkeT0iNSIgZm9udC1zaXplPSIxMiI+MjwvdHNwYW4+PC90ZXh0Pjx0ZXh0IHN0cm9rZT0ibm9uZSIgeD0iNzAwIiB5PSIxNjM5IiBmb250LXNpemU9IjIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5OPC90ZXh0PjxsaW5lIHgxPSI3MDAiIHkxPSIxNjcwIiB4Mj0iNjgxIiB5Mj0iMTY4MSIvPjx0ZXh0IHN0cm9rZT0ibm9uZSIgeD0iNjYyIiB5PSIxNjk3IiBmb250LXNpemU9IjE4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiB0cmFuc2Zvcm09InJvdGF0ZSgwIDY2MiAxNjk3KSI+Tkg8dHNwYW4gZHk9IjUiIGZvbnQtc2l6ZT0iMTIiPjI8L3RzcGFuPjwvdGV4dD48dGV4dCBzdHJva2U9Im5vbmUiIHg9IjczMyIgeT0iMTY5NiIgZm9udC1zaXplPSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+TjwvdGV4dD48bGluZSB4MT0iNzY2IiB5MT0iMTY3MCIgeDI9Ijc4NSIgeTI9IjE2ODEiLz48dGV4dCBzdHJva2U9Im5vbmUiIHg9IjgwNCIgeT0iMTY5NyIgZm9udC1zaXplPSIxOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgdHJhbnNmb3JtPSJyb3RhdGUoMCA4MDQgMTY5NykiPk5IPHRzcGFuIGR5PSI1IiBmb250LXNpemU9IjEyIj4yPC90c3Bhbj48L3RleHQ+PHRleHQgc3Ryb2tlPSJub25lIiB4PSI3NjYiIHk9IjE2MzkiIGZvbnQtc2l6ZT0iMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPk48L3RleHQ+PC9nPjxnIHRyYW5zZm9ybT0icm90YXRlKC00IDE2NyAxODYzKSI+PHBvbHlnb24gZmlsbD0ibm9uZSIgcG9pbnRzPSIxNDcsMTkwOCAxNDMsMTg1MyAxNjcsMTgwOCAxOTEsMTg1MyAxODcsMTkwOCIvPjxwb2x5bGluZSBmaWxsPSJub25lIiBwb2ludHM9IjE0MywxODUzIDE2MywxODU5IDE5MSwxODUzIi8+PGxpbmUgeDE9IjE2MyIgeTE9IjE4NTkiIHgyPSIxNjciIHkyPSIxODA4Ii8+PGxpbmUgeDE9IjE2MyIgeTE9IjE4NTkiIHgyPSIxNjMiIHkyPSIxOTA4Ii8+PHBvbHlnb24gZmlsbD0ibm9uZSIgcG9pbnRzPSIxOTMsMTkwOCAxOTUsMTg3MSAyMDksMTg0OSAyMjEsMTg3MSAyMTksMTkwOCIvPjxsaW5lIHgxPSIxOTUiIHkxPSIxODcxIiB4Mj0iMjIxIiB5Mj0iMTg3MSIvPjxsaW5lIHgxPSIxMjciIHkxPSIxOTA4IiB4Mj0iMjMzIiB5Mj0iMTkwOCIvPjwvZz48dGV4dCBzdHJva2U9Im5vbmUiIHg9IjQ3MiIgeT0iMTg4OSIgZm9udC1zaXplPSIzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgdHJhbnNmb3JtPSJyb3RhdGUoNCA0NzIgMTg4OSkiPk5IPHRzcGFuIGR5PSI5IiBmb250LXNpemU9IjIxIj40PC90c3Bhbj48dHNwYW4gZHk9Ii05Ij5DPC90c3Bhbj5sPC90ZXh0PjxnIHRyYW5zZm9ybT0icm90YXRlKC00IDc3NyAxODY5KSI+PGVsbGlwc2UgZmlsbD0ibm9uZSIgY3g9Ijc3NyIgY3k9IjE4NzciIHJ4PSIyNiIgcnk9IjM0Ii8+PHBhdGggZmlsbD0ibm9uZSIgZD0iTSA3NTUgMTg1MSBRIDc3NyAxODI1IDc5OSAxODUxIi8+PGNpcmNsZSBmaWxsPSJub25lIiBjeD0iNzYzIiBjeT0iMTgzOSIgcj0iNyIvPjxjaXJjbGUgZmlsbD0ibm9uZSIgY3g9Ijc5MSIgY3k9IjE4MzkiIHI9IjciLz48Y2lyY2xlIGN4PSI3NjMiIGN5PSIxODM5IiByPSIyLjUiIHN0cm9rZT0ibm9uZSIvPjxjaXJjbGUgY3g9Ijc5MSIgY3k9IjE4MzkiIHI9IjIuNSIgc3Ryb2tlPSJub25lIi8+PHBvbHlsaW5lIGZpbGw9Im5vbmUiIHBvaW50cz0iNzU1LDE4NjMgNzM3LDE4NDkgNzI5LDE4MzUiLz48cG9seWxpbmUgZmlsbD0ibm9uZSIgcG9pbnRzPSI3MjksMTgzNSA3MzMsMTgyNyIvPjxwb2x5bGluZSBmaWxsPSJub25lIiBwb2ludHM9Ijc1NywxODk5IDcyNywxODkxIDczMywxOTE5IDcxNSwxOTI5Ii8+PHBvbHlsaW5lIGZpbGw9Im5vbmUiIHBvaW50cz0iNzE1LDE5MjkgNzA3LDE5MjUiLz48cG9seWxpbmUgZmlsbD0ibm9uZSIgcG9pbnRzPSI3MTUsMTkyOSA3MTEsMTkzNyIvPjxwb2x5bGluZSBmaWxsPSJub25lIiBwb2ludHM9Ijc5OSwxODYzIDgxNywxODQ5IDgyNSwxODM1Ii8+PHBvbHlsaW5lIGZpbGw9Im5vbmUiIHBvaW50cz0iODI1LDE4MzUgODIxLDE4MjciLz48cG9seWxpbmUgZmlsbD0ibm9uZSIgcG9pbnRzPSI3OTcsMTg5OSA4MjcsMTg5MSA4MjEsMTkxOSA4MzksMTkyOSIvPjxwb2x5bGluZSBmaWxsPSJub25lIiBwb2ludHM9IjgzOSwxOTI5IDg0NywxOTI1Ii8+PHBvbHlsaW5lIGZpbGw9Im5vbmUiIHBvaW50cz0iODM5LDE5MjkgODQzLDE5MzciLz48L2c+PGcgdHJhbnNmb3JtPSJyb3RhdGUoLTggMTE4IDIxNDgpIj48dGV4dCBzdHJva2U9Im5vbmUiIHg9Ijg2IiB5PSIyMTU4IiBmb250LXNpemU9IjI4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5DPC90ZXh0Pjx0ZXh0IHN0cm9rZT0ibm9uZSIgeD0iMTUwIiB5PSIyMTU4IiBmb250LXNpemU9IjI4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5DPC90ZXh0PjxsaW5lIHgxPSIxMDIiIHkxPSIyMTQ0IiB4Mj0iMTM0IiB5Mj0iMjE0NCIvPjxsaW5lIHgxPSIxMDIiIHkxPSIyMTUyIiB4Mj0iMTM0IiB5Mj0iMjE1MiIvPjxsaW5lIHgxPSI3NCIgeTE9IjIxMzgiIHgyPSI1NiIgeTI9IjIxMjIiLz48dGV4dCBzdHJva2U9Im5vbmUiIHg9IjQ2IiB5PSIyMTE5IiBmb250LXNpemU9IjIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5IPC90ZXh0PjxsaW5lIHgxPSI3NCIgeTE9IjIxNTgiIHgyPSI1NiIgeTI9IjIxNzQiLz48dGV4dCBzdHJva2U9Im5vbmUiIHg9IjQ2IiB5PSIyMTkxIiBmb250LXNpemU9IjIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5IPC90ZXh0PjxsaW5lIHgxPSIxNjIiIHkxPSIyMTM4IiB4Mj0iMTgwIiB5Mj0iMjEyMiIvPjx0ZXh0IHN0cm9rZT0ibm9uZSIgeD0iMTkwIiB5PSIyMTE5IiBmb250LXNpemU9IjIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5IPC90ZXh0PjxsaW5lIHgxPSIxNjIiIHkxPSIyMTU4IiB4Mj0iMTgwIiB5Mj0iMjE3NCIvPjx0ZXh0IHN0cm9rZT0ibm9uZSIgeD0iMTkwIiB5PSIyMTkxIiBmb250LXNpemU9IjIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5IPC90ZXh0PjwvZz48ZyB0cmFuc2Zvcm09InJvdGF0ZSg4IDQzNSAyMTQwKSI+PHBhdGggZmlsbD0ibm9uZSIgZD0iTSAzODcgMjEzNiBRIDQzNSAyMDU0IDQ4MyAyMTM2Ii8+PHBhdGggZmlsbD0ibm9uZSIgZD0iTSAzODcgMjE0NCBRIDQzNSAyMjI2IDQ4MyAyMTQ0Ii8+PHBhdGggZmlsbD0ibm9uZSIgZD0iTSAzODcgMjEzNiBRIDQzNSAyMDg4IDQ4MyAyMTM2Ii8+PHBhdGggZmlsbD0ibm9uZSIgZD0iTSAzODcgMjE0NCBRIDQzNSAyMTkyIDQ4MyAyMTQ0Ii8+PHJlY3QgZmlsbD0id2hpdGUiIHg9IjM4OSIgeT0iMjEyNyIgd2lkdGg9IjkyIiBoZWlnaHQ9IjI2Ii8+PGxpbmUgeDE9IjQzNSIgeTE9IjIxMjciIHgyPSI0MzUiIHkyPSIyMTUzIi8+PHRleHQgc3Ryb2tlPSJub25lIiB4PSI0MTIiIHk9IjIxNDciIGZvbnQtc2l6ZT0iMTkiIHRleHQtYW5jaG9yPSJtaWRkbGUiPk48L3RleHQ+PHRleHQgc3Ryb2tlPSJub25lIiB4PSI0NTgiIHk9IjIxNDciIGZvbnQtc2l6ZT0iMTkiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlM8L3RleHQ+PHBhdGggZmlsbD0ibm9uZSIgZD0iTSA0MzAgMjExNiBsIDkgLTQgbCAtOSAtNCIvPjxwYXRoIGZpbGw9Im5vbmUiIGQ9Ik0gNDQwIDIxNzIgbCAtOSAtNCBsIDkgLTQiLz48L2c+PHRleHQgc3Ryb2tlPSJub25lIiB4PSI3NzgiIHk9IjIxMDciIGZvbnQtc2l6ZT0iMzAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIHRyYW5zZm9ybT0icm90YXRlKDQgNzc4IDIxMDcpIj5Nbk88dHNwYW4gZHk9IjgiIGZvbnQtc2l6ZT0iMjAiPjI8L3RzcGFuPjwvdGV4dD48ZyB0cmFuc2Zvcm09InJvdGF0ZSg2IDQ4MSAyMzU5KSI+PHBhdGggZmlsbD0ibm9uZSIgZD0iTSA0MjEgMjM5NCBRIDQ1MSAyMzg4IDQ4MSAyMzk0IFQgNTQxIDIzOTQiLz48Y2lyY2xlIGN4PSI0MzEiIGN5PSIyNDA3IiByPSIxLjgiIHN0cm9rZT0ibm9uZSIvPjxjaXJjbGUgY3g9IjQ1MyIgY3k9IjI0MDgiIHI9IjEuOCIgc3Ryb2tlPSJub25lIi8+PGNpcmNsZSBjeD0iNDc1IiBjeT0iMjQwNiIgcj0iMS44IiBzdHJva2U9Im5vbmUiLz48Y2lyY2xlIGN4PSI0OTciIGN5PSIyNDA3IiByPSIxLjgiIHN0cm9rZT0ibm9uZSIvPjxjaXJjbGUgY3g9IjUxOSIgY3k9IjI0MDgiIHI9IjEuOCIgc3Ryb2tlPSJub25lIi8+PHBhdGggZmlsbD0ibm9uZSIgZD0iTSA0ODEgMjM5NCBDIDQ3NyAyMzc0IDQ4NSAyMzU0IDQ4MSAyMzM2Ii8+PHBhdGggZmlsbD0ibm9uZSIgZD0iTSA0ODEgMjM0NiBDIDQ3MSAyMzE0IDQzMyAyMzE4IDQyOSAyMzMyIEMgNDQ1IDIzNDggNDY5IDIzNTAgNDgxIDIzNDYgWiIvPjxwYXRoIGZpbGw9Im5vbmUiIGQ9Ik0gNDgxIDIzNDIgQyA0OTMgMjMwOCA1MzEgMjMxMCA1MzUgMjMyNCBDIDUxOSAyMzQwIDQ5MyAyMzQ0IDQ4MSAyMzQyIFoiLz48L2c+PC9nPjwvc3ZnPg==");background-size:430px auto;background-repeat:repeat;opacity:.55}
+body::before{left:0;background-position:right top}
+body::after{right:0;background-position:left 420px}
+@media (max-width:1360px){body::before,body::after{display:none}}
+@media print{body::before,body::after{display:none}}
+@media (max-width:1100px){
+  .cols{grid-template-columns:1fr 1fr;grid-template-areas:"login adm" "notice notice" "dates dates" "help help"}
+  .mast .port{display:none}
+}
+@media (max-width:820px){
+  .util .hide{display:none}
+  .mast img{height:58px}
+  .mast .nm{font-size:18px}
+  .burger{display:block}
+  nav.main ul{display:none;position:absolute;left:0;right:0;top:100%;background:var(--navy);flex-direction:column}
+  nav.main ul.open{display:flex}
+  nav.main li>a{border:0;border-top:1px solid rgba(255,255,255,.1)}
+  nav.main .dd{position:static;display:block;min-width:0;border:0;border-radius:0;padding:0;box-shadow:none;background:var(--navy-d)}
+  .dd a::after{display:none}
+  .dd a{color:#dbe4f0;border-color:rgba(255,255,255,.08);padding-left:28px}
+  .dd a:hover{background:transparent;color:#fff}
+  .cols{grid-template-columns:1fr;grid-template-areas:"login" "adm" "notice" "dates" "help"}
+  .steps{grid-template-columns:1fr 1fr}
+  .step:nth-child(2){border-right:0}
+  .step:nth-child(-n+2){border-bottom:1px solid var(--line-l)}
+  .step::after{display:none}
+  .two{grid-template-columns:1fr}
+  footer .fc{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  .mast .sb{font-size:12px}
+  .steps{grid-template-columns:1fr}
+  .step{border-right:0;border-bottom:1px solid var(--line-l)}
+  th,td{padding:8px;font-size:13px}
+}
+@media (prefers-reduced-motion:reduce){.tick .tr div,.new{animation:none}}
+</style>
+</head>
+<body>
+
+<!-- HOW TO UPDATE: all text (3 languages), links, admission dates, notices, fees and contacts
+     are in the CONFIG block in the <script> at the bottom. Do not edit the layout above. -->
+
+<div class="util"><div class="w">
+  <span class="hide" id="uPhone"></span><span class="hide" id="uMail"></span>
+  <div class="r">
+    <a href="#login" id="uLogin"></a>
+    <div class="lang" id="lang"><button data-l="en">English</button><button data-l="mr">मराठी</button><button data-l="hi">हिंदी</button></div>
+  </div>
+</div></div>
+
+<div class="mast"><div class="w">
+  <a href="/" id="homeLink"><img id="logo" alt="College crest"></a>
+  <div>
+    <div class="nm">Maharshi Dayanand College</div>
+    <div class="sb">of Arts, Science &amp; Commerce, Parel, Mumbai &nbsp;·&nbsp; <span id="mAff"></span> &nbsp;·&nbsp; <b id="mNaac"></b></div>
+  </div>
+  <div class="port"><b data-t="portal"></b><span id="mYear"></span></div>
+</div></div>
+
+<nav class="main"><div class="w">
+  <button class="burger" id="burger" aria-label="Menu">☰</button>
+  <ul id="menu">
+    <li><a href="#top" data-t="navHome"></a></li>
+    <li><a href="#admission" class="admnav"><span data-t="navAdm"></span><sup id="admSup"></sup></a></li>
+    <li><a href="#process" data-t="procTitle"></a></li>
+    <li><a href="#fees" data-t="navFees"></a></li>
+    <li><a href="#notices" data-t="navNotices"></a></li>
+        <li><a href="#" class="ddt"><span data-t="navFac"></span> ▾</a>
+      <div class="dd" id="ddFac"></div></li>
+    <li><a href="#" id="navAlumni" data-t="navAlumni"></a></li>
+    <li><a href="#faq" data-t="navFaq"></a></li>
+    <li><a href="#contact" data-t="navContact"></a></li>
+  </ul>
+  <div class="nlog"><a href="#" id="navStaff"><span id="icStaff"></span><span data-t="mStaff"></span></a></div>
+</div></nav>
+
+<div class="tick"><div class="w">
+  <div class="lbl" data-t="latest"></div>
+  <div class="tr"><div id="ticker"></div></div>
+</div></div>
+
+<main class="w" id="top">
+  <div class="cols">
+      <div class="box" id="admission">
+        <div class="bh"><span data-t="admPanel"></span><span class="ex" id="admYear"></span></div>
+        <div class="adm" id="admList"></div>
+      </div>
+      <div class="box hd" id="help">
+        <div class="bh red" data-t="helpDesk"></div>
+        <div class="bb" id="hdBody"></div>
+      </div>
+      <div class="box" id="notices">
+        <div class="bh red"><span data-t="board"></span><label class="nbcal"><span id="icCal"></span><span data-t="nbPick"></span><input type="date" id="nbDate"></label></div>
+        <div class="nbs" id="nbStatus"></div><div class="nbv" id="nbv"><ul class="nb" id="nb"></ul></div><div class="nbf"><button type="button" id="nbAll"></button></div>
+      </div>
+      <div class="box" id="dates">
+        <div class="bh"><span data-t="datesTitle"></span><label class="nbcal"><span id="icCal2"></span><span data-t="dtPick"></span><input type="date" id="dtDate"></label></div>
+        <div class="dtf" id="dtFilter"></div>
+        <div class="nbs arch" id="dtStatus" hidden></div>
+        <div class="dtw" id="dtw"><table><thead><tr><th data-t="cClass"></th><th data-t="cEvent"></th><th data-t="cDate"></th><th data-t="cStatus"></th></tr></thead><tbody id="dt"></tbody></table></div>
+        <div class="nbf" id="dtMoreWrap"><button type="button" id="dtMore"></button></div>
+      </div>
+      <div class="box" id="login">
+        <div class="bh"><span data-t="lTitle"></span></div>
+        <div class="bb">
+          <div class="note" data-t="lNote"></div>
+          <form class="lf" id="lf" method="post" novalidate>
+            <input type="hidden" id="csrf">
+            <label for="u" data-t="lUser"></label>
+            <div class="fld"><span id="iu"></span><input id="u" autocomplete="username"></div>
+            <div class="lrow2"><label for="pw" data-t="lPass"></label><a id="forgot" href="#" data-t="lForgot"></a></div>
+            <div class="fld"><span id="ip"></span><input id="pw" type="password" autocomplete="current-password"><button type="button" class="eye" id="eye"></button></div>
+            <div class="lerr" id="lerr" hidden></div>
+            <button class="btn btn-n full" type="submit" data-t="lBtn"></button>
+          </form>
+          <div class="secure"><span id="isec"></span><span data-t="secure"></span><span id="pay"></span></div>
+        </div>
+      </div>
+  </div>
+
+  <div class="box sec" id="process">
+    <div class="bh" data-t="procTitle"></div>
+    <div class="bb"><p class="psub" data-t="procSub"></p><div class="pcards" id="pcards"></div></div>
+  </div>
+
+  <div class="box sec" id="fees">
+    <div class="bh"><span data-t="feesTitle"></span><span class="ex" id="feeYear"></span></div>
+    <div class="ftools"><div class="ftabs" id="ftabs"></div><div class="fs"><span id="isr"></span><input id="q" type="search"></div></div>
+    <div class="fhint" id="fhint"></div><div class="ftbl" id="fwrap"><table><thead><tr><th data-t="colClass"></th><th class="n" data-t="colOpen"></th><th class="n" data-t="colRes"></th><th class="n" data-t="colFree"></th></tr></thead><tbody id="fb"></tbody></table></div>
+    <div class="fnote" id="fnote"></div>
+  </div>
+
+  <div class="two sec" id="instructions">
+    <div class="box"><div class="bh" data-t="instrTitle"></div><ol class="li" id="instr"></ol><div class="warn" data-t="alert"></div></div>
+    <div class="box"><div class="bh" data-t="docsReq"></div><ul class="li" id="docs"></ul></div>
+  </div>
+
+  <div class="box sec faq" id="faq">
+    <div class="bh" data-t="faqTitle"></div>
+    <div id="faqList"></div>
+  </div>
+</main>
+
+<footer id="contact">
+  <div class="w fc">
+    <div><h5 data-t="navContact"></h5><div id="fAddr"></div></div>
+    <div><h5 data-t="quick"></h5><ul id="fLinks"></ul></div>
+    <div><h5 data-t="staffTitle"></h5><p data-t="staffSub"></p><p><a class="btn btn-o" id="staff" href="#" data-t="staffBtn" style="background:transparent;color:#fff;border-color:#fff"></a></p></div>
+  </div>
+  <div class="bt"><div class="w"><span id="fL"></span><span id="fR"></span></div></div>
+</footer>
+
+<div class="modal" id="modal" hidden role="dialog" aria-modal="true">
+  <div class="mb">
+    <div class="bh"><span id="mTitle"></span><button class="x" id="mx" aria-label="Close">×</button></div>
+    <div class="bb"><p id="mSub" style="margin-bottom:10px"></p><table><tbody id="mList"></tbody></table></div>
+  </div>
+</div>
+<div class="modal" id="pmodal" hidden role="dialog" aria-modal="true">
+  <div class="mb pmb">
+    <div class="bh"><span id="pTitle"></span><button class="x" id="px" aria-label="Close">×</button></div>
+    <div class="bb"><ol class="ptl" id="pSteps"></ol><div class="pact" id="pAct"></div></div>
+  </div>
+</div>
+<div class="modal" id="anModal" hidden role="dialog" aria-modal="true">
+  <div class="mb anmb">
+    <div class="bh red"><span id="anTitle"></span><button class="x" id="anx" aria-label="Close">×</button></div>
+    <div class="anl" id="anList"></div>
+  </div>
+</div>
+<div class="lb" id="lb" onclick="this.classList.remove('on')"><img id="lbi" alt=""></div>
+
+<script>
+const CONFIG = {
+  year: "2026-27",
+  collegeShort: "M.D. College",
+  collegeFull: "Maharshi Dayanand College of Arts, Science & Commerce, Parel, Mumbai",
+  defaultLang: "en",               // "en" | "mr" | "hi"
+
+  images: {
+    logo: "https://www.mdcollegeonline.in/resources/img/College_Logo.png",
+    helpdesk: "https://www.mdcollegeonline.in/resources/img/helpdesk-2024-25.jpeg"
+  },
+  links: {
+    home: "https://www.mdcollegeonline.in/",
+    apply: "https://www.mdcollegeonline.in/home/student_login",          // general "Apply" link
+    newFYJC: "https://www.mdcollegeonline.in/home/student_login",        // <-- CHECK: 10th pass → 11th (FYJC) registration
+    newFY: "https://www.mdcollegeonline.in/home/student_login",          // <-- CHECK: 12th pass → First Year degree registration
+    newPG: "https://www.mdcollegeonline.in/home/student_login",          // <-- CHECK: Graduate → PG / Ph.D. registration
+    continueApp: "https://www.mdcollegeonline.in/home/student_login",    // new applicant who already started the form
+    existingLogin: "#top",   // "#top" = scroll to the login form on this page (or put a separate login page URL)
+    studentLogin: "https://www.mdcollegeonline.in/home/student_login",
+    staffLogin: "https://www.mdcollegeonline.in/home/staff_login",   // <-- CHECK: put the real staff/admin login URL
+    collegeSite: "https://mdcollege.in"
+  },
+  /* EVENTS & ANNOUNCEMENTS — everything here is decided by ADMIN in the backend (/admin/events).
+     ► category "admission": admin ticks WHERE it appears →  show: { online, notice, dates }
+          online = Online Admission box (only between from and to)
+          notice = Notice Board (on noticeDate, or from)
+          dates  = Important Dates (status Upcoming / Ongoing / Completed from from–to)
+     ► category "event" (scholarship, scrutiny, project submission, exam form …): Important Dates only.
+     level: "all" | "jr" Junior College | "sr" Senior College | "pg" Post Graduate
+     link: apply link / PDF (optional)   group: "fyjc" | "fy" | "pg" | "existing" (optional – links the Apply button in the process guide)
+     ===== SAMPLE ITEMS below — for testing only; replace before going live. ===== */
+  events: {
+    apiUrl: "",    // e.g. "/api/academic-events"
+    items: [
+      { category:"admission", level:"jr", group:"existing", show:{ online:true, notice:true, dates:true }, from:"2026-11-25", to:"2026-12-15", link:"#login",
+        text:{en:"Admission for 12th (SYJC) started for existing students", mr:"सध्याच्या विद्यार्थ्यांसाठी 12वी (SYJC) प्रवेश सुरू", hi:"मौजूदा छात्रों के लिए 12वीं (SYJC) प्रवेश शुरू"} },
+      { category:"admission", level:"jr", show:{ online:true, notice:false, dates:true }, from:"2026-11-28", to:"2026-12-20", link:"https://www.mdcollegeonline.in/home/student_login",
+        text:{en:"MCVC admission started", mr:"MCVC प्रवेश सुरू", hi:"MCVC प्रवेश शुरू"} },
+      { category:"admission", level:"pg", group:"pg", show:{ online:true, notice:true, dates:true }, from:"2026-12-05", to:"2027-01-10", link:"https://www.mdcollegeonline.in/home/student_login",
+        text:{en:"PG admission (M.Com. / M.Sc.) started", mr:"पदव्युत्तर प्रवेश (M.Com. / M.Sc.) सुरू", hi:"पीजी प्रवेश (M.Com. / M.Sc.) शुरू"} },
+      { category:"event", level:"all", from:"2026-11-01", to:"2026-11-25", text:{en:"Fee instalment payment", mr:"शुल्क हप्ता भरणा", hi:"शुल्क किस्त भुगतान"} },
+      { category:"event", level:"all", from:"2026-11-20", to:"2026-12-05", text:{en:"Scholarship / Freeship form", mr:"शिष्यवृत्ती / फ्रीशिप अर्ज", hi:"छात्रवृत्ति / फ्रीशिप फॉर्म"} },
+      { category:"event", level:"jr", from:"2026-12-01", to:"2026-12-06", text:{en:"Scrutiny of admission forms", mr:"प्रवेश अर्जांची छाननी", hi:"प्रवेश फॉर्म की जाँच"} },
+      { category:"event", level:"sr", from:"2026-12-01", to:"2026-12-10", text:{en:"Semester I examination form (S.Y. / T.Y.)", mr:"सत्र I परीक्षा अर्ज (S.Y. / T.Y.)", hi:"सेमेस्टर I परीक्षा फॉर्म (S.Y. / T.Y.)"} },
+      { category:"event", level:"sr", from:"2026-12-10", to:"2026-12-18", text:{en:"Project submission – T.Y.B.Sc.", mr:"प्रकल्प सादरीकरण – T.Y.B.Sc.", hi:"प्रोजेक्ट जमा करना – T.Y.B.Sc."} },
+      { category:"event", level:"pg", from:"2027-01-10", text:{en:"Ph.D. entrance test (PET)", mr:"पीएच.डी. प्रवेश परीक्षा (PET)", hi:"पीएच.डी. प्रवेश परीक्षा (PET)"} },
+      { category:"event", level:"all", from:"2027-01-18", text:{en:"Orientation programme for new students", mr:"नवीन विद्यार्थ्यांसाठी परिचय कार्यक्रम", hi:"नए छात्रों के लिए परिचय कार्यक्रम"} }
+    ]
+  },
+
+  /* ADMISSION LINKS (left box). Put a URL (page or PDF) for each; links left empty show as "Soon". */
+  admissionLinks: {
+    notice: "", prospectus: "", eligibility: "", merit: "", scholarship: "", refund: "", antiragging: ""
+  },
+
+  /* HELP DESK — whom to contact. Fill name / phone / email for each contact (from your help desk chart).
+     Empty fields are hidden; if a contact has no phone, the college office numbers are shown instead. */
+  helpdesk: {
+    timing: "10:00 am – 5:00 pm, all working days (except holidays)",   // <-- CHECK
+    contacts: {
+      aArts:   { name:"", counter:"Ground floor office", phone:"", email:"" },
+      aCom:    { name:"", counter:"Ground floor office", phone:"", email:"" },
+      aSci:    { name:"", counter:"Ground floor office", phone:"", email:"" },
+      aHsvc:   { name:"", counter:"Ground floor office", phone:"", email:"" },
+      aPG:     { name:"", counter:"Ground floor office", phone:"", email:"" },
+      uJrCom:  { name:"", counter:"Ground floor office", phone:"", email:"" },
+      uJrSci:  { name:"", counter:"Ground floor office", phone:"", email:"" },
+      uSr1:    { name:"", counter:"3rd floor office", phone:"", email:"" },   // B.Com B&I, B.Com FM, BAMMC
+      uSr2:    { name:"", counter:"3rd floor office", phone:"", email:"" },   // B.Com A&F, BMS
+      uSr3:    { name:"", counter:"3rd floor office", phone:"", email:"" },   // Commerce/Science unaided (Sr), M.Com
+      uDS:     { name:"", counter:"3rd floor office", phone:"", email:"" },   // M.Sc. Data Science
+      sch:     { name:"", counter:"Ground floor office", phone:"", email:"" },// Scholarship / Freeship
+      cash:    { name:"", counter:"Ground floor office", phone:"", email:"" },// Cash counter (aided)
+      tech:    { name:"", counter:"Ground floor office", phone:"", email:"" } // Online admission portal support
+    },
+    /* section → list of [option shown to student, contact key] */
+    sections: {
+      aided: [
+        ["Junior / Senior College – Arts","aArts"],["Junior / Senior College – Commerce","aCom"],["Junior / Senior College – Science","aSci"],["Junior College – HSVC (Vocational)","aHsvc"],
+        ["PG – M.Sc. Chemistry","aPG"],["PG – M.Sc. Zoology","aPG"]
+      ],
+      unaided: [
+        ["Junior College – Commerce (Unaided)","uJrCom"],["Junior College – Science (Unaided)","uJrSci"],
+        ["B.Com. (Banking & Insurance)","uSr1"],["B.Com. (Financial Markets)","uSr1"],["BAMMC (Multimedia & Mass Communication)","uSr1"],
+        ["B.Com. (Accounting & Finance)","uSr2"],["BMS – Environmental Management Economics","uSr2"],
+        ["Senior College – Commerce (Unaided)","uSr3"],["Senior College – Science (Unaided)","uSr3"],["M.Com. (Accountancy)","uSr3"],["M.Com. (Banking & Finance)","uSr3"],
+        ["M.Sc. (Data Science)","uDS"]
+      ],
+      other: [
+        ["Scholarship / Freeship","sch"],["Cash counter (Aided section)","cash"],["Online admission portal – technical support","tech"]
+      ]
+    }
+  },
+
+  /* NOTICE BOARD settings. Notices come from admin (noticesApi) — or from the "notices" list above until then. */
+  noticeBoard: {
+    noticesApi: "",     // e.g. "/api/notices"  (admin adds/edits notices in the backend)
+    show: 3,            // notices visible at a time
+    maxDates: 4,        // board shows notices from the latest N dates that have notices (older ones → "View all")
+    newDays: 3,         // "NEW" badge for notices up to this many days old
+    scrollSecondsPerNotice: 3   // scrolling speed (0 = no scrolling)
+  },
+
+  /* Faculty & Staff menu and Alumni — put the real page links (e.g. on mdcollege.in) */
+  menuLinks: {
+    hr:       "https://mdcollege.in",   // <-- CHECK: Human Resource page
+    awards:   "https://mdcollege.in",   // <-- CHECK: Faculty awards and honours
+    holidays: "https://mdcollege.in",   // <-- CHECK: Holiday list
+    forum:    "https://mdcollege.in",   // <-- CHECK: Faculty forum
+    alumni:   "https://mdcollege.in"    // <-- CHECK: Alumni page
+  },
+
+  /* Student login form — must match your portal's real login handler */
+  loginForm: {
+    action: "https://www.mdcollegeonline.in/home/student_login",   // <-- CHECK: URL the login form posts to
+    method: "post",
+    userField: "username",      // <-- CHECK: name of the User ID / mobile field your backend expects
+    passField: "password",      // <-- CHECK: name of the password field
+    csrfField: "",              // e.g. "_token" for Laravel (then serve this page as a Blade view and use {{ csrf_token() }})
+    csrfToken: "",
+    forgotUrl: "https://www.mdcollegeonline.in/home/student_login"   // <-- CHECK: forgot password page
+  },
+  contact: {
+    address: "Dr. S. S. Rao Road, Mangaldas Verma Chowk, Parel, Mumbai – 400 012",
+    phones: ["022-24130012", "022-24134541"],   // <-- CHECK with college
+    whatsapp: "",            // <-- e.g. "919XXXXXXXXX" (country code, no +). Empty = shows a Call button instead
+    email: "",               // optional
+    hours: "Mon–Sat, 10:00 am – 5:00 pm"         // <-- CHECK with college
+  },
+  payModes: ["UPI", "Debit / Credit Card", "Net Banking"],   // <-- CHECK: modes your payment gateway accepts
+
+  /* Important dates. status: "open" | "soon" | "closed". date: text, or "TBA" */
+
+
+  /* Notices — newest first. date: YYYY-MM-DD. link optional (PDF etc.) */
+  /* ===== SAMPLE NOTICES — for testing only. Replace or delete before going live
+     (once noticesApi is connected, the admin's real notices replace these automatically). ===== */
+  notices: [
+    { date:"2026-11-28", link:"", text:{en:"[Sample] Last date for scholarship / freeship form submission extended to 5 December.", mr:"[नमुना] शिष्यवृत्ती / फ्रीशिप अर्ज सादर करण्याची शेवटची तारीख 5 डिसेंबरपर्यंत वाढवली.", hi:"[नमूना] छात्रवृत्ति / फ्रीशिप फॉर्म जमा करने की अंतिम तिथि 5 दिसंबर तक बढ़ाई गई।"} },
+    { date:"2026-11-28", link:"", text:{en:"[Sample] Unit test timetable for F.Y.B.Com. published on the notice board.", mr:"[नमुना] F.Y.B.Com. घटक चाचणी वेळापत्रक सूचना फलकावर प्रसिद्ध.", hi:"[नमूना] F.Y.B.Com. यूनिट टेस्ट समय-सारणी सूचना पट्ट पर प्रकाशित।"} },
+    { date:"2026-11-27", link:"", text:{en:"[Sample] College office will remain closed on Saturday for maintenance work.", mr:"[नमुना] देखभाल कामासाठी शनिवारी महाविद्यालय कार्यालय बंद राहील.", hi:"[नमूना] रखरखाव कार्य के कारण शनिवार को कॉलेज कार्यालय बंद रहेगा।"} },
+    { date:"2026-11-26", link:"", text:{en:"[Sample] NSS camp registration open for interested students till 30 November.", mr:"[नमुना] इच्छुक विद्यार्थ्यांसाठी NSS शिबिर नोंदणी 30 नोव्हेंबरपर्यंत सुरू.", hi:"[नमूना] इच्छुक छात्रों के लिए NSS शिविर पंजीकरण 30 नवंबर तक शुरू।"} },
+    { date:"2026-11-24", link:"", text:{en:"[Sample] Library will remain open till 7:00 pm during the examination period.", mr:"[नमुना] परीक्षा कालावधीत ग्रंथालय सायं. 7:00 पर्यंत सुरू राहील.", hi:"[नमूना] परीक्षा अवधि में पुस्तकालय शाम 7:00 बजे तक खुला रहेगा।"} },
+    { date:"2026-11-24", link:"", text:{en:"[Sample] Parent–teacher meeting for SYJC students on Saturday at 11:00 am.", mr:"[नमुना] SYJC विद्यार्थ्यांसाठी पालक–शिक्षक सभा शनिवारी सकाळी 11:00 वाजता.", hi:"[नमूना] SYJC छात्रों के लिए अभिभावक–शिक्षक बैठक शनिवार सुबह 11:00 बजे।"} },
+    { date:"2026-11-20", link:"", text:{en:"[Sample] First term examination results declared — check your student login.", mr:"[नमुना] प्रथम सत्र परीक्षेचा निकाल जाहीर — विद्यार्थी लॉगिनमध्ये पहा.", hi:"[नमूना] प्रथम सत्र परीक्षा परिणाम घोषित — छात्र लॉगिन में देखें।"} },
+    { date:"2026-11-15", link:"", text:{en:"[Sample] Career guidance workshop in the seminar hall on 18 November.", mr:"[नमुना] 18 नोव्हेंबर रोजी सेमिनार हॉलमध्ये करिअर मार्गदर्शन कार्यशाळा.", hi:"[नमूना] 18 नवंबर को सेमिनार हॉल में करियर मार्गदर्शन कार्यशाला।"} },
+    { date:"2026-11-10", link:"", text:{en:"[Sample] Reminder: second instalment of fees to be paid online by 25 November.", mr:"[नमुना] स्मरण: शुल्काचा दुसरा हप्ता 25 नोव्हेंबरपर्यंत ऑनलाइन भरावा.", hi:"[नमूना] स्मरण: शुल्क की दूसरी किस्त 25 नवंबर तक ऑनलाइन भरें।"} }
+  ],
+
+  feeNote: {
+    en:"Fees shown are for the academic year 2026-27 as notified by the college. In case of any difference, the amount shown at the time of online payment will be final.",
+    mr:"दर्शविलेले शुल्क महाविद्यालयाने जाहीर केल्याप्रमाणे शैक्षणिक वर्ष 2026-27 साठी आहे. कोणताही फरक असल्यास ऑनलाइन भरणा करताना दिसणारी रक्कम अंतिम राहील.",
+    hi:"दर्शाया गया शुल्क कॉलेज द्वारा घोषित शैक्षणिक वर्ष 2026-27 के लिए है। किसी भी अंतर की स्थिति में ऑनलाइन भुगतान के समय दिखाई गई राशि अंतिम होगी।"
+  },
+
+  /* Fees: [class/section, open, reserved, freeship]. "#..." rows are sub-headings. */
+  fees: {
+    "Junior College (Aided)": [
+      "#Arts",["XI-FYJC-ARTS",1620,1310,1320],["XII-SYJC-ARTS",2368,2060,2060],["XI-FYJC-ATKT-ARTS",1620,1310,1320],
+      "#Commerce",["XI-FYJC-COM",1620,1310,1320],["XII-SYJC-COM-SP",2368,2060,2060],["XII-SYJC-COM-MATHS",2383,2075,2075],["XI-FYJC-ATKT-COM",1620,1310,1320],
+      "#Science",["XI-FYJC-SCI",1705,1310,1335],["XII-SYJC-SCI-PCMB",2498,2120,2120],["XII-SYJC-SCI-PCMS",2483,2105,2105],["XII-SYJC-SCI-PCBS",2483,2105,2105],["XI-FYJC-ATKT-SCI",1705,1310,1335],
+      "#HSVC – Accounting & Office Mgmt.",["XI-FYJC-HSVC-ACC",2290,0,1910],["XII-SYJC-HSVC-ACC",3160,0,2810],["XI-FYJC-ATKT-HSVC-ACC",2090,0,1710],
+      "#HSVC – Fisheries Technology",["XI-FYJC-HSVC-FT",2290,0,1910],["XII-SYJC-HSVC-FT",3160,0,2810],["XI-FYJC-ATKT-HSVC-FT",2090,0,1710],
+      "#HSVC – Electronics Technology",["XI-FYJC-HSVC-ELT",2290,0,1910],["XII-SYJC-HSVC-ELT",3160,0,2810],["XI-FYJC-ATKT-HSVC-ELT",2090,0,1710],
+      "#HSVC – Medical Laboratory Technician",["XI-FYJC-HSVC-MLT",2290,0,1910],["XII-SYJC-HSVC-MLT",3160,0,2810],["XI-FYJC-ATKT-HSVC-MLT",2090,0,1710]
+    ],
+    "Junior College (Unaided)": [
+      "#Commerce – Unaided",["XI-FYJC-COM-UA",6700,6700,6700],["XII-SYJC-COM-SP-UA",15150,15150,15150],["XII-SYJC-COM-MATHS-UA",15165,15165,15165],["XI-FYJC-ATKT-COM-UA",6700,6700,6700],
+      "#Computer Science – Unaided",["XI-FYJC-COMPSC-UA",17200,17200,17200],["XII-SYJC-COMPSC-UA",27325,27325,27325],["XI-FYJC-ATKT-COMPSC-UA",17200,17200,17200],
+      "#Science – Unaided",["XI-FYJC-SCI-UA",8000,8000,8000],["XI-FYJC-ATKT-SCI-UA",6900,6900,6900],["XII-SYJC-SCI-PCMB-UA",15810,15810,15810],["XII-SYJC-SCI-PCMS-UA",15795,15795,15795],["XII-SYJC-SCI-PCBS-UA",15795,15795,15795]
+    ],
+    "Senior College (Aided)": [
+      "#Arts",["F.Y.B.A.",7554,4683,0],["S.Y.B.A.",8634,5983,0],["T.Y.B.A.",8884,6233,0],["T.Y.B.A. – Psychology",13884,11233,0],
+      "#Commerce – Aided",["F.Y.B.COM.",7554,4683,0],["S.Y.B.COM.",8634,5983,0],["T.Y.B.COM. – EXP",8884,6233,0],["T.Y.B.COM. – COMP",8886,5880,0],
+      "#Science",["F.Y.B.SC.",8754,4683,0],["S.Y.B.SC.",8234,5183,0],["T.Y.B.SC.",8484,5433,0]
+    ],
+    "Senior College (Unaided)": [
+      "#B.Com. (Banking & Insurance)",["F.Y.B.COM. (B&I)",25487,25487,0],["S.Y.B.COM. (B&I)",24867,24867,0],["T.Y.B.COM. (B&I)",25117,25117,0],
+      "#B.Com. (Financial Markets)",["F.Y.B.COM. (F.M.)",24387,24387,0],["S.Y.B.COM. (F.M.)",23867,23867,0],["T.Y.B.COM. (F.M.)",24117,24117,0],
+      "#B.Com. (Accounting & Finance)",["F.Y.B.COM. (A.F.)",23987,23987,0],["S.Y.B.COM. (A.F.)",23867,23867,0],["T.Y.B.COM. (A.F.)",24117,24117,0],
+      "#BMS – Environmental Management Economics",["F.Y.B.M.S. – EME",24087,24087,0],["S.Y.B.M.S. – EME",23567,23567,0],["T.Y.B.M.S. – EME",23817,23817,0],
+      "#BAMMC (Multimedia & Mass Communication)",["F.Y. BAMMC",24087,24087,0],["S.Y. BAMMC",23567,23567,0],["T.Y. BAMMC – Advertising",23817,23817,0],["T.Y. BAMMC – Journalism",23817,23817,0],
+      "#B.Sc. (Computer Science)",["F.Y.B.SC. – CS",33129,33129,0],["S.Y.B.SC. – CS",33834,33834,0],["T.Y.B.SC. – CS",38384,38384,0],
+      "#Commerce – Unaided",["F.Y.B.COM. – UA",19349,19349,0],["S.Y.B.COM. – UA",20224,20224,0],["T.Y.B.COM. – EXP – UA",19944,19944,0],["T.Y.B.COM. – COMP – UA",21994,21994,0]
+    ],
+    "PG & Ph.D. (Aided)": [
+      "#M.Sc. – Aided",["M.Sc. Organic Chemistry – Part I",18257,6006,0],["M.Sc. Organic Chemistry – Part II",18682,8231,0],["M.Sc. Zoology – Part I",18257,6006,0],["M.Sc. Zoology – Part II",18682,8231,0],["M.Sc. Inorganic Chemistry – Part I",18257,6006,0],["M.Sc. Inorganic Chemistry – Part II",18682,8231,0],
+      "#Ph.D.",["Ph.D. Arts – Marathi",26126,26126,0],["Ph.D. Arts – Hindi",26126,26126,0],["Ph.D. Arts – English",26126,26126,0],["Ph.D. Commerce – Commerce",31103,31103,0],["Ph.D. Commerce – Management",31103,31103,0],["Ph.D. Science – Chemistry",32626,32626,0],["Ph.D. Science – Zoology",32626,32626,0],["Ph.D. Science – Mathematics",32626,32626,0]
+    ],
+    "PG (Unaided)": [
+      "#M.Com. – Unaided",["M.Com. Accountancy – Part I",20080,20080,0],["M.Com. Accountancy – Part II",20405,20405,0],["M.Com. Banking – Part I",20080,20080,0],["M.Com. Banking – Part II",20405,20405,0],
+      "#M.Sc. – Unaided",["M.Sc. Data Science – Part I",46052,46052,0],["M.Sc. Data Science – Part II",46377,46377,0]
+    ]
+  },
+
+  footerLeft: "BlackBoard – Online Education Management System | Designed, Developed & Managed by Saturninfo",
+  footerRight: "All Rights Reserved © 2026"
+};
+
+/* ---------- Text in 3 languages ---------- */
+const T = {
+  en:{
+    portal:"Online Admission Portal", navDates:"Dates", navHow:"How to Apply", navFees:"Fees", navFaq:"FAQ", navHelp:"Help",
+    pill:"ADMISSIONS OPEN", h1a:"Your admission,", h1b:"now 100% online",
+    lead:"Apply for Junior College, Degree, PG and Ph.D. programmes from your phone — register, upload documents and pay fees in minutes.",
+    apply:"Apply Now", viewFees:"View Fees", login:"Student Login", newReg:"New Registration",
+    loginText:"Already registered? Log in with your mobile number to continue your form, pay fees or download your receipt.",
+    secure:"Secure online payment only", year:"Academic Year 2026-27", datesNotices:"Dates & Notices",
+    datesTitle:"Important Dates", noticesTitle:"Latest Notices", tba:"To be announced", openNow:"Open now",
+    st_open:"OPEN", st_soon:"UPCOMING", st_closed:"CLOSED", isNew:"NEW",
+    howTitle:"Apply in 4 simple steps", howSub:"Takes about 15 minutes. Keep your documents ready before you start.",
+    feesTitle:"Fee Structure", feesSub:"Pick your section, or search your class (e.g. FYJC, B.Com, BAMMC).", search:"Search course or class…",
+    colClass:"Class / Section", colOpen:"Open", colRes:"Reserved", colFree:"Freeship", noMatch:"No matching class. Try “FYJC”, “B.Com” or “M.Sc”.",
+    instrTitle:"Important Instructions", alert:"Fees are to be paid ONLINE only. For challan / offline bank payment, please contact the college office.",
+    docsTitle:"Keep These Ready", faqTitle:"Frequently Asked Questions",
+    helpDesk:"Help Desk", tapEnlarge:"Tap the image to enlarge.", helpTitle:"Need help?", helpSub:"Our admission help desk is here for you.",
+    lAddr:"Address", lPhone:"Phone", lEmail:"Email", lHours:"Office hours", lWeb:"College website",
+    waBtn:"Chat on WhatsApp", callBtn:"Call Help Desk", fabWa:"WhatsApp Help", fabCall:"Call Help",
+    staffTitle:"College Staff / Administrator", staffSub:"Login for office staff, faculty and administrators.", staffBtn:"Staff Login →",
+    q1t:"New Admission", q1s:"Register & fill your online form", q2t:"Student Login", q2s:"Continue form, pay fees, print receipt", q3t:"Fee Structure", q3s:"Check fees for your class", q4t:"Help & FAQ", q4s:"Answers, contacts & WhatsApp",
+    appHome:"Home", appFees:"Fees", appApply:"Apply", appHelp:"Help", appLogin:"Login",
+    chips:["Junior College","Degree","PG & Ph.D.","NAAC ‘A’ Grade","University of Mumbai"],
+    steps:[["Register","Sign up with your own mobile number and a working email ID."],["Fill the Form","Enter personal, address and previous exam details carefully."],["Upload Documents","Upload your photo, signature, mark sheets and certificates."],["Pay Online & Print","Pay fees online after approval. Print form, receipt and ID card."]],
+    instructions:["Online application is compulsory for obtaining admission.","Use your own mobile number and a working email ID — all college communication is sent there.","Your mobile number is your login and an important academic credential. Keep it safe and do not change it.","Students admitted on the basis of a qualifying exam must get approval from the college authority before paying fees.","Keep printouts of the admission form, fee receipt and ID card for future reference."],
+    docs:["Passport-size colour photo — scanned, 45 mm × 35 mm, 72–150 dpi, white background","Signature — scanned, on white background","Residential / communication address","Mark sheets & certificates of the last qualifying exam","Caste certificate (if applicable)"],
+    faq:[["Can I pay the fees by challan or at the bank?","Fees are to be paid online on this portal. For challan / offline bank payment, please contact the college office staff."],
+         ["Which mobile number should I use?","Use your own mobile number that you will keep for the whole course. It becomes your login and all college messages are sent to it."],
+         ["I cannot log in. What should I do?","Use “Student Login” with the mobile number you registered with. If you still cannot log in, contact the Admission Help Desk."],
+         ["What photo size is required?","A scanned colour passport-size photo, 45 mm × 35 mm, 72–150 dpi, with a white background. Signature should be scanned on a white background."],
+         ["I was admitted on the basis of a qualifying exam. When do I pay?","Pay only after you get approval from the college authority."],
+         ["Where can I get other information about the college?","Visit the official college website mdcollege.in."]]
+  },
+  mr:{
+    portal:"ऑनलाइन प्रवेश पोर्टल", navDates:"तारखा", navHow:"अर्ज कसा करावा", navFees:"शुल्क", navFaq:"प्रश्नोत्तरे", navHelp:"मदत",
+    pill:"प्रवेश सुरू", h1a:"तुमचा प्रवेश,", h1b:"आता 100% ऑनलाइन",
+    lead:"कनिष्ठ महाविद्यालय, पदवी, पदव्युत्तर व पीएच.डी. अभ्यासक्रमांसाठी मोबाईलवरून अर्ज करा — नोंदणी, कागदपत्रे अपलोड व शुल्क भरणा काही मिनिटांत.",
+    apply:"आता अर्ज करा", viewFees:"शुल्क पहा", login:"विद्यार्थी लॉगिन", newReg:"नवीन नोंदणी",
+    loginText:"आधीच नोंदणी केली आहे? अर्ज पूर्ण करण्यासाठी, शुल्क भरण्यासाठी किंवा पावती डाउनलोड करण्यासाठी मोबाईल नंबरने लॉगिन करा.",
+    secure:"फक्त सुरक्षित ऑनलाइन भरणा", year:"शैक्षणिक वर्ष 2026-27", datesNotices:"तारखा व सूचना",
+    datesTitle:"महत्त्वाच्या तारखा", noticesTitle:"ताज्या सूचना", tba:"लवकरच जाहीर होईल", openNow:"सुरू आहे",
+    st_open:"सुरू", st_soon:"आगामी", st_closed:"बंद", isNew:"नवीन",
+    howTitle:"4 सोप्या पायऱ्यांत अर्ज करा", howSub:"सुमारे 15 मिनिटे लागतात. सुरुवात करण्यापूर्वी कागदपत्रे तयार ठेवा.",
+    feesTitle:"शुल्क रचना", feesSub:"तुमचा विभाग निवडा किंवा वर्ग शोधा (उदा. FYJC, B.Com, BAMMC).", search:"अभ्यासक्रम किंवा वर्ग शोधा…",
+    colClass:"वर्ग / विभाग", colOpen:"खुला", colRes:"राखीव", colFree:"फ्रीशिप", noMatch:"जुळणारा वर्ग सापडला नाही. “FYJC”, “B.Com” किंवा “M.Sc” शोधून पहा.",
+    instrTitle:"महत्त्वाच्या सूचना", alert:"शुल्क फक्त ऑनलाइन भरावे. चलन / ऑफलाइन बँक भरण्यासाठी कृपया महाविद्यालय कार्यालयाशी संपर्क साधा.",
+    docsTitle:"ही कागदपत्रे तयार ठेवा", faqTitle:"नेहमी विचारले जाणारे प्रश्न",
+    helpDesk:"मदत कक्ष", tapEnlarge:"मोठे पाहण्यासाठी चित्रावर टॅप करा.", helpTitle:"मदत हवी आहे?", helpSub:"आमचा प्रवेश मदत कक्ष तुमच्या मदतीसाठी आहे.",
+    lAddr:"पत्ता", lPhone:"फोन", lEmail:"ई-मेल", lHours:"कार्यालयीन वेळ", lWeb:"महाविद्यालय संकेतस्थळ",
+    waBtn:"व्हॉट्सॲपवर चॅट करा", callBtn:"मदत कक्षाला कॉल करा", fabWa:"व्हॉट्सॲप मदत", fabCall:"कॉल करा",
+    staffTitle:"महाविद्यालय कर्मचारी / प्रशासक", staffSub:"कार्यालयीन कर्मचारी, प्राध्यापक व प्रशासकांसाठी लॉगिन.", staffBtn:"कर्मचारी लॉगिन →",
+    q1t:"नवीन प्रवेश", q1s:"नोंदणी करून ऑनलाइन अर्ज भरा", q2t:"विद्यार्थी लॉगिन", q2s:"अर्ज, शुल्क भरणा, पावती", q3t:"शुल्क रचना", q3s:"तुमच्या वर्गाचे शुल्क पहा", q4t:"मदत व प्रश्नोत्तरे", q4s:"उत्तरे, संपर्क व व्हॉट्सॲप",
+    appHome:"होम", appFees:"शुल्क", appApply:"अर्ज", appHelp:"मदत", appLogin:"लॉगिन",
+    chips:["कनिष्ठ महाविद्यालय","पदवी","पदव्युत्तर व पीएच.डी.","NAAC ‘A’ श्रेणी","मुंबई विद्यापीठ"],
+    steps:[["नोंदणी करा","स्वतःचा मोबाईल नंबर व चालू ई-मेल वापरून नोंदणी करा."],["अर्ज भरा","वैयक्तिक, पत्ता व मागील परीक्षेचे तपशील काळजीपूर्वक भरा."],["कागदपत्रे अपलोड करा","फोटो, सही, गुणपत्रिका व प्रमाणपत्रे अपलोड करा."],["ऑनलाइन शुल्क भरा व प्रिंट घ्या","मंजुरीनंतर शुल्क ऑनलाइन भरा. अर्ज, पावती व ओळखपत्राची प्रिंट घ्या."]],
+    instructions:["प्रवेशासाठी ऑनलाइन अर्ज करणे अनिवार्य आहे.","स्वतःचा मोबाईल नंबर व चालू ई-मेल वापरा — महाविद्यालयाचे सर्व संदेश यावरच येतील.","तुमचा मोबाईल नंबर हाच तुमचा लॉगिन व महत्त्वाचा शैक्षणिक तपशील आहे. तो सुरक्षित ठेवा व बदलू नका.","पात्रता परीक्षेच्या आधारे प्रवेश घेणाऱ्या विद्यार्थ्यांनी शुल्क भरण्यापूर्वी महाविद्यालय प्रशासनाची मंजुरी घ्यावी.","प्रवेश अर्ज, शुल्क पावती व ओळखपत्र यांच्या प्रिंट जपून ठेवा."],
+    docs:["पासपोर्ट आकाराचा रंगीत फोटो — स्कॅन, 45 मिमी × 35 मिमी, 72–150 dpi, पांढरी पार्श्वभूमी","सही — स्कॅन, पांढऱ्या पार्श्वभूमीवर","निवासी / पत्रव्यवहाराचा पत्ता","मागील पात्रता परीक्षेच्या गुणपत्रिका व प्रमाणपत्रे","जात प्रमाणपत्र (लागू असल्यास)"],
+    faq:[["शुल्क चलनाने किंवा बँकेत भरता येईल का?","शुल्क या पोर्टलवर ऑनलाइन भरावे. चलन / ऑफलाइन बँक भरण्यासाठी कृपया महाविद्यालय कार्यालयातील कर्मचाऱ्यांशी संपर्क साधा."],
+         ["कोणता मोबाईल नंबर वापरावा?","संपूर्ण अभ्यासक्रमात तुमच्याकडे राहील असा स्वतःचा मोबाईल नंबर वापरा. तोच तुमचा लॉगिन असेल व महाविद्यालयाचे सर्व संदेश त्यावर येतील."],
+         ["मला लॉगिन करता येत नाही. काय करावे?","नोंदणी केलेल्या मोबाईल नंबरने “विद्यार्थी लॉगिन” वापरा. तरीही लॉगिन होत नसल्यास प्रवेश मदत कक्षाशी संपर्क साधा."],
+         ["फोटोचा आकार काय असावा?","स्कॅन केलेला रंगीत पासपोर्ट आकाराचा फोटो, 45 मिमी × 35 मिमी, 72–150 dpi, पांढरी पार्श्वभूमी. सही पांढऱ्या पार्श्वभूमीवर स्कॅन करावी."],
+         ["पात्रता परीक्षेच्या आधारे प्रवेश मिळाला आहे. शुल्क कधी भरावे?","महाविद्यालय प्रशासनाची मंजुरी मिळाल्यानंतरच शुल्क भरा."],
+         ["महाविद्यालयाची इतर माहिती कुठे मिळेल?","महाविद्यालयाचे अधिकृत संकेतस्थळ mdcollege.in पहा."]]
+  },
+  hi:{
+    portal:"ऑनलाइन प्रवेश पोर्टल", navDates:"तिथियाँ", navHow:"आवेदन कैसे करें", navFees:"शुल्क", navFaq:"प्रश्नोत्तर", navHelp:"मदद",
+    pill:"प्रवेश प्रारंभ", h1a:"आपका प्रवेश,", h1b:"अब 100% ऑनलाइन",
+    lead:"जूनियर कॉलेज, डिग्री, पीजी और पीएच.डी. पाठ्यक्रमों के लिए मोबाइल से आवेदन करें — पंजीकरण, दस्तावेज़ अपलोड और शुल्क भुगतान कुछ ही मिनटों में।",
+    apply:"अभी आवेदन करें", viewFees:"शुल्क देखें", login:"छात्र लॉगिन", newReg:"नया पंजीकरण",
+    loginText:"पहले से पंजीकृत हैं? फॉर्म पूरा करने, शुल्क भरने या रसीद डाउनलोड करने के लिए अपने मोबाइल नंबर से लॉगिन करें।",
+    secure:"केवल सुरक्षित ऑनलाइन भुगतान", year:"शैक्षणिक वर्ष 2026-27", datesNotices:"तिथियाँ व सूचनाएँ",
+    datesTitle:"महत्वपूर्ण तिथियाँ", noticesTitle:"नवीनतम सूचनाएँ", tba:"जल्द घोषित होगा", openNow:"अभी शुरू है",
+    st_open:"शुरू", st_soon:"आगामी", st_closed:"बंद", isNew:"नया",
+    howTitle:"4 आसान चरणों में आवेदन करें", howSub:"लगभग 15 मिनट लगते हैं। शुरू करने से पहले दस्तावेज़ तैयार रखें।",
+    feesTitle:"शुल्क संरचना", feesSub:"अपना विभाग चुनें या कक्षा खोजें (जैसे FYJC, B.Com, BAMMC)।", search:"पाठ्यक्रम या कक्षा खोजें…",
+    colClass:"कक्षा / विभाग", colOpen:"सामान्य", colRes:"आरक्षित", colFree:"फ्रीशिप", noMatch:"कोई मेल खाती कक्षा नहीं मिली। “FYJC”, “B.Com” या “M.Sc” खोजें।",
+    instrTitle:"महत्वपूर्ण निर्देश", alert:"शुल्क केवल ऑनलाइन भरें। चालान / ऑफलाइन बैंक भुगतान के लिए कृपया कॉलेज कार्यालय से संपर्क करें।",
+    docsTitle:"ये दस्तावेज़ तैयार रखें", faqTitle:"अक्सर पूछे जाने वाले प्रश्न",
+    helpDesk:"सहायता केंद्र", tapEnlarge:"बड़ा देखने के लिए चित्र पर टैप करें।", helpTitle:"मदद चाहिए?", helpSub:"हमारा प्रवेश सहायता केंद्र आपकी मदद के लिए है।",
+    lAddr:"पता", lPhone:"फ़ोन", lEmail:"ई-मेल", lHours:"कार्यालय समय", lWeb:"कॉलेज वेबसाइट",
+    waBtn:"व्हाट्सऐप पर चैट करें", callBtn:"सहायता केंद्र को कॉल करें", fabWa:"व्हाट्सऐप मदद", fabCall:"कॉल करें",
+    staffTitle:"कॉलेज स्टाफ / प्रशासक", staffSub:"कार्यालय स्टाफ, प्राध्यापक और प्रशासकों के लिए लॉगिन।", staffBtn:"स्टाफ लॉगिन →",
+    q1t:"नया प्रवेश", q1s:"पंजीकरण कर ऑनलाइन फॉर्म भरें", q2t:"छात्र लॉगिन", q2s:"फॉर्म, शुल्क भुगतान, रसीद", q3t:"शुल्क संरचना", q3s:"अपनी कक्षा का शुल्क देखें", q4t:"मदद व प्रश्नोत्तर", q4s:"उत्तर, संपर्क व व्हाट्सऐप",
+    appHome:"होम", appFees:"शुल्क", appApply:"आवेदन", appHelp:"मदद", appLogin:"लॉगिन",
+    chips:["जूनियर कॉलेज","डिग्री","पीजी व पीएच.डी.","NAAC ‘A’ ग्रेड","मुंबई विश्वविद्यालय"],
+    steps:[["पंजीकरण करें","अपने मोबाइल नंबर और चालू ई-मेल से पंजीकरण करें।"],["फॉर्म भरें","व्यक्तिगत, पता और पिछली परीक्षा का विवरण ध्यान से भरें।"],["दस्तावेज़ अपलोड करें","फोटो, हस्ताक्षर, अंकपत्र और प्रमाणपत्र अपलोड करें।"],["ऑनलाइन शुल्क भरें और प्रिंट लें","स्वीकृति के बाद शुल्क ऑनलाइन भरें। फॉर्म, रसीद और पहचान पत्र का प्रिंट लें।"]],
+    instructions:["प्रवेश के लिए ऑनलाइन आवेदन अनिवार्य है।","अपना मोबाइल नंबर और चालू ई-मेल उपयोग करें — कॉलेज की सभी सूचनाएँ इन्हीं पर भेजी जाएँगी।","आपका मोबाइल नंबर ही आपका लॉगिन और महत्वपूर्ण शैक्षणिक पहचान है। इसे सुरक्षित रखें और न बदलें।","योग्यता परीक्षा के आधार पर प्रवेश लेने वाले छात्र शुल्क भरने से पहले कॉलेज प्रशासन की स्वीकृति लें।","प्रवेश फॉर्म, शुल्क रसीद और पहचान पत्र के प्रिंट संभाल कर रखें।"],
+    docs:["पासपोर्ट साइज़ रंगीन फोटो — स्कैन, 45 मिमी × 35 मिमी, 72–150 dpi, सफ़ेद पृष्ठभूमि","हस्ताक्षर — स्कैन, सफ़ेद पृष्ठभूमि पर","निवास / पत्राचार का पता","पिछली योग्यता परीक्षा के अंकपत्र और प्रमाणपत्र","जाति प्रमाणपत्र (यदि लागू हो)"],
+    faq:[["क्या शुल्क चालान से या बैंक में भर सकते हैं?","शुल्क इस पोर्टल पर ऑनलाइन भरें। चालान / ऑफलाइन बैंक भुगतान के लिए कृपया कॉलेज कार्यालय के कर्मचारियों से संपर्क करें।"],
+         ["कौन सा मोबाइल नंबर उपयोग करें?","अपना स्वयं का मोबाइल नंबर उपयोग करें जो पूरे पाठ्यक्रम में आपके पास रहेगा। यही आपका लॉगिन होगा और कॉलेज की सभी सूचनाएँ इसी पर आएँगी।"],
+         ["मैं लॉगिन नहीं कर पा रहा/रही हूँ। क्या करूँ?","पंजीकृत मोबाइल नंबर से “छात्र लॉगिन” का उपयोग करें। फिर भी लॉगिन न हो तो प्रवेश सहायता केंद्र से संपर्क करें।"],
+         ["फोटो का आकार क्या होना चाहिए?","स्कैन किया हुआ रंगीन पासपोर्ट साइज़ फोटो, 45 मिमी × 35 मिमी, 72–150 dpi, सफ़ेद पृष्ठभूमि। हस्ताक्षर सफ़ेद पृष्ठभूमि पर स्कैन करें।"],
+         ["योग्यता परीक्षा के आधार पर प्रवेश मिला है। शुल्क कब भरें?","कॉलेज प्रशासन की स्वीकृति मिलने के बाद ही शुल्क भरें।"],
+         ["कॉलेज की अन्य जानकारी कहाँ मिलेगी?","कॉलेज की आधिकारिक वेबसाइट mdcollege.in देखें।"]]
+  }
+};
+
+/* ---------- Extra text: entry paths (new vs existing students) ---------- */
+const T2 = {
+  en:{ pillSoon:"Admissions {y} · Opens after results", lNote:"For students whose admission is confirmed. User ID is issued after confirmation.", res10:"Opens after SSC (10th) result", res12:"Opens after HSC (12th) result", resG:"Opens after degree result", stOpen:"Open · Last date", stClosed:"Closed", notOpen:"Not open yet", popTitle:"Admissions Open", popSub:"Online applications are now open for:", lNewQ2:"New admission?", lApply:"Apply now", lTitle:"Student Login", lUser:"User ID / Mobile No.", lPass:"Password", lForgot:"Forgot password?", lBtn:"Login", lOr:"or", lNewQ:"New student? (10th / 12th pass)", lNewBtn:"New Registration", lShow:"Show", lHide:"Hide", userPh:"Enter User ID or mobile number", passPh:"Enter password", lReq:"Please enter User ID and password.", navPaths:"Admissions", tabNew:"New Admission", tabOld:"Existing Student",
+    newText:"Passed 10th or 12th? Choose the class you are applying for and register with your mobile number.",
+    p11t:"Apply for 11th (FYJC)", p11s:"For students who passed 10th (SSC)",
+    pFYt:"Apply for First Year Degree", pFYs:"For students who passed 12th (HSC) — B.A., B.Com., B.Sc., BMS, BAMMC",
+    pPGt:"Apply for PG / Ph.D.", pPGs:"For graduates — M.Com., M.Sc., Ph.D.",
+    regStarted:"Already started a new application? Continue here",
+    oldText:"Admission already confirmed? Log in with your existing User ID.",
+    oldWho:"For SYJC (12th), S.Y. / T.Y. degree, PG Part II and all students whose admission is confirmed.",
+    oldFeat:["Pay next year's fees","Download fee receipts","Download ID card","Update your profile"],
+    oldBtn:"Login with existing User ID", oldShort:"Existing Student Login", oldWhoShort:"Admission confirmed students",
+    pathsEyebrow:"Choose your path", pathsTitle:"Where do you start?",
+    pathsSub:"Follow the arrow for your situation — new applicants register, confirmed students log in.",
+    grpNew:"New applicants", grpOld:"Existing students", bNew:"Register", bOld:"Login",
+    f10:"Passed 10th (SSC)", f12:"Passed 12th (HSC)", fG:"Graduate", fOld:"Admission confirmed / existing student",
+    toOld:"Login to your account", toOldS:"Use your existing User ID — fees, receipts, ID card", tbOld:"Existing Student Login", tbNew:"New Admission",
+    nSel:"Select class", o11:"11th Standard (FYJC)", o11tag:"10th Pass", oFY:"First Year Degree", oFYtag:"12th Pass", oPG:"PG / Ph.D.", oPGtag:"Graduate", contShort:"Continue application", oStatus:"Admission Confirmed", oFor:"Eligible", oTags:["12th (SYJC)","S.Y.","T.Y.","PG Part II"], oBtn2:"Login with User ID", oForgot:"Forgot User ID? Help Desk" },
+  mr:{ pillSoon:"प्रवेश {y} · निकालानंतर सुरू", lNote:"प्रवेश निश्चित झालेल्या विद्यार्थ्यांसाठी. निश्चितीनंतर यूजर आयडी दिला जातो.", res10:"SSC (10वी) निकालानंतर सुरू", res12:"HSC (12वी) निकालानंतर सुरू", resG:"पदवी निकालानंतर सुरू", stOpen:"सुरू · शेवटची तारीख", stClosed:"बंद", notOpen:"अजून सुरू नाही", popTitle:"प्रवेश सुरू", popSub:"यांसाठी ऑनलाइन अर्ज सुरू आहेत:", lNewQ2:"नवीन प्रवेश?", lApply:"आता अर्ज करा", lTitle:"विद्यार्थी लॉगिन", lUser:"यूजर आयडी / मोबाईल क्र.", lPass:"पासवर्ड", lForgot:"पासवर्ड विसरलात?", lBtn:"लॉगिन", lOr:"किंवा", lNewQ:"नवीन विद्यार्थी? (10वी / 12वी उत्तीर्ण)", lNewBtn:"नवीन नोंदणी", lShow:"दाखवा", lHide:"लपवा", userPh:"यूजर आयडी किंवा मोबाईल नंबर टाका", passPh:"पासवर्ड टाका", lReq:"कृपया यूजर आयडी व पासवर्ड टाका.", navPaths:"प्रवेश", tabNew:"नवीन प्रवेश", tabOld:"सध्याचे विद्यार्थी",
+    newText:"10वी किंवा 12वी उत्तीर्ण? ज्या वर्गासाठी अर्ज करत आहात तो निवडा आणि मोबाईल नंबरने नोंदणी करा.",
+    p11t:"11वी (FYJC) साठी अर्ज", p11s:"10वी (SSC) उत्तीर्ण विद्यार्थ्यांसाठी",
+    pFYt:"प्रथम वर्ष पदवीसाठी अर्ज", pFYs:"12वी (HSC) उत्तीर्ण विद्यार्थ्यांसाठी — B.A., B.Com., B.Sc., BMS, BAMMC",
+    pPGt:"पदव्युत्तर / पीएच.डी. साठी अर्ज", pPGs:"पदवीधरांसाठी — M.Com., M.Sc., Ph.D.",
+    regStarted:"नवीन अर्ज आधीच सुरू केला आहे? येथे पुढे सुरू ठेवा",
+    oldText:"प्रवेश आधीच निश्चित झाला आहे? तुमच्या सध्याच्या यूजर आयडीने लॉगिन करा.",
+    oldWho:"SYJC (12वी), द्वितीय / तृतीय वर्ष पदवी, पदव्युत्तर भाग II व ज्यांचा प्रवेश निश्चित आहे अशा सर्व विद्यार्थ्यांसाठी.",
+    oldFeat:["पुढील वर्षाचे शुल्क भरा","शुल्क पावती डाउनलोड करा","ओळखपत्र डाउनलोड करा","प्रोफाइल अद्ययावत करा"],
+    oldBtn:"सध्याच्या यूजर आयडीने लॉगिन", oldShort:"सध्याचे विद्यार्थी लॉगिन", oldWhoShort:"प्रवेश निश्चित विद्यार्थी",
+    pathsEyebrow:"तुमचा मार्ग निवडा", pathsTitle:"सुरुवात कुठून करायची?",
+    pathsSub:"तुमच्या परिस्थितीनुसार बाणाचे अनुसरण करा — नवीन अर्जदार नोंदणी करतात, प्रवेश निश्चित विद्यार्थी लॉगिन करतात.",
+    grpNew:"नवीन अर्जदार", grpOld:"सध्याचे विद्यार्थी", bNew:"नोंदणी", bOld:"लॉगिन",
+    f10:"10वी (SSC) उत्तीर्ण", f12:"12वी (HSC) उत्तीर्ण", fG:"पदवीधर", fOld:"प्रवेश निश्चित / सध्याचा विद्यार्थी",
+    toOld:"तुमच्या खात्यात लॉगिन करा", toOldS:"सध्याचा यूजर आयडी वापरा — शुल्क, पावती, ओळखपत्र", tbOld:"सध्याचे विद्यार्थी लॉगिन", tbNew:"नवीन प्रवेश",
+    nSel:"वर्ग निवडा", o11:"11वी (FYJC)", o11tag:"10वी उत्तीर्ण", oFY:"प्रथम वर्ष पदवी", oFYtag:"12वी उत्तीर्ण", oPG:"पदव्युत्तर / पीएच.डी.", oPGtag:"पदवीधर", contShort:"अर्ज पुढे सुरू ठेवा", oStatus:"प्रवेश निश्चित", oFor:"यांच्यासाठी", oTags:["12वी (SYJC)","द्वितीय वर्ष","तृतीय वर्ष","पदव्युत्तर भाग II"], oBtn2:"यूजर आयडीने लॉगिन", oForgot:"यूजर आयडी विसरलात? मदत कक्ष" },
+  hi:{ pillSoon:"प्रवेश {y} · परिणाम के बाद शुरू", lNote:"प्रवेश निश्चित छात्रों के लिए। निश्चित होने के बाद यूजर आईडी दी जाती है।", res10:"SSC (10वीं) परिणाम के बाद शुरू", res12:"HSC (12वीं) परिणाम के बाद शुरू", resG:"डिग्री परिणाम के बाद शुरू", stOpen:"शुरू · अंतिम तिथि", stClosed:"बंद", notOpen:"अभी शुरू नहीं", popTitle:"प्रवेश शुरू", popSub:"इनके लिए ऑनलाइन आवेदन शुरू हैं:", lNewQ2:"नया प्रवेश?", lApply:"अभी आवेदन करें", lTitle:"छात्र लॉगिन", lUser:"यूजर आईडी / मोबाइल नं.", lPass:"पासवर्ड", lForgot:"पासवर्ड भूल गए?", lBtn:"लॉगिन", lOr:"या", lNewQ:"नए छात्र? (10वीं / 12वीं पास)", lNewBtn:"नया पंजीकरण", lShow:"दिखाएँ", lHide:"छिपाएँ", userPh:"यूजर आईडी या मोबाइल नंबर दर्ज करें", passPh:"पासवर्ड दर्ज करें", lReq:"कृपया यूजर आईडी और पासवर्ड दर्ज करें।", navPaths:"प्रवेश", tabNew:"नया प्रवेश", tabOld:"मौजूदा छात्र",
+    newText:"10वीं या 12वीं पास? जिस कक्षा के लिए आवेदन कर रहे हैं उसे चुनें और मोबाइल नंबर से पंजीकरण करें।",
+    p11t:"11वीं (FYJC) के लिए आवेदन", p11s:"10वीं (SSC) पास छात्रों के लिए",
+    pFYt:"प्रथम वर्ष डिग्री के लिए आवेदन", pFYs:"12वीं (HSC) पास छात्रों के लिए — B.A., B.Com., B.Sc., BMS, BAMMC",
+    pPGt:"पीजी / पीएच.डी. के लिए आवेदन", pPGs:"स्नातकों के लिए — M.Com., M.Sc., Ph.D.",
+    regStarted:"नया आवेदन पहले ही शुरू किया है? यहाँ जारी रखें",
+    oldText:"प्रवेश पहले से निश्चित है? अपनी मौजूदा यूजर आईडी से लॉगिन करें।",
+    oldWho:"SYJC (12वीं), द्वितीय / तृतीय वर्ष डिग्री, पीजी भाग II और जिनका प्रवेश निश्चित है ऐसे सभी छात्रों के लिए।",
+    oldFeat:["अगले वर्ष का शुल्क भरें","शुल्क रसीद डाउनलोड करें","पहचान पत्र डाउनलोड करें","प्रोफ़ाइल अपडेट करें"],
+    oldBtn:"मौजूदा यूजर आईडी से लॉगिन", oldShort:"मौजूदा छात्र लॉगिन", oldWhoShort:"प्रवेश निश्चित छात्र",
+    pathsEyebrow:"अपना रास्ता चुनें", pathsTitle:"शुरुआत कहाँ से करें?",
+    pathsSub:"अपनी स्थिति के अनुसार तीर का पालन करें — नए आवेदक पंजीकरण करें, प्रवेश निश्चित छात्र लॉगिन करें।",
+    grpNew:"नए आवेदक", grpOld:"मौजूदा छात्र", bNew:"पंजीकरण", bOld:"लॉगिन",
+    f10:"10वीं (SSC) पास", f12:"12वीं (HSC) पास", fG:"स्नातक", fOld:"प्रवेश निश्चित / मौजूदा छात्र",
+    toOld:"अपने खाते में लॉगिन करें", toOldS:"मौजूदा यूजर आईडी का उपयोग करें — शुल्क, रसीद, पहचान पत्र", tbOld:"मौजूदा छात्र लॉगिन", tbNew:"नया प्रवेश",
+    nSel:"कक्षा चुनें", o11:"11वीं (FYJC)", o11tag:"10वीं पास", oFY:"प्रथम वर्ष डिग्री", oFYtag:"12वीं पास", oPG:"पीजी / पीएच.डी.", oPGtag:"स्नातक", contShort:"आवेदन जारी रखें", oStatus:"प्रवेश निश्चित", oFor:"इनके लिए", oTags:["12वीं (SYJC)","द्वितीय वर्ष","तृतीय वर्ष","पीजी भाग II"], oBtn2:"यूजर आईडी से लॉगिन", oForgot:"यूजर आईडी भूल गए? सहायता केंद्र" }
+};
+Object.keys(T2).forEach(l => Object.assign(T[l], T2[l]));
+
+const P = {
+  edit:'<path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/>',
+  user:'<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/>',
+  card:'<rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/>',
+  help:'<circle cx="12" cy="12" r="10"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3"/><path d="M12 17h.01"/>',
+  cal:'<rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/>',
+  bell:'<path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.9 1.9 0 0 0 3.4 0"/>',
+  home:'<path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1Z"/>',
+  phone:'<path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/>',
+  chat:'<path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 21l2.1-5.6A8.5 8.5 0 1 1 21 11.5Z"/>',
+  moon:'<path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/>',
+  sun:'<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>',
+  check:'<path d="M20 6 9 17l-5-5"/>', arrow:'<path d="M5 12h14M13 6l6 6-6 6"/>',
+  lock:'<rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/>',
+  upload:'<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m17 8-5-5-5 5M12 3v12"/>',
+  print:'<path d="M6 9V2h12v7"/><rect x="6" y="14" width="12" height="8"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/>',
+  search:'<circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/>',
+  info:'<circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/>',
+  warn:'<path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"/><path d="M12 9v4M12 17h.01"/>',
+  file:'<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6"/>',
+  pin:'<path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/>',
+  mail:'<rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/>',
+  clock:'<circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>',
+  globe:'<circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20 15 15 0 0 1 0-20"/>',
+  plus:'<path d="M12 5v14M5 12h14"/>'
+};
+const ic = (n, s) => `<svg class="i" viewBox="0 0 24 24"${s?` style="width:${s}px;height:${s}px"`:''}>${P[n]}</svg>`;
+
+/* ---------- Extra text for the university-portal layout ---------- */
+const T3 = {
+  en:{ navHome:"Home", navAdm:"Admission", navNotices:"Notices", navInstr:"Instructions", navContact:"Contact Us", quick:"Quick Links", admPanel:"Online Admission", board:"Notice Board", latest:"Latest", cEvent:"Event", cDate:"Date", cStatus:"Status", docsReq:"Documents Required", apply:"Apply", existingRow:"Existing Student Login", existingSub:"Admission confirmed students" },
+  mr:{ navHome:"मुख्यपृष्ठ", navAdm:"प्रवेश", navNotices:"सूचना", navInstr:"मार्गदर्शक सूचना", navContact:"संपर्क", quick:"महत्त्वाचे दुवे", admPanel:"ऑनलाइन प्रवेश", board:"सूचना फलक", latest:"ताजे", cEvent:"तपशील", cDate:"तारीख", cStatus:"स्थिती", docsReq:"आवश्यक कागदपत्रे", apply:"अर्ज करा", existingRow:"सध्याचे विद्यार्थी लॉगिन", existingSub:"प्रवेश निश्चित विद्यार्थी" },
+  hi:{ navHome:"होम", navAdm:"प्रवेश", navNotices:"सूचनाएँ", navInstr:"निर्देश", navContact:"संपर्क करें", quick:"महत्वपूर्ण लिंक", admPanel:"ऑनलाइन प्रवेश", board:"सूचना पट्ट", latest:"नवीनतम", cEvent:"विवरण", cDate:"तिथि", cStatus:"स्थिति", docsReq:"आवश्यक दस्तावेज़", apply:"आवेदन करें", existingRow:"मौजूदा छात्र लॉगिन", existingSub:"प्रवेश निश्चित छात्र" }
+};
+Object.keys(T3).forEach(l => Object.assign(T[l], T3[l]));
+
+/* ---------- Admission process guides (edit steps here) ---------- */
+const PROC = {
+  en:{ procTitle:"Admission Process", procSub:"Select your category to see the step-by-step process.", procNew:"New", procView:"View process", procGoLogin:"Go to Login", procClose:"Close",
+    fyjc:[["Check eligibility","10th (SSC) passed. Keep your SSC result and marks ready."],["Register","When admission opens, register with your own mobile number and email ID."],["Pay form fee","Pay the application (form) fee online. The form opens only after this payment."],["Fill the form","Enter personal details, address and SSC marks carefully."],["Upload documents","Photo, signature, SSC mark sheet & certificates, caste certificate (if applicable)."],["Scrutiny & approval","College staff check your form and documents. You are informed once approved."],["Pay admission fees online","After approval, pay the admission fees online only."],["Print & confirm","Print the form and fee receipt. Your User ID is issued after admission is confirmed."]],
+    pg0:"Graduate (degree passed). Keep your degree results and marks ready.", pg2:"Enter personal details, address and degree marks carefully.", pg3:"Photo, signature, degree mark sheets & certificates, caste certificate (if applicable).",
+    existing:[["Pass your current year","After your result is declared and you have passed, you can apply for the next year."],["Login","Log in with your existing User ID and password."],["Pay form fee","Pay the form fee online. The form opens only after this payment."],["Fill form & select subjects","Check your details and select your subjects for the next year."],["Staff & admin approval","College staff and admin verify your form and subjects."],["Pay admission fees online","After approval, pay the admission fees online only."],["Download","Download your fee receipt and ID card."]],
+    rep:[["10th (SSC)","12th (HSC)"],["SSC","HSC"]] },
+  mr:{ procTitle:"प्रवेश प्रक्रिया", procSub:"टप्प्याटप्प्याने प्रक्रिया पाहण्यासाठी तुमची श्रेणी निवडा.", procNew:"नवीन", procView:"प्रक्रिया पहा", procGoLogin:"लॉगिनवर जा", procClose:"बंद करा",
+    fyjc:[["पात्रता तपासा","10वी (SSC) उत्तीर्ण. तुमचा SSC निकाल व गुण तयार ठेवा."],["नोंदणी करा","प्रवेश सुरू झाल्यावर स्वतःचा मोबाईल नंबर व ई-मेल वापरून नोंदणी करा."],["अर्ज शुल्क भरा","अर्ज (फॉर्म) शुल्क ऑनलाइन भरा. हे भरल्यानंतरच अर्ज भरता येतो."],["अर्ज भरा","वैयक्तिक तपशील, पत्ता व SSC गुण काळजीपूर्वक भरा."],["कागदपत्रे अपलोड करा","फोटो, सही, SSC गुणपत्रिका व प्रमाणपत्रे, जात प्रमाणपत्र (लागू असल्यास)."],["छाननी व मंजुरी","महाविद्यालय कर्मचारी तुमचा अर्ज व कागदपत्रे तपासतात. मंजुरी मिळाल्यावर कळवले जाते."],["प्रवेश शुल्क ऑनलाइन भरा","मंजुरीनंतर प्रवेश शुल्क फक्त ऑनलाइन भरा."],["प्रिंट व निश्चिती","अर्ज व शुल्क पावतीची प्रिंट घ्या. प्रवेश निश्चित झाल्यानंतर यूजर आयडी दिला जातो."]],
+    pg0:"पदवी उत्तीर्ण. तुमचे पदवीचे निकाल व गुण तयार ठेवा.", pg2:"वैयक्तिक तपशील, पत्ता व पदवीचे गुण काळजीपूर्वक भरा.", pg3:"फोटो, सही, पदवी गुणपत्रिका व प्रमाणपत्रे, जात प्रमाणपत्र (लागू असल्यास).",
+    existing:[["चालू वर्ष उत्तीर्ण व्हा","निकाल जाहीर होऊन तुम्ही उत्तीर्ण झाल्यानंतर पुढील वर्षासाठी अर्ज करू शकता."],["लॉगिन करा","तुमच्या सध्याच्या यूजर आयडी व पासवर्डने लॉगिन करा."],["अर्ज शुल्क भरा","अर्ज शुल्क ऑनलाइन भरा. हे भरल्यानंतरच अर्ज भरता येतो."],["अर्ज भरा व विषय निवडा","तुमचे तपशील तपासा आणि पुढील वर्षाचे विषय निवडा."],["कर्मचारी व प्रशासन मंजुरी","महाविद्यालय कर्मचारी व प्रशासन तुमचा अर्ज व विषय तपासतात."],["प्रवेश शुल्क ऑनलाइन भरा","मंजुरीनंतर प्रवेश शुल्क फक्त ऑनलाइन भरा."],["डाउनलोड करा","शुल्क पावती व ओळखपत्र डाउनलोड करा."]],
+    rep:[["10वी (SSC)","12वी (HSC)"],["SSC","HSC"]] },
+  hi:{ procTitle:"प्रवेश प्रक्रिया", procSub:"चरण-दर-चरण प्रक्रिया देखने के लिए अपनी श्रेणी चुनें।", procNew:"नया", procView:"प्रक्रिया देखें", procGoLogin:"लॉगिन पर जाएँ", procClose:"बंद करें",
+    fyjc:[["पात्रता जाँचें","10वीं (SSC) पास। अपना SSC परिणाम और अंक तैयार रखें।"],["पंजीकरण करें","प्रवेश शुरू होने पर अपने मोबाइल नंबर और ई-मेल से पंजीकरण करें।"],["फॉर्म शुल्क भरें","आवेदन (फॉर्म) शुल्क ऑनलाइन भरें। इसके बाद ही फॉर्म भरा जा सकता है।"],["फॉर्म भरें","व्यक्तिगत विवरण, पता और SSC अंक ध्यान से भरें।"],["दस्तावेज़ अपलोड करें","फोटो, हस्ताक्षर, SSC अंकपत्र व प्रमाणपत्र, जाति प्रमाणपत्र (यदि लागू हो)।"],["जाँच व स्वीकृति","कॉलेज स्टाफ आपका फॉर्म और दस्तावेज़ जाँचता है। स्वीकृति मिलने पर सूचित किया जाता है।"],["प्रवेश शुल्क ऑनलाइन भरें","स्वीकृति के बाद प्रवेश शुल्क केवल ऑनलाइन भरें।"],["प्रिंट व पुष्टि","फॉर्म और शुल्क रसीद का प्रिंट लें। प्रवेश निश्चित होने के बाद यूजर आईडी दी जाती है।"]],
+    pg0:"स्नातक (डिग्री पास)। अपनी डिग्री के परिणाम और अंक तैयार रखें।", pg2:"व्यक्तिगत विवरण, पता और डिग्री के अंक ध्यान से भरें।", pg3:"फोटो, हस्ताक्षर, डिग्री अंकपत्र व प्रमाणपत्र, जाति प्रमाणपत्र (यदि लागू हो)।",
+    existing:[["चालू वर्ष उत्तीर्ण करें","परिणाम घोषित होने और उत्तीर्ण होने के बाद आप अगले वर्ष के लिए आवेदन कर सकते हैं।"],["लॉगिन करें","अपनी मौजूदा यूजर आईडी और पासवर्ड से लॉगिन करें।"],["फॉर्म शुल्क भरें","फॉर्म शुल्क ऑनलाइन भरें। इसके बाद ही फॉर्म भरा जा सकता है।"],["फॉर्म भरें व विषय चुनें","अपना विवरण जाँचें और अगले वर्ष के विषय चुनें।"],["स्टाफ व प्रशासन स्वीकृति","कॉलेज स्टाफ और प्रशासन आपका फॉर्म और विषय जाँचते हैं।"],["प्रवेश शुल्क ऑनलाइन भरें","स्वीकृति के बाद प्रवेश शुल्क केवल ऑनलाइन भरें।"],["डाउनलोड करें","शुल्क रसीद और पहचान पत्र डाउनलोड करें।"]],
+    rep:[["10वीं (SSC)","12वीं (HSC)"],["SSC","HSC"]] }
+};
+Object.keys(PROC).forEach(l => { const P = PROC[l];
+  P.fy = P.fyjc.map(st => st.map(x => P.rep.reduce((a, r) => a.split(r[0]).join(r[1]), x)));
+  P.pg = P.fyjc.map((st, i) => i === 0 ? [st[0], P.pg0] : i === 3 ? [st[0], P.pg2] : i === 4 ? [st[0], P.pg3] : st.slice());
+  Object.assign(T[l], { procTitle:P.procTitle, procSub:P.procSub, procNew:P.procNew, procView:P.procView, procGoLogin:P.procGoLogin, procClose:P.procClose });
+});
+const T5 = {
+  en:{ dtPick:"Date", dtOn:"Events on {d}", dtOnNone:"No event on {d}.", dtMore:"View all dates ({n}) →", tillDate:"Till {d}", lvs_jr:"JC", lvs_sr:"SC", lvs_pg:"PG", lvs_all:"ALL", cl_jr:"Junior College", cl_sr:"Senior College", cl_pg:"Post Graduate", cl_all:"All", ev_admission:"Online admission – {c}", autoNotice:"Online admission is open for {c}.{last}", autoLast:" — till {d}.", cClass:"Class", dtAll:"All", dtNone:"Dates will be announced soon.", evUp:"UPCOMING", evOn:"ONGOING", evDone:"COMPLETED",
+    cl_fyjc:"11th (FYJC)", cl_fy:"FY Degree",
+    ev_registration:"Online registration & form fee", ev_verification:"Document verification / scrutiny", ev_merit:"Merit list", ev_fees:"Admission fee payment", ev_instalment:"Fee instalment payment", ev_scholarship:"Scholarship / Freeship form", ev_classes:"Commencement of classes",
+    admUpcoming:"Upcoming admissions", admStartsOn:"Admission starts on {d}", admAllDates:"View all important dates", nbAllTitle:"All Notices", nbPick:"Archive", nbArch:"Notices for {d}", nbArchNone:"No notice was published on {d}.", nbBack:"← Back to latest", supOpen:"OPEN", supClosed:"CLOSED", nbNone:"No new notice today ({d}). Showing the latest notices.", nbYes:"{n} new notices today ({d}).", nbYes1:"1 new notice today ({d}).", nbAllTxt:"View all notices →", nbLess:"Show less ↑", todayTag:"TODAY", nbEmpty:"No notices at present.", admClosed:"Online admission is currently closed. Admission notifications will appear here once admission opens.", admClosedShort:"Admission closed", admLinks:"Admission Links", alNotice:"Admission Notice", alProspectus:"Admission Prospectus", alElig:"Eligibility Criteria", alMerit:"Merit List", alSch:"Scholarship / Freeship", alRefund:"Cancellation & Refund Policy", alRag:"Anti-Ragging Undertaking", alSoon:"Soon", fPick:"Select a section above to view the fee structure.", fClasses:"classes", fFrom:"Open fee", navFac:"Faculty & Staff", navAlumni:"Alumni", mHR:"Human Resource", mAwards:"Faculty Awards & Honours", mHol:"Holiday List", mForum:"Faculty Forum", mStaff:"Staff Login" },
+  mr:{ dtPick:"तारीख", dtOn:"{d} रोजीचे कार्यक्रम", dtOnNone:"{d} रोजी कोणताही कार्यक्रम नाही.", dtMore:"सर्व तारखा पहा ({n}) →", tillDate:"{d} पर्यंत", lvs_jr:"कनि.", lvs_sr:"वरि.", lvs_pg:"पद.", lvs_all:"सर्व", cl_jr:"कनिष्ठ महाविद्यालय", cl_sr:"वरिष्ठ महाविद्यालय", cl_pg:"पदव्युत्तर", cl_all:"सर्व", ev_admission:"ऑनलाइन प्रवेश – {c}", autoNotice:"{c} साठी ऑनलाइन प्रवेश सुरू आहे.{last}", autoLast:" — {d} पर्यंत.", cClass:"वर्ग", dtAll:"सर्व", dtNone:"तारखा लवकरच जाहीर होतील.", evUp:"आगामी", evOn:"सुरू", evDone:"पूर्ण",
+    cl_fyjc:"11वी (FYJC)", cl_fy:"प्रथम वर्ष पदवी",
+    ev_registration:"ऑनलाइन नोंदणी व अर्ज शुल्क", ev_verification:"कागदपत्र पडताळणी / छाननी", ev_merit:"गुणवत्ता यादी", ev_fees:"प्रवेश शुल्क भरणा", ev_instalment:"शुल्क हप्ता भरणा", ev_scholarship:"शिष्यवृत्ती / फ्रीशिप अर्ज", ev_classes:"वर्ग सुरू",
+    admUpcoming:"आगामी प्रवेश", admStartsOn:"प्रवेश {d} पासून सुरू", admAllDates:"सर्व महत्त्वाच्या तारखा पहा", nbAllTitle:"सर्व सूचना", nbPick:"संग्रह", nbArch:"{d} च्या सूचना", nbArchNone:"{d} रोजी कोणतीही सूचना प्रसिद्ध झाली नाही.", nbBack:"← ताज्या सूचनांकडे परत", supOpen:"सुरू", supClosed:"बंद", nbNone:"आज ({d}) कोणतीही नवीन सूचना नाही. ताज्या सूचना दाखवत आहोत.", nbYes:"आज ({d}) {n} नवीन सूचना.", nbYes1:"आज ({d}) 1 नवीन सूचना.", nbAllTxt:"सर्व सूचना पहा →", nbLess:"कमी दाखवा ↑", todayTag:"आज", nbEmpty:"सध्या कोणतीही सूचना नाही.", admClosed:"ऑनलाइन प्रवेश सध्या बंद आहे. प्रवेश सुरू झाल्यावर प्रवेशासंबंधी सूचना येथे दिसतील.", admClosedShort:"प्रवेश बंद", admLinks:"प्रवेश संबंधित दुवे", alNotice:"प्रवेश सूचना", alProspectus:"प्रवेश माहितीपुस्तिका", alElig:"पात्रता निकष", alMerit:"गुणवत्ता यादी", alSch:"शिष्यवृत्ती / फ्रीशिप", alRefund:"प्रवेश रद्द व परतावा धोरण", alRag:"रॅगिंगविरोधी हमीपत्र", alSoon:"लवकरच", fPick:"शुल्क रचना पाहण्यासाठी वरील विभाग निवडा.", fClasses:"वर्ग", fFrom:"खुला शुल्क", navFac:"प्राध्यापक व कर्मचारी", navAlumni:"माजी विद्यार्थी", mHR:"मनुष्यबळ", mAwards:"प्राध्यापक पुरस्कार व सन्मान", mHol:"सुट्ट्यांची यादी", mForum:"प्राध्यापक मंच", mStaff:"कर्मचारी लॉगिन" },
+  hi:{ dtPick:"तिथि", dtOn:"{d} के कार्यक्रम", dtOnNone:"{d} को कोई कार्यक्रम नहीं।", dtMore:"सभी तिथियाँ देखें ({n}) →", tillDate:"{d} तक", lvs_jr:"जू.", lvs_sr:"सी.", lvs_pg:"पीजी", lvs_all:"सभी", cl_jr:"जूनियर कॉलेज", cl_sr:"सीनियर कॉलेज", cl_pg:"स्नातकोत्तर", cl_all:"सभी", ev_admission:"ऑनलाइन प्रवेश – {c}", autoNotice:"{c} के लिए ऑनलाइन प्रवेश शुरू है।{last}", autoLast:" — {d} तक।", cClass:"कक्षा", dtAll:"सभी", dtNone:"तिथियाँ जल्द घोषित होंगी।", evUp:"आगामी", evOn:"जारी", evDone:"पूर्ण",
+    cl_fyjc:"11वीं (FYJC)", cl_fy:"प्रथम वर्ष डिग्री",
+    ev_registration:"ऑनलाइन पंजीकरण व फॉर्म शुल्क", ev_verification:"दस्तावेज़ सत्यापन / जाँच", ev_merit:"मेरिट सूची", ev_fees:"प्रवेश शुल्क भुगतान", ev_instalment:"शुल्क किस्त भुगतान", ev_scholarship:"छात्रवृत्ति / फ्रीशिप फॉर्म", ev_classes:"कक्षाओं का प्रारंभ",
+    admUpcoming:"आगामी प्रवेश", admStartsOn:"प्रवेश {d} से शुरू", admAllDates:"सभी महत्वपूर्ण तिथियाँ देखें", nbAllTitle:"सभी सूचनाएँ", nbPick:"संग्रह", nbArch:"{d} की सूचनाएँ", nbArchNone:"{d} को कोई सूचना प्रकाशित नहीं हुई।", nbBack:"← नवीनतम सूचनाओं पर वापस", supOpen:"शुरू", supClosed:"बंद", nbNone:"आज ({d}) कोई नई सूचना नहीं है। नवीनतम सूचनाएँ दिखाई जा रही हैं।", nbYes:"आज ({d}) {n} नई सूचनाएँ।", nbYes1:"आज ({d}) 1 नई सूचना।", nbAllTxt:"सभी सूचनाएँ देखें →", nbLess:"कम दिखाएँ ↑", todayTag:"आज", nbEmpty:"अभी कोई सूचना नहीं है।", admClosed:"ऑनलाइन प्रवेश अभी बंद है। प्रवेश शुरू होने पर प्रवेश संबंधी सूचनाएँ यहाँ दिखाई देंगी।", admClosedShort:"प्रवेश बंद", admLinks:"प्रवेश संबंधी लिंक", alNotice:"प्रवेश सूचना", alProspectus:"प्रवेश विवरणिका", alElig:"पात्रता मानदंड", alMerit:"मेरिट सूची", alSch:"छात्रवृत्ति / फ्रीशिप", alRefund:"रद्दीकरण व धनवापसी नीति", alRag:"रैगिंग विरोधी शपथपत्र", alSoon:"जल्द", fPick:"शुल्क संरचना देखने के लिए ऊपर विभाग चुनें।", fClasses:"कक्षाएँ", fFrom:"सामान्य शुल्क", navFac:"फैकल्टी व स्टाफ", navAlumni:"पूर्व छात्र", mHR:"मानव संसाधन", mAwards:"फैकल्टी पुरस्कार व सम्मान", mHol:"अवकाश सूची", mForum:"फैकल्टी फोरम", mStaff:"स्टाफ लॉगिन" }
+};
+Object.keys(T5).forEach(l => Object.assign(T[l], T5[l]));
+const T4 = {
+  en:{ hdIntro:"Select your section and course to see whom to contact.", hdSec:"Section", hdCourse:"Course / Service", hdPick:"— Select —", hdAided:"Aided", hdUnaided:"Unaided", hdOther:"Other services", hdPerson:"Contact person", hdCounter:"Counter", hdPhone:"Phone", hdEmail:"Email", hdTime:"Timing", hdChart:"View full help desk chart", hdFallback:"Contact details for this desk will be updated soon. Please call the college office:", hdOffice:"College office" },
+  mr:{ hdIntro:"कोणाशी संपर्क साधायचा ते पाहण्यासाठी विभाग व अभ्यासक्रम निवडा.", hdSec:"विभाग", hdCourse:"अभ्यासक्रम / सेवा", hdPick:"— निवडा —", hdAided:"अनुदानित", hdUnaided:"विनाअनुदानित", hdOther:"इतर सेवा", hdPerson:"संपर्क व्यक्ती", hdCounter:"काउंटर", hdPhone:"फोन", hdEmail:"ई-मेल", hdTime:"वेळ", hdChart:"संपूर्ण मदत तक्ता पहा", hdFallback:"या कक्षाचे संपर्क तपशील लवकरच अद्ययावत होतील. कृपया महाविद्यालय कार्यालयाशी संपर्क साधा:", hdOffice:"महाविद्यालय कार्यालय" },
+  hi:{ hdIntro:"किससे संपर्क करें, यह देखने के लिए विभाग और पाठ्यक्रम चुनें।", hdSec:"विभाग", hdCourse:"पाठ्यक्रम / सेवा", hdPick:"— चुनें —", hdAided:"अनुदानित", hdUnaided:"गैर-अनुदानित", hdOther:"अन्य सेवाएँ", hdPerson:"संपर्क व्यक्ति", hdCounter:"काउंटर", hdPhone:"फ़ोन", hdEmail:"ई-मेल", hdTime:"समय", hdChart:"पूरा सहायता चार्ट देखें", hdFallback:"इस डेस्क का संपर्क विवरण जल्द अपडेट होगा। कृपया कॉलेज कार्यालय से संपर्क करें:", hdOffice:"कॉलेज कार्यालय" }
+};
+Object.keys(T4).forEach(l => Object.assign(T[l], T4[l]));
+(function(){
+  const $ = id => document.getElementById(id);
+  const C = CONFIG, L = C.links, F = C.loginForm;
+  const esc = s => String(s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+  const inr = n => n === 0 ? "—" : "₹" + Number(n).toLocaleString("en-IN");
+  const tel = p => "tel:" + p.replace(/[^0-9+]/g, "");
+  const store = { get(k){ try{return localStorage.getItem(k)}catch(e){return null} }, set(k,v){ try{localStorage.setItem(k,v)}catch(e){} } };
+  let lang = store.get("mdc_lang") || C.defaultLang; if (!T[lang]) lang = "en";
+  const loc = () => lang === "en" ? "en-IN" : lang + "-IN";
+  const fmt = d => new Intl.DateTimeFormat(loc(), {day:"2-digit", month:"short", year:"numeric"}).format(new Date(d + "T00:00:00"));
+
+  // ---- Admission classes (controlled by admin) ----
+  const today = new Date(); today.setHours(0,0,0,0);
+  let EVS = (C.events && C.events.items) || [];
+  const tx = v => v == null ? "" : typeof v === "string" ? v : (v[lang] || v.en || "");
+  const dOf = (x, end) => new Date(x + (end ? "T23:59:59" : "T00:00:00"));
+  const inWindow = e => e.from && today >= dOf(e.from) && (!e.to || today <= dOf(e.to, true));
+  const shows = (e, where) => e.category === "admission" ? !!(e.show && e.show[where]) : where === "dates";
+  const openList = () => EVS.filter(e => e.active !== false && e.category === "admission" && shows(e, "online") && inWindow(e));
+  const anyOpen = () => openList().length > 0;
+  const RES = { fyjc:"res10", fy:"res12", pg:"resG" };
+
+  // ---- Static ----
+  $("logo").src = C.images.logo; $("homeLink").href = L.home;
+  $("staff").href = L.staffLogin;
+  $("navStaff").href = L.staffLogin; $("icStaff").innerHTML = ic("lock");
+  $("fL").textContent = C.footerLeft; $("fR").textContent = C.footerRight;
+  $("iu").innerHTML = ic("user"); $("ip").innerHTML = ic("lock"); $("isec").innerHTML = ic("lock"); $("isr").innerHTML = ic("search");
+  $("pay").innerHTML = C.payModes.map(m => `<em>${esc(m)}</em>`).join(" ");
+  if (C.contact.phones.length) $("uPhone").innerHTML = ic("phone") + C.contact.phones.map(p => `<a href="${tel(p)}">${esc(p)}</a>`).join(" / ");
+  if (C.contact.email) $("uMail").innerHTML = ic("mail") + `<a href="mailto:${esc(C.contact.email)}">${esc(C.contact.email)}</a>`;
+  $("burger").onclick = () => $("menu").classList.toggle("open");
+  $("menu").addEventListener("click", e => { if (e.target.closest("a") && !e.target.closest('a[href="#admission"]')) $("menu").classList.remove("open"); });
+
+  // ---- Login form ----
+  const form = $("lf"), u = $("u"), pw = $("pw");
+  form.action = F.action; form.method = F.method || "post"; u.name = F.userField; pw.name = F.passField;
+  if (F.csrfField) { $("csrf").name = F.csrfField; $("csrf").value = F.csrfToken; } else $("csrf").remove();
+  $("forgot").href = F.forgotUrl;
+  let shown = false;
+  $("eye").onclick = () => { shown = !shown; pw.type = shown ? "text" : "password"; $("eye").textContent = shown ? T[lang].lHide : T[lang].lShow; };
+  form.addEventListener("submit", e => {
+    const bad = [!u.value.trim(), !pw.value]; u.classList.toggle("bad", bad[0]); pw.classList.toggle("bad", bad[1]);
+    if (bad[0] || bad[1]) { e.preventDefault(); $("lerr").textContent = T[lang].lReq; $("lerr").hidden = false; (bad[0] ? u : pw).focus(); }
+  });
+  [u, pw].forEach(x => x.addEventListener("input", () => { x.classList.remove("bad"); $("lerr").hidden = true; }));
+  document.addEventListener("click", e => { const a = e.target.closest('a[href="#login"]'); if (!a) return; e.preventDefault(); $("login").scrollIntoView({behavior:"smooth", block:"center"}); setTimeout(() => u.focus({preventScroll:true}), 450); });
+
+  // ---- Popup ----
+  const modal = $("modal");
+  const openM = () => { modal.hidden = false; $("mx").focus(); };
+  const closeM = () => { modal.hidden = true; try{ sessionStorage.setItem("mdc_pop","1"); }catch(e){} };
+  $("mx").onclick = closeM; modal.addEventListener("click", e => { if (e.target === modal) closeM(); });
+  addEventListener("keydown", e => { if (e.key === "Escape") { closeM(); $("lb").classList.remove("on"); } });
+  document.addEventListener("click", e => { const a = e.target.closest('a[href="#apply"]'); if (!a) return; e.preventDefault(); if (anyOpen()) openM(); else $("admission").scrollIntoView({behavior:"smooth"}); });
+
+  // ---- Fees (compact: section → group → classes) ----
+  const cats = Object.keys(C.fees); let cat = "";
+  const openG = new Set();
+  $("ftabs").innerHTML = cats.map(c => `<button data-c="${esc(c)}">${esc(c)}</button>`).join("");
+  $("ftabs").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return;
+    cat = (cat === b.dataset.c) ? "" : b.dataset.c; openG.clear(); $("q").value = "";
+    [...$("ftabs").children].forEach(x => x.classList.toggle("on", x.dataset.c === cat)); fees(); });
+  $("q").addEventListener("input", fees);
+  $("fb").addEventListener("click", e => { const r = e.target.closest("tr.g"); if (!r || $("q").value.trim()) return;
+    const k = r.dataset.g; openG.has(k) ? openG.delete(k) : openG.add(k); fees(); });
+  $("fb").addEventListener("keydown", e => { if ((e.key === "Enter" || e.key === " ") && e.target.closest("tr.g")) { e.preventDefault(); e.target.closest("tr.g").click(); } });
+  function groups(c){ const out = []; let g = null;
+    C.fees[c].forEach(r => { if (typeof r === "string") { g = { name: r.slice(1), rows: [] }; out.push(g); } else if (g) g.rows.push(r); });
+    return out; }
+  function range(rows){ const v = rows.map(r => r[1]); const lo = Math.min(...v), hi = Math.max(...v); return lo === hi ? inr(lo) : inr(lo) + " – " + inr(hi); }
+  function fees(){
+    const t = T[lang], q = $("q").value.trim().toLowerCase();
+    const wrap = $("fwrap");
+    if (!cat && !q) { wrap.classList.remove("open"); $("fb").innerHTML = ""; $("fhint").hidden = false; return; }
+    $("fhint").hidden = true; wrap.classList.add("open");
+    let html = "";
+    (q ? cats : [cat]).forEach(c => groups(c).forEach(g => {
+      const rows = q ? g.rows.filter(r => q.split(/\s+/).every(w => (c + " " + g.name + " " + r[0]).toLowerCase().includes(w))) : g.rows;
+      if (!rows.length) return;
+      const key = c + "|" + g.name, isOpen = q || openG.has(key);
+      html += `<tr class="g${isOpen ? " op" : ""}" data-g="${esc(key)}" tabindex="0" role="button" aria-expanded="${isOpen}"><td colspan="4"><div class="gh"><span><span class="chev">▸</span>${esc(q ? c + " › " + g.name : g.name)} <span class="cnt">${rows.length} ${esc(t.fClasses)}</span></span>${isOpen ? "" : `<span class="rg"><small>${esc(t.fFrom)}</small> ${range(rows)}</span>`}</div></td></tr>`;
+      if (isOpen) html += rows.map(r => `<tr class="fr"><td>${esc(r[0])}</td><td class="n">${inr(r[1])}</td><td class="n">${inr(r[2])}</td><td class="n">${inr(r[3])}</td></tr>`).join("");
+    }));
+    $("fb").innerHTML = html || `<tr><td colspan="4" style="text-align:center;color:var(--muted)">${esc(t.noMatch)}</td></tr>`;
+  }
+
+  // ---- Process guide popup ----
+  let curProc = "fyjc";
+  function openProc(k){
+    curProc = k; const t = T[lang], P = PROC[lang];
+    const names = { fyjc:t.o11, fy:t.oFY, pg:t.oPG, existing:t.tabOld };
+    $("pTitle").textContent = t.procTitle + " – " + names[k];
+    $("pSteps").innerHTML = P[k].map(st => `<li><b>${esc(st[0])}</b><span>${esc(st[1])}</span></li>`).join("");
+    let act = "";
+    if (k === "existing") act = `<a class="btn btn-n" href="#login" data-close>${esc(t.procGoLogin)} →</a>`;
+    else { const c = openList().find(x => x.group === k && x.link);
+      act = c ? `<a class="btn btn-r" href="${esc(c.link)}">${esc(t.apply)} →</a>` : `<span class="tag soon" style="font-size:13px;padding:6px 10px">${esc(t[RES[k]] || t.admClosedShort)}</span>`; }
+    $("pAct").innerHTML = act + `<button type="button" class="btn btn-o" id="pClose2">${esc(t.procClose)}</button>`;
+    $("pClose2").onclick = closeProc;
+    $("pmodal").hidden = false; $("px").focus();
+  }
+  const closeProc = () => { $("pmodal").hidden = true; };
+  $("px").onclick = closeProc;
+  $("pmodal").addEventListener("click", e => { if (e.target === $("pmodal") || e.target.closest("[data-close]")) closeProc(); });
+  addEventListener("keydown", e => { if (e.key === "Escape") closeProc(); });
+  $("pcards").addEventListener("click", e => { const b = e.target.closest(".pc"); if (b) openProc(b.dataset.k); });
+
+  // ---- Help desk finder ----
+  let hdSec = "", hdOpt = "";
+  function renderHelp(t){
+    const H = C.helpdesk, ct = C.contact;
+    const secs = [["aided",t.hdAided],["unaided",t.hdUnaided],["other",t.hdOther]];
+    $("hdBody").innerHTML = `<p class="hdi">${esc(t.hdIntro)}</p>
+      <label class="hl" for="hs">${esc(t.hdSec)}</label>
+      <div class="seg3" id="hs">${secs.map(x => `<button type="button" data-s="${x[0]}" class="${hdSec===x[0]?"on":""}">${esc(x[1])}</button>`).join("")}</div>
+      <label class="hl" for="hc">${esc(t.hdCourse)}</label>
+      <select id="hc" ${hdSec ? "" : "disabled"}><option value="">${esc(t.hdPick)}</option>${hdSec ? H.sections[hdSec].map((o,i) => `<option value="${i}" ${String(i)===hdOpt?"selected":""}>${esc(o[0])}</option>`).join("") : ""}</select>
+      <div id="hr"></div>
+      <a class="hchart" href="#" id="hchart">${ic("file")}${esc(t.hdChart)}</a>`;
+    $("hs").onclick = e => { const b = e.target.closest("button"); if (!b) return; hdSec = b.dataset.s; hdOpt = ""; renderHelp(t); $("hc").focus(); };
+    $("hc").onchange = e => { hdOpt = e.target.value; showContact(t); };
+    $("hchart").onclick = e => { e.preventDefault(); $("lbi").src = C.images.helpdesk; $("lb").classList.add("on"); };
+    showContact(t);
+  }
+  function showContact(t){
+    const H = C.helpdesk, ct = C.contact, box = $("hr");
+    if (!hdSec || hdOpt === "") { box.innerHTML = ""; return; }
+    const opt = H.sections[hdSec][+hdOpt], c = H.contacts[opt[1]] || {};
+    const row = (icn, lbl, val) => `<div class="hrow">${ic(icn)}<span><small>${esc(lbl)}</small>${val}</span></div>`;
+    let h = `<div class="hcard"><div class="hct">${esc(opt[0])}</div>`;
+    if (c.name) h += row("user", t.hdPerson, `<b>${esc(c.name)}</b>`);
+    if (c.counter) h += row("pin", t.hdCounter, esc(c.counter));
+    if (c.phone) h += row("phone", t.hdPhone, `<a href="${tel(c.phone)}">${esc(c.phone)}</a>`);
+    if (c.email) h += row("mail", t.hdEmail, `<a href="mailto:${esc(c.email)}">${esc(c.email)}</a>`);
+    if (!c.phone && !c.email) h += `<div class="hfb">${esc(t.hdFallback)}<br>${ct.phones.map(p => `<a href="${tel(p)}">${esc(p)}</a>`).join(" / ")}</div>`;
+    if (H.timing) h += row("clock", t.hdTime, esc(H.timing));
+    box.innerHTML = h + `</div>`;
+  }
+
+  // ---- Notice board (latest first, today status, rotation) ----
+  const NB = Object.assign({ show:3, maxDates:4, newDays:3, scrollSecondsPerNotice:3 }, C.noticeBoard || {});
+  let NOTICES = C.notices || [], ARCH = null, ALL = [];   // ARCH = { date, items }
+  const ymd = d => d.getFullYear() + "-" + String(d.getMonth()+1).padStart(2,"0") + "-" + String(d.getDate()).padStart(2,"0");
+  const todayStr = ymd(today);
+  function renderNotices(t){
+    if (ARCH) return renderArchive(t);
+    const autoN = EVS.filter(e => e.active !== false && e.category === "admission" && shows(e, "notice") && (e.noticeDate || e.from) <= todayStr)
+      .map(e => ({ date: e.noticeDate || e.from, pinned: !!e.pinned, link: e.link || "",
+        text: tx(e.text) + (e.to ? t.autoLast.replace("{d}", fmt(e.to)) : "") }));
+    const list = autoN.concat(NOTICES).slice().sort((a,b) => (b.pinned ? 1 : 0) - (a.pinned ? 1 : 0) || String(b.date).localeCompare(String(a.date)));
+    const nToday = list.filter(n => n.date === todayStr).length, dToday = fmt(todayStr);
+    const st = $("nbStatus");
+    st.className = "nbs " + (nToday ? "yes" : "none");
+    st.innerHTML = ic(nToday ? "bell" : "info") + "<span>" + esc((nToday ? (nToday === 1 ? t.nbYes1 : t.nbYes) : t.nbNone).replace("{d}", dToday).replace("{n}", nToday)) + "</span>";
+    ALL = list;
+    const dates = [...new Set(list.map(n => n.date))].sort().reverse().slice(0, NB.maxDates);
+    const board = list.filter(n => n.pinned || dates.includes(n.date));
+    $("nb").innerHTML = board.map(n => {
+      const d = new Date(n.date + "T00:00:00"), age = Math.round((today - d) / 864e5);
+      const badge = n.date === todayStr ? `<span class="tday">${esc(t.todayTag)}</span>` : (age >= 0 && age <= NB.newDays ? `<span class="new">${esc(t.isNew)}</span>` : "");
+      const txt = esc(typeof n.text === "string" ? n.text : (n.text[lang] || n.text.en));
+      return `<li class="${n.date === todayStr ? "today" : ""}"><div class="dt"><b>${esc(new Intl.DateTimeFormat(loc(),{month:"short"}).format(d))}</b><span>${d.getDate()}</span></div><p>${badge}${n.link ? `<a href="${esc(n.link)}" target="_blank" rel="noopener">${txt}</a>` : txt}</p></li>`;
+    }).join("") || `<li><p style="color:var(--muted)">${esc(t.nbEmpty)}</p></li>`;
+    $("ticker").innerHTML = list.slice(0, 6).map(n => `<span>${esc(typeof n.text === "string" ? n.text : (n.text[lang] || n.text.en))}</span>`).join("");
+    $("nbAll").textContent = t.nbAllTxt;
+    $("nbAll").parentElement.hidden = list.length === 0;
+    setupScroll(board.length);
+  }
+  function noticeLi(n, t, badges){
+    const d = new Date(n.date + "T00:00:00"), age = Math.round((today - d) / 864e5);
+    const badge = !badges ? "" : n.date === todayStr ? `<span class="tday">${esc(t.todayTag)}</span>` : (age >= 0 && age <= NB.newDays ? `<span class="new">${esc(t.isNew)}</span>` : "");
+    const txt = esc(typeof n.text === "string" ? n.text : (n.text[lang] || n.text.en));
+    return `<li><div class="dt"><b>${esc(new Intl.DateTimeFormat(loc(),{month:"short"}).format(d))}</b><span>${d.getDate()}</span></div><p>${badge}${n.link ? `<a href="${esc(n.link)}" target="_blank" rel="noopener">${txt}</a>` : txt}</p></li>`;
+  }
+  function renderArchive(t){
+    const st = $("nbStatus"), dTxt = fmt(ARCH.date);
+    st.className = "nbs arch";
+    st.innerHTML = ic("cal") + `<span>${esc((ARCH.items.length ? t.nbArch : t.nbArchNone).replace("{d}", dTxt))}</span><a id="nbBack">${esc(t.nbBack)}</a>`;
+    $("nbBack").onclick = backToLatest;
+    $("nb").classList.remove("scroll");
+    $("nb").innerHTML = ARCH.items.map(n => noticeLi(n, t, false)).join("");
+    const v = $("nbv"); v.classList.add("all"); v.style.height = "";
+    $("nbAll").parentElement.hidden = true;
+  }
+  function backToLatest(){ ARCH = null; $("nbDate").value = ""; renderNotices(T[lang]); }
+  function openArchive(date){
+    if (!date) return backToLatest();
+    const local = () => NOTICES.filter(n => n.date === date);
+    const show = items => { ARCH = { date, items }; renderNotices(T[lang]); };
+    if (NB.noticesApi) {
+      fetch(NB.noticesApi + (NB.noticesApi.includes("?") ? "&" : "?") + "date=" + encodeURIComponent(date), { credentials:"same-origin", headers:{ "Accept":"application/json" } })
+        .then(r => r.ok ? r.json() : Promise.reject(r.status))
+        .then(d => show(Array.isArray(d) ? d : (d.notices || [])))
+        .catch(() => show(local()));
+    } else show(local());
+  }
+  $("nbDate").max = todayStr;
+  $("nbDate").addEventListener("change", e => openArchive(e.target.value));
+  $("icCal").innerHTML = ic("cal");
+
+  function visibleHeight(){ const li = [...$("nb").children].slice(0, NB.show); return li.reduce((h, x) => h + x.offsetHeight, 0); }
+  function setupScroll(count){
+    const v = $("nbv"), ul = $("nb");
+    ul.classList.remove("scroll"); ul.style.animationDuration = ""; [...ul.querySelectorAll("li.dup")].forEach(x => x.remove());
+    v.classList.remove("all"); v.style.height = visibleHeight() + "px";
+    const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (count <= NB.show || !NB.scrollSecondsPerNotice || reduce) return;
+    [...ul.children].forEach(li => { const c = li.cloneNode(true); c.classList.add("dup"); c.setAttribute("aria-hidden","true"); ul.appendChild(c); });
+    ul.style.animationDuration = (count * NB.scrollSecondsPerNotice) + "s";
+    ul.classList.add("scroll");
+  }
+  function openAllNotices(){
+    const t = T[lang], groups = {};
+    ALL.forEach(n => (groups[n.date] = groups[n.date] || []).push(n));
+    $("anTitle").textContent = t.nbAllTitle;
+    $("anList").innerHTML = Object.keys(groups).sort().reverse().map(d => `<div class="anh">${esc(fmt(d))}${d === todayStr ? ` <span class="tday">${esc(t.todayTag)}</span>` : ""}</div><ul class="nb">${groups[d].map(n => noticeLi(n, t, true)).join("")}</ul>`).join("") || `<p style="padding:14px;color:var(--muted)">${esc(t.nbEmpty)}</p>`;
+    $("anModal").hidden = false; $("anx").focus();
+  }
+  const closeAll = () => { $("anModal").hidden = true; };
+  $("anx").onclick = closeAll;
+  $("anModal").addEventListener("click", e => { if (e.target === $("anModal")) closeAll(); });
+  addEventListener("keydown", e => { if (e.key === "Escape") closeAll(); });
+  $("nbv").addEventListener("click", e => { if (ARCH || e.target.closest("a")) return; openAllNotices(); });
+  $("nbAll").onclick = openAllNotices;
+  addEventListener("resize", () => { if (!ARCH) $("nbv").style.height = visibleHeight() + "px"; });
+  if (NB.noticesApi) {
+    fetch(NB.noticesApi, { credentials:"same-origin", headers:{ "Accept":"application/json" } })
+      .then(r => r.ok ? r.json() : Promise.reject(r.status))
+      .then(d => { NOTICES = Array.isArray(d) ? d : (d.notices || []); renderNotices(T[lang]); })
+      .catch(() => {});
+  }
+
+  // ---- Admission schedule (Important Dates) ----
+  let dtCls = "all";
+  const evState = e => { const f = dOf(e.from), to = dOf(e.to || e.from, true); return today < f ? "up" : today > to ? "done" : "on"; };
+  const clsName = (c, t) => t["cl_" + c] || c;
+  const evDate = e => e.to && e.to !== e.from ? fmt(e.from) + " – " + fmt(e.to) : fmt(e.from);
+  let dtSel = "", dtExp = false;
+  const DT_MAX = 4;
+  function renderSchedule(t){
+    const ALLROWS = EVS.filter(e => e.active !== false && e.from && shows(e, "dates")).map(e => Object.assign({}, e, { class: e.level || "all" }));
+    const classes = ["all","jr","sr","pg"];
+    $("dtFilter").innerHTML = classes.map(c => `<button type="button" data-c="${c}" class="${dtCls === c ? "on" : ""}">${esc(c === "all" ? t.dtAll : clsName(c, t))}</button>`).join("");
+    let rows = ALLROWS.filter(e => dtCls === "all" || e.class === dtCls || e.class === "all")
+      .sort((a, b) => { const o = { on:0, up:1, done:2 }; return o[evState(a)] - o[evState(b)] || (evState(a) === "done" ? b.from.localeCompare(a.from) : a.from.localeCompare(b.from)); });
+    const st = $("dtStatus"), more = $("dtMore"), w = $("dtw");
+    let shown;
+    if (dtSel) {                                     // date picker: everything that runs on that date (incl. completed)
+      shown = rows.filter(e => e.from <= dtSel && (e.to || e.from) >= dtSel);
+      st.hidden = false;
+      st.innerHTML = ic("cal") + `<span>${esc((shown.length ? t.dtOn : t.dtOnNone).replace("{d}", fmt(dtSel)))}</span><a id="dtBack">${esc(t.nbBack)}</a>`;
+      $("dtBack").onclick = () => { dtSel = ""; $("dtDate").value = ""; renderSchedule(T[lang]); };
+      $("dtMoreWrap").hidden = true; w.classList.add("exp");
+    } else {
+      st.hidden = true;
+      shown = dtExp ? rows : rows.slice(0, DT_MAX);
+      $("dtMoreWrap").hidden = rows.length <= DT_MAX;
+      more.textContent = dtExp ? t.nbLess : t.dtMore.replace("{n}", rows.length);
+      w.classList.toggle("exp", dtExp);
+    }
+    const stTag = s => s === "on" ? `<span class="tag on">${esc(t.evOn)}</span>` : s === "up" ? `<span class="tag soon">${esc(t.evUp)}</span>` : `<span class="tag cl">${esc(t.evDone)}</span>`;
+    $("dt").innerHTML = shown.map(e => { const s2 = evState(e);
+      return `<tr class="ev-${s2}${e.category === "admission" ? " ev-adm" : ""}"><td><span class="clb cl-${e.class}">${esc(clsName(e.class, t))}</span></td><td>${esc(tx(e.text))}</td><td style="white-space:nowrap">${esc(evDate(e))}</td><td>${stTag(s2)}</td></tr>`; }).join("")
+      || `<tr><td colspan="4" style="text-align:center;color:var(--muted)">${esc(dtSel ? t.dtOnNone.replace("{d}", fmt(dtSel)) : t.dtNone)}</td></tr>`;
+  }
+  $("dtMore").onclick = () => { dtExp = !dtExp; renderSchedule(T[lang]); if (!dtExp) $("dates").scrollIntoView({ behavior:"smooth", block:"nearest" }); };
+  $("dtDate").addEventListener("change", e => { dtSel = e.target.value; renderSchedule(T[lang]); });
+  $("icCal2").innerHTML = ic("cal");
+  $("dtFilter").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; dtCls = b.dataset.c; dtExp = false; renderSchedule(T[lang]); });
+  // ---- Render (language-dependent) ----
+  function render(){
+    const t = T[lang];
+    document.documentElement.lang = lang;
+    [...$("lang").children].forEach(b => b.classList.toggle("on", b.dataset.l === lang));
+    document.querySelectorAll("[data-t]").forEach(el => { const v = t[el.dataset.t]; if (v !== undefined) el.textContent = v; });
+    $("uLogin").innerHTML = ic("user") + esc(t.existingRow);
+    $("mAff").textContent = t.chips[4]; $("mNaac").textContent = t.chips[3];
+    $("mYear").textContent = t.year; $("admYear").textContent = C.year; $("feeYear").textContent = C.year;
+    u.placeholder = t.userPh; pw.placeholder = t.passPh; $("eye").textContent = shown ? t.lHide : t.lShow;
+    $("q").placeholder = t.search; $("fhint").textContent = t.fPick; $("fnote").textContent = C.feeNote[lang];
+
+    // Admission list (left) + dropdown — only classes admin has opened
+    const ol = openList();
+    const existingRow = `<a class="it" href="#login"><span class="lv" style="background:var(--red)">${ic("user")}</span><span><b>${esc(t.existingRow)}</b><small>${esc(t.existingSub)}</small></span></a>`;
+    $("admList").innerHTML = (ol.length
+      ? ol.map(e => { const inner = `<span class="lv lv-${e.level || "all"}">${esc(t["lvs_" + (e.level || "all")])}</span><span><b>${esc(tx(e.text))}</b>${e.to ? `<span class="tag on">${esc(t.tillDate.replace("{d}", fmt(e.to)))}</span>` : ""}</span>`;
+          return e.link ? `<a class="it" href="${esc(e.link)}">${inner}</a>` : `<div class="it">${inner}</div>`; }).join("")
+      : `<div class="it adm-closed">${ic("info")}<span>${esc(t.admClosed)}</span></div>`);
+    const sup = $("admSup"); sup.className = ol.length ? "open" : "closed"; sup.textContent = ol.length ? t.supOpen : t.supClosed;
+
+    // Faculty & Staff menu
+    const ML = C.menuLinks, ext = u => /^https?:/.test(u) ? ' target="_blank" rel="noopener"' : "";
+    $("ddFac").innerHTML = [[t.mHR,ML.hr],[t.mAwards,ML.awards],[t.mHol,ML.holidays],[t.mForum,ML.forum],[t.mStaff,L.staffLogin]]
+      .map(x => `<a href="${esc(x[1])}"${ext(x[1])}>${esc(x[0])}</a>`).join("");
+    $("navAlumni").href = ML.alumni; if (/^https?:/.test(ML.alumni)) { $("navAlumni").target = "_blank"; $("navAlumni").rel = "noopener"; }
+
+    // Quick links
+    const AL = C.admissionLinks || {};
+    const ql = [[t.alNotice,AL.notice,1],[t.alProspectus,AL.prospectus,1],[t.alElig,AL.eligibility,1],[t.procTitle,"#process"],[t.feesTitle,"#fees"],[t.datesTitle,"#dates"],[t.docsReq,"#instructions"],
+      [t.alMerit,AL.merit,1],[t.alSch,AL.scholarship,1],[t.alRefund,AL.refund,1],[t.alRag,AL.antiragging,1],[t.faqTitle,"#faq"],[t.helpDesk,"#help"],[t.lWeb,L.collegeSite]];
+
+    $("fLinks").innerHTML = ql.filter(q => q[1] && !q[2]).slice(0,5).map(q => `<li><a href="${q[1]}">${esc(q[0])}</a></li>`).join("");
+
+    // Notices + ticker
+    renderNotices(t);
+
+    // Dates table
+    renderSchedule(t);
+
+    // Help desk
+    const ct = C.contact;
+    renderHelp(t);
+    $("fAddr").innerHTML = `<p><b style="color:#fff">${esc(C.collegeFull)}</b></p><p>${esc(ct.address)}</p>`
+      + (ct.phones.length ? `<p>${ct.phones.map(p => `<a href="${tel(p)}">${esc(p)}</a>`).join(" / ")}</p>` : "")
+      + `<p><a href="${L.collegeSite}" target="_blank" rel="noopener">${esc(L.collegeSite.replace(/^https?:\/\//,""))}</a></p>`;
+
+    // Process, instructions, docs, FAQ
+    // Process cards
+    const PC = [["fyjc","11",t.o11,t.o11tag,true],["fy","FY",t.oFY,t.oFYtag,true],["pg","PG",t.oPG,t.oPGtag,true],["existing",ic("user"),t.tabOld,t.existingSub,false]];
+    $("pcards").innerHTML = PC.map(c => `<button type="button" class="pc${c[4] ? "" : " ex"}" data-k="${c[0]}"><span class="lv">${c[1]}</span><span class="pt"><small>${c[4] ? esc(t.procNew) : "&nbsp;"}</small><b>${esc(c[2])}</b><em>${esc(c[3])}</em></span><span class="pv">${esc(t.procView)} →</span></button>`).join("");
+    if (!$("pmodal").hidden) openProc(curProc);
+    $("instr").innerHTML = t.instructions.map(x => `<li>${esc(x)}</li>`).join("");
+    $("docs").innerHTML = t.docs.map(x => `<li>${esc(x)}</li>`).join("");
+    $("faqList").innerHTML = t.faq.map(f => `<details><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join("");
+
+    // Popup content
+    $("mTitle").textContent = t.popTitle + " " + C.year; $("mSub").textContent = t.popSub;
+    $("mList").innerHTML = openList().map(e => `<tr><td><b style="color:var(--navy)">${esc(tx(e.text))}</b><br><small style="color:var(--muted)">${e.to ? esc(t.tillDate.replace("{d}", fmt(e.to))) : ""}</small></td><td class="n">${e.link ? `<a class="btn btn-r" href="${esc(e.link)}">${esc(t.apply)}</a>` : ""}</td></tr>`).join("");
+
+    fees();
+  }
+  $("lang").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; lang = b.dataset.l; store.set("mdc_lang", lang); render(); });
+  render();
+
+  let seen = false; try{ seen = sessionStorage.getItem("mdc_pop") === "1"; }catch(e){}
+  const maybePop = () => { if (anyOpen() && !seen && modal.hidden) setTimeout(openM, 900); };
+  const api = C.events && C.events.apiUrl;
+  if (api) {
+    fetch(api, { credentials:"same-origin", headers:{ "Accept":"application/json" } })
+      .then(r => r.ok ? r.json() : Promise.reject(r.status))
+      .then(d => { EVS = Array.isArray(d) ? d : (d.items || []); render(); maybePop(); })
+      .catch(() => maybePop());   // if the link fails, the list in CONFIG is used
+  } else maybePop();
+})();
+</script>
+</body></html>

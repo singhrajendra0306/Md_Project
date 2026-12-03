@@ -6,6 +6,7 @@ Test site: https://mdproject.aadritifk.co.in (run here first, before the real ho
 ## What is in here
 | Path | What it is |
 |---|---|
+| `html-design/` | HTML design of the admission portal (finalised here first, then converted to Laravel). `original/Index.html` = the old portal page it was rebuilt from |
 | `overlay/` | Files copied on top of a fresh Laravel 11 install (app, routes, views, migrations, seeders, public css/js) |
 | `install.sh` | First-time install on the server |
 | `update.sh` | Apply a newer kit to an existing install |
